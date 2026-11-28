@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T14:56:30",
+  "generatedAt": "2026-11-28T08:06:06",
   "videos": [
     {
       "slug": "respuesta-a-richard-valdez-pertuz",
@@ -21690,6 +21690,634 @@
               "host": "infobae.com",
               "title": "Creadores de contenido ‘estallaron’ contra el Centro Democrático por presunto perfilamiento: “Si quieren guerra, guerra van a tener”",
               "image": "https://www.infobae.com/resizer/v2/LUSGYBCPCFCJPD3C6EINXLKJ6M.png?auth=94b8125211f5af48a2c689a9588a45789846fadca0990e953960c7ccf7471e9d&smart=true&width=1200&height=630&quality=85"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mucho-cuidado-nos-estan-presuntamente-manipulando-con-los-datos-del",
+      "title": "Mucho cuidado, nos están presuntamente manipulando con los datos del ...",
+      "uploader": "mastertradercolombia",
+      "url": "https://www.tiktok.com/@mastertradercolombia/video/7713070583608577300?_r=1&_t=ZS-9BmXKI3ZQ5G",
+      "duration": 178,
+      "thumbnail": "/media/mucho-cuidado-nos-estan-presuntamente-manipulando-con-los-datos-del/thumb.jpg",
+      "conclusion": "## De una cifra real a una teoría de manipulación sin sustento\n\nEl video construye una narrativa en la que una caída estadística del 51,6% en las personas que declararon ganar exactamente el salario mínimo en Colombia —de 2.342.000 a 1.133.000 entre enero y septiembre de 2025 y 2026— no refleja una realidad, sino un artefacto de medición provocado por un redondeo de 905 pesos. Según esta lectura, aproximadamente un millón y medio de colombianos habrían declarado ganar 1.750.000 pesos en lugar de los 1.750.905 reales, quedando clasificados como personas que ganan menos del mínimo, y al corregir ese error la caída se reduciría a apenas 0,44%. El efecto de esta presentación es generar la impresión de que existe una manipulación deliberada de datos que analistas financieros como Sebastián Toro no supieron detectar, y de que la cifra del 51,6% es fundamentalmente engañosa.\n\nLo que sí tiene base real es considerable: el salario mínimo de 2026 efectivamente es de 1.750.905 pesos, la caída del 51,6% está documentada en las fuentes del DANE, y el exdirector del DANE efectivamente calificó de «impreciso» afirmar que se redujo a la mitad el número de personas que ganan un mínimo, señalando que se trata de un límite de medición de la Encuesta de Hogares. También es cierto que quien gana 1.750.000 pesos gana 905 menos que el mínimo legal.\n\nEl punto de quiebre se produce cuando el video pasa de «esta cifra existe y es real» a «la causa de esta caída es el redondeo de 905 pesos». Esa relación causal no está sustentada por ninguna fuente. Las cifras del recálculo —el 0,44%, los 12.000 personas, el millón y medio de declarantes con 1.750.000— no aparecen en el material verificado. La explicación real del exdirector del DANE apunta a un fenómeno más amplio: cómo se declara y clasifica el ingreso en la encuesta, no un redondeo puntual de 905 pesos. Además, el video omite que 1.237.000 personas MÁS cayeron por debajo del mínimo, que los independientes reportando exactamente un mínimo cayeron 56% (grupo sin salario mínimo legal), y que el exdirector precisó que sus datos «no demuestran que el aumento del 23% haya sido inocuo».\n\nEl contexto que falta modifica sustancialmente la interpretación inicial: la caída del 51,6% es un dato real cuya explicación involucra cambios metodológicos en la medición, no un redondeo de 905 pesos. Una interpretación más completa sugiere que el video identifica correctamente un problema de medición pero lo atribuye a una causa específica e indocumentada, y de ahí construye una narrativa de manipulación y negligencia de analistas que los datos disponibles no permiten sostener.",
+      "conclusionLabel": "Engañoso",
+      "conclusionColor": "orange",
+      "verdict": "",
+      "claims": [
+        {
+          "id": 1,
+          "topic": "economia",
+          "claim": "Se afirma que las personas que declararon ganar exactamente el salario mínimo disminuyeron un 51.6% del 2025 al 2026, más de 1.200.000 personas, según datos analizados por Dani.",
+          "quote": "según los datos que analizó el Dani las personas que declararon ganar exactamente el salario mínimo disminuyeron un 51.6% del 2 025 al 2 026 más de 1 200 000 personas",
+          "figures": [
+            "51.6%",
+            "1.200.000",
+            "2025",
+            "2026"
+          ],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Ninguna de las cinco fuentes entregadas contiene la cifra de una caída del 51.6%, ni el dato de 'más de 1.200.000 personas', ni registro alguno del análisis atribuido a 'Dani' sobre declarantes que reportaron exactamente un salario mínimo [F1][F2][F3][F4][F5]. Las fuentes sí permiten verificar el marco general (número total de declarantes, umbrales de obligación de declarar y magnitud del salario mínimo), pero no el dato central. Por eso el veredicto es sin_evidencia: no es que la afirmación esté refutada, es que es inverificable con el material disponible. Señal de coherencia interna, no de verificación: 1.200.000 sobre un base implícita de ~2.325.000 equivale exactamente al 51.6%, y esa base se aproxima al dato de F1 (2,3 millones de personas que ganan exactamente un salario mínimo con empleo formal), lo que sugiere una aritmética consistente pero no acredita que la caída haya ocurrido [F1].",
+          "context": "Magnitud real disponible en las fuentes: la DIAN proyectó cerca de 6,7 millones de personas naturales obligadas a declarar el año gravable 2024 (declaraciones presentadas entre agosto y octubre de 2025), de las cuales unas 400.000 declararían por primera vez [F3]. Para el año gravable 2023 declararon 6.155.717 personas, con 483.559 nuevos declarantes y una recaudación de 21,77 billones de pesos [F4]. El umbral de ingresos brutos para estar obligado a declarar es de 1.400 UVT: $65.891.000 anuales para el año gravable 2024 (declarado en 2025) y $69.718.600 para el año gravable 2025 (declarado en 2026), al subir la UVT de $47.065 a $49.799 [F3][F5]. Ese umbral equivale a unos $5,5 millones mensuales en 2024 y unos $5,8 millones mensuales en 2025, cifras muy por encima de un salario mínimo anual, de modo que la mayoría de quienes ganan exactamente un salario mínimo no están obligados a declarar por ingresos [F3][F5]. En paralelo, 2,3 millones de personas (cerca del 10% de los ocupados) ganan exactamente un salario mínimo con empleo formal y recibieron un aumento directo del 23%, mientras 11 millones ganan menos de un salario mínimo [F1]. El alza del mínimo también movió las proyecciones de inflación de 2026 de Fedesarrollo, Corficolombiana y JP Morgan, y elevó el umbral de ahorro para una pensión mínima en el régimen de transición de AFP de unos 350 a unos 430 millones de pesos [F1].",
+          "progressivePerspective": "Este video no trata del conflicto armado colombiano ni de la JEP, por lo que el marco de verdad, justicia, reparación y no repetición no resulta aplicable aquí; el criterio pertinente es la verificabilidad de datos públicos y la calidad del debate de política laboral y tributaria. En esa clave, la afirmación tiene dos caras. Por un lado, el propósito declarado del video —alertar sobre posibles manipulaciones estadísticas— es legítimo y, si se sustentara en la fuente primaria, abonaría a que la discusión sobre el salario mínimo se apoye en datos comprobables y no en cifras de tribuna [F1]. Por otro lado, presentar un porcentaje preciso (51,6%) y una cifra redonda (1.200.000) atribuidos a un análisis de terceros, sin enlace ni cita a la fuente original ni a los microdatos de la DIAN, traslada al espectador la carga de la prueba y dificulta la rendición de cuentas: las fuentes disponibles permiten confirmar que el universo de declarantes ronda los 6,2 a 6,7 millones de personas y que el umbral de declaración subió de $65,9 a $69,7 millones de pesos entre ambos periodos, lo que sí puede excluir a contribuyentes cercanos a la línea, pero en una magnitud que las fuentes no cuantifican y que no alcanza ni de lejos el 51,6% [F3][F4][F5]. Sobre el fondo distributivo, las fuentes muestran que el salario mínimo beneficia directamente a 2,3 millones de formales mientras 11 millones ganan menos que el mínimo y la inflación afecta más a los pobres, de modo que cualquier lectura de los datos de declaraciones debería acompañarse de esa realidad para no confundir 'quién declara' con 'quién gana' [F1].",
+          "whatTheyOmit": "Se omite la fuente primaria del análisis atribuido a 'Dani': ninguna de las cinco fuentes enlaza microdatos de la DIAN, notas metodológicas ni el desglose por nivel de ingreso de los declarantes, de modo que no puede saberse si la comparación es entre periodos de declaración equivalentes (año gravable 2024 declarado en 2025 vs. año gravable 2025 declarado en 2026) [F2][F3][F5]. Se omite que el umbral de ingresos para estar obligado a declarar (1.400 UVT, $65.891.000 en 2024 y $69.718.600 en 2025) está muy por encima de un salario mínimo anual, por lo que la mayoría de quienes ganan exactamente un mínimo no declaran por esa vía, lo que hace relevante explicar por qué ese grupo aparece en los datos y si su composición cambió [F3][F5]. Se omite que la UVT y el umbral en pesos subieron entre ambos periodos, un factor mecánico que retira contribuyentes de la obligación y que las fuentes no cuantifican [F5]. Se omite distinguir entre 'ganar exactamente un salario mínimo' (2,3 millones de formales, según F1) y 'declarar exactamente un salario mínimo', que son universos distintos [F1][F3]. Y se omite el contexto de que el alza del mínimo de 2025 elevó ingresos, inflación proyectada y umbrales pensionales, datos que las fuentes sí documentan y que condicionan cualquier lectura de la serie [F1].",
+          "keyFacts": [
+            "La DIAN proyectó cerca de 6,7 millones de personas naturales obligadas a declarar el año gravable 2024, con unas 400.000 declarando por primera vez [F3]",
+            "En el año gravable 2023 declararon 6.155.717 personas, 483.559 de ellas por primera vez, y se recaudaron 21,77 billones de pesos [F4]",
+            "El umbral de ingresos brutos para estar obligado a declarar es de 1.400 UVT: $65.891.000 para el año gravable 2024 y $69.718.600 para el año gravable 2025, al subir la UVT de $47.065 a $49.799 [F3][F5]",
+            "2,3 millones de personas, cerca del 10% de los ocupados, ganan exactamente un salario mínimo con empleo formal y recibieron un aumento directo del 23%; 11 millones ganan menos de un salario mínimo [F1]",
+            "Ninguna fuente entregada contiene la cifra de una disminución del 51.6%, el número de 1.200.000 de personas ni el análisis atribuido a 'Dani' [F1][F2][F3][F4][F5]",
+            "La aritmética interna es consistente: 1.200.000 sobre una base implícita de ~2.325.000 equivale al 51.6%, cifra próxima a los 2,3 millones que ganan exactamente un salario mínimo con empleo formal [F1]",
+            "El alza del salario mínimo de 2025 elevó las proyecciones de inflación de 2026 de Fedesarrollo, Corficolombiana y JP Morgan y subió el ahorro necesario para una pensión mínima en AFP de unos 350 a unos 430 millones de pesos [F1]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/silla-nacional/alza-historica-del-salario-minimo-pocos-ganan-muchos-pierden/",
+              "note": "Aporta la magnitud real del grupo que gana exactamente un salario mínimo (2,3 millones de formales, 11 millones por debajo del mínimo), el aumento del 23% y los efectos inflacionarios y pensionales del alza; es la única fuente con una cifra compatible con la base implícita del 51.6%, pero no registra declarantes ni la caída alegada.",
+              "host": "lasillavacia.com",
+              "title": "Alza histórica del salario mínimo: pocos ganan muchos pierden",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/01/FotoJet.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://micrositios.dian.gov.co/renta-personas-naturales-ag-2025/",
+              "note": "Micrositio oficial de la DIAN para la Renta 2025: confirma el periodo y los canales de declaración, pero no publica distribución de declarantes por nivel de ingreso ni la cifra del 51.6%.",
+              "host": "micrositios.dian.gov.co",
+              "title": "Declaración de Renta Personas Naturales 2025 | DIAN",
+              "image": "http://micrositios.dian.gov.co/renta-personas-naturales-ag-2025/wp-content/uploads/sites/18/2026/06/Renta-2025-Redes-sociales.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-070-2025.aspx",
+              "note": "Comunicado oficial DIAN: proyecta 6,7 millones de declarantes del año gravable 2024, 400.000 nuevos, y fija los criterios y el umbral de 1.400 UVT ($65.891.000); no contiene datos por nivel de ingreso declarado.",
+              "host": "dian.gov.co",
+              "title": "Comunicado de Prensa No. 070 // <![CDATA[ _spBodyOnLoadFunctionNames.push(\"setupPageDescriptionCallout\"); // ]]>",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.noticiasrcn.com/economia/declaraciones-de-renta-cifra-exacta-que-recaudo-la-dian-tras-cumplimiento-de-calendario-tributario-768319",
+              "note": "Da la serie histórica de declarantes (6.155.717 en 2023, 483.559 nuevos) y la recaudación; sirve de contraste para dimensionar que una caída de 1.200.000 personas equivaldría a ~18% del total de declarantes, dato que ninguna fuente reporta.",
+              "host": "noticiasrcn.com",
+              "title": "Dian reveló cuánto recaudó el país con las declaraciones de renta: cifras históricas | Noticias RCN",
+              "image": "https://imagenes.noticiasrcn.com/cms/2024/11/02140712/esto-fue-lo-que-recaudo-la-dian-por-declaraciones-de-renta-de-personas-naturales.webp?w=400&r=1_1"
+            },
+            {
+              "ref": "F5",
+              "url": "https://cajerocercademi.com.co/calculadoras/simuladorRenta/",
+              "note": "Explica umbrales, UVT y tabla del art. 241 ET: permite comprobar que el umbral de declaración subió de $65.891.000 a $69.718.600 entre ambos periodos y que está muy por encima de un salario mínimo anual; no aporta cifras de declarantes por ingreso.",
+              "host": "cajerocercademi.com.co",
+              "title": "Simulador de declaraciÃ³n de renta 2024 y 2025 | Colombia",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "topic": "economia",
+          "claim": "Se afirma que el salario mínimo del 2026 es de 1.750.905 pesos.",
+          "quote": "el salario mínimo del 2 026 es de 1 750 905 pesos",
+          "figures": [
+            "1.750.905 pesos",
+            "2026"
+          ],
+          "verdict": "verdadero",
+          "headline": "Verdadero, pero omite lo esencial",
+          "color": "lime",
+          "confidence": "alta",
+          "summary": "El salario mínimo mensual legal vigente en Colombia para 2026 es efectivamente $1.750.905, valor fijado por el Decreto 1469 de 2025 y confirmado por múltiples fuentes, incluida la verificación periodística y el texto del decreto transitorio que repitió la misma cifra [F1][F2][F3][F4][F5].",
+          "context": "El valor de $1.750.905 para 2026 representa un aumento del 23% frente a los $1.423.500 de 2025 (Decreto 1572 de 2024), el mayor incremento de los últimos años: 2023: $1.160.000; 2024: $1.300.000 (+12,1%); 2025: $1.423.500 (+9,5%); 2026: $1.750.905 (+23%) [F2][F5]. El proceso judicial tuvo varias etapas: el Consejo de Estado suspendió provisionalmente el Decreto 1469 de 2025 el 12 de febrero de 2026, ordenó expedir un decreto transitorio y el Gobierno expidió el Decreto 0159 de 2026 (19 de febrero), que fijó transitoriamente el mismo valor de $1.750.905 [F2][F3]. El 9 de julio de 2026 la Sección Segunda revocó la suspensión, dejó sin efectos el decreto transitorio y el Decreto 1469 de 2025 volvió a regir con la misma cifra; a mediados de octubre de 2026 la demanda de nulidad seguía sin sentencia de fondo [F2]. Además, el auxilio de transporte es de $249.095, de modo que el total bruto mensual es de $2.000.000 para quien gana hasta dos salarios mínimos [F2][F4][F5].",
+          "progressivePerspective": "Este caso no involucra el conflicto armado colombiano ni a la JEP, por lo que no aplica el marco de verdad, justicia, reparación y no repetición; se enmarca en verificación de datos económicos y laborales. Desde la lógica de verificación, la afirmación es un dato verificable y correcto: la cifra coincide con la norma vigente y con la confirmación de medios verificadores [F1][F2][F4][F5]. El contexto relevante es que el aumento del 23% fue el más alto en años y que su legalidad está aún en discusión ante el Consejo de Estado, sin sentencia de fondo a octubre de 2026, lo que significa que la cifra rige de manera vigente pero su confirmación definitiva está pendiente [F1][F2]. También cabe señalar que la ley colombiana no permite bajar el salario mínimo porque desmejoraría derechos laborales ya adquiridos, según la verificación periodística [F1].",
+          "whatTheyOmit": "La afirmación, tal como está formulada, omite que el valor está sujeto a un proceso de nulidad en el Consejo de Estado que aún no ha producido sentencia de fondo, por lo que la cifra, aunque vigente, tiene un estatus jurídico provisional en términos procesales [F1][F2]. También omita el componente del auxilio de transporte de $249.095, que eleva el total bruto a $2.000.000, dato relevante para la comprensión real del ingreso mínimo [F2][F4][F5]. No se reporta tampoco que el decreto suspendido en octubre de 2026 (el Decreto 234) no era el que fijaba el salario, sino el que regulaba la negociación colectiva por niveles, un matiz que evita confundir suspensiones distintas [F1].",
+          "keyFacts": [
+            "El salario mínimo mensual legal vigente en Colombia para 2026 es $1.750.905, fijado por el Decreto 1469 de 2025 [F2][F4][F5]",
+            "El aumento de 2026 fue del 23% frente a los $1.423.500 de 2025, el mayor incremento de los últimos años [F2][F5]",
+            "El Consejo de Estado suspendió provisionalmente el Decreto 1469 de 2025 el 12 de febrero de 2026, pero el Decreto 0159 de 2026 mantuvo transitoriamente el mismo valor de $1.750.905 [F2][F3]",
+            "El 9 de julio de 2026 el Consejo de Estado revocó la suspensión y el Decreto 1469 de 2025 volvió a regir con la misma cifra; la demanda de nulidad seguía sin sentencia de fondo a mediados de octubre de 2026 [F2]",
+            "El verificador periodístico confirma que mientras no haya sentencia, el salario mínimo sigue en $1.750.905 mensuales [F1]",
+            "El auxilio de transporte para 2026 es de $249.095, de modo que el total bruto mensual para quien gana hasta dos salarios mínimos es de $2.000.000 [F2][F4][F5]",
+            "La ley colombiana no permite a ningún presidente bajar el salario mínimo porque desmejoraría derechos laborales ya adquiridos [F1]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/suspension-del-decreto-234-no-tumbo-el-aumento-del-23-del-salario-minimo/",
+              "note": "Verificación periodística (IFCN) que confirma que el salario mínimo sigue en $1.750.905, aclara que el Decreto 234 suspendido no fijaba el salario sino las reglas de negociación colectiva, y aporta el contexto del proceso en el Consejo de Estado y la prohibición de bajar el mínimo.",
+              "host": "lasillavacia.com",
+              "title": "Suspensión del Decreto 234 no tumbó el aumento del 23 % del salario mínimo",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/10/Abelardo-de-la-Espriella-Natalia-Lopez.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://trabajoexpress.com/consejos/colombia/salario-minimo-en-colombia",
+              "note": "Confirma el valor de $1.750.905 para 2026, detalla la cronología completa del proceso judicial (suspensión en febrero, decreto transitorio, revocación en julio de 2026) y aporta la serie histórica de salarios mínimos.",
+              "host": "trabajoexpress.com",
+              "title": "Salario mínimo en Colombia 2026: cuánto es y auxilio",
+              "image": "https://trabajoexpress.com/imagenes/consejos/colombia/salario-minimo-en-colombia.webp"
+            },
+            {
+              "ref": "F3",
+              "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm",
+              "note": "Texto oficial del Decreto 0159 de 2026, que fijó transitoriamente el salario mínimo de 2026 en cumplimiento de la orden del Consejo de Estado, con nota de vigencia que indica que cumplió su objeto al levantarse la suspensión.",
+              "host": "normograma.mintic.gov.co",
+              "title": "Compilación Jurídica del MINTIC",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://comparapyme.co/preguntas/salario-minimo-2026/",
+              "note": "Confirma el valor de $1.750.905 para 2026 con referencia al Decreto 1469 de 2025 y al auxilio de transporte de $249.095, con datos verificados en fuentes oficiales a octubre de 2026.",
+              "host": "comparapyme.co",
+              "title": "Salario mínimo 2026 en Colombia: $1.750.905 | ComparaPyme",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://colombiatramita.co/cesantias-empleo/salario-minimo-colombia/",
+              "note": "Confirma la cifra de $1.750.905, el aumento del 23%, la serie histórica 2022-2026 y el detalle del proceso judicial (suspensión y posterior revocación).",
+              "host": "colombiatramita.co",
+              "title": "Salario mínimo Colombia 2026: $1.750.905",
+              "image": "https://colombiatramita.co/wp-content/uploads/2026/10/salario-minimo-colombia.webp"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "topic": "economia",
+          "claim": "Se afirma que aproximadamente un millón y medio de colombianos declararon ganar 1.750.000 pesos mensuales, es decir, redondearon y no adicionaron los 905 pesos.",
+          "quote": "aproximadamente un millón y medio de colombianos declararon ganar 1 750 000 pesos en un mes promedio es decir no adicionaron al final los 905 pesos los quitaron redondearon a 1 750 000 pesos",
+          "figures": [
+            "1.500.000",
+            "1.750.000 pesos",
+            "905 pesos"
+          ],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Ninguna de las cinco fuentes entregadas menciona la cifra de 1.750.000 pesos, los 905 pesos de diferencia, ni un grupo de aproximadamente un millón y medio de colombians que haya declarado ese ingreso mensual; la afirmación no puede confirmarse ni desmentirse con el material disponible [F1][F2][F3][F4][F5].",
+          "context": "Las fuentes sí permiten situar el marco general: la DIAN publica estadísticas de agregados tributarios construidas con la información que los declarantes registran en los formularios oficiales de renta, de forma agregada para proteger la reserva de las declaraciones (artículo 583 del Estatuto Tributario), incluyendo clasificaciones por cuantiles de ingreso bruto de personas naturales [F4]. Los topes para estar obligado a declarar renta se expresan en UVT: para el año gravable 2025 la UVT es de $49.799 y el tope general de ingresos es de 1.400 UVT, equivalente a $69.718.600 anuales [F3]; para el año gravable 2023 el tope de ingresos fue de $59.377.000 anuales, equivalente a un promedio mensual de aproximadamente $4.900.000 [F5]. Por su parte, el DANE mide ingresos y condiciones laborales a través de la GEIH, encuesta de hogares con historia metodológica desde 1967 y cobertura nacional [F1][F2]. Conviene distinguir que un ingreso mensual de $1.750.000 (aproximadamente $21.000.000 anuales) está muy por debajo de esos topes, de modo que, si la cifra existiera, se referiría al ingreso registrado dentro de declaraciones presentadas por otras razones (patrimonio, consignaciones, compras, responsabilidad de IVA, entre otras) y no al umbral de obligación de declarar [F3][F5].",
+          "progressivePerspective": "El criterio de verificación aplicable aquí es el de la verificación de datos: separar el hecho comprobable de la interpretación. El hecho comprobable sería la existencia de una tabla de la DIAN con un conteo de declarantes por nivel de ingreso; la interpretación sería que esos declarantes 'redondearon' y 'quitaron' los 905 pesos. Las fuentes confirman que la DIAN sí produce y publica agregados tributarios por cuantiles de ingreso bruto de personas naturales, de modo que la afirmación apunta a un tipo de dato que en principio existe y es consultable [F4]; pero ninguna de las fuentes entregadas reproduce esa tabla ni el conteo de 1,5 millones de declarantes, ni el monto de 1.750.000 ni los 905 pesos [F1][F2][F3][F4][F5]. Además, la lectura de que hubo un 'redondeo' es una inferencia sobre la conducta de los declarantes que no se deduce de un dato agregado: un dato agregado por rangos o cuantiles no permite afirmar que los individuos hayan ajustado sus cifras [F4]. Con las fuentes disponibles la afirmación queda como no verificable, ni apoyada ni desmentida; para sostenerla haría falta la fuente primaria (la tabla o comunicado específico de la DIAN) que el video estaría citando [F4].",
+          "whatTheyOmit": "Se omite la fuente primaria concreta (tabla, comunicado o consulta específica de la DIAN) de donde saldrían simultáneamente las tres cifras: 1,5 millones de personas, $1.750.000 mensuales y $905 de diferencia; ninguna de las cinco fuentes las contiene [F1][F2][F3][F4][F5]. También se omite precisar el año gravable al que pertenecería el dato, dato relevante porque los topes y la UVT cambian anualmente (UVT 2024 de $47.065 frente a UVT 2025 de $49.799) [F3]. Se omite asimismo distinguir entre 'declarar renta' por superar topes de ingresos y 'declarar renta' por otras condiciones (patrimonio bruto superior a $190.854.000, consignaciones, compras, responsables de IVA), distinción que las fuentes sí hacen y que condiciona la interpretación de cualquier conteo de declarantes [F3][F5].",
+          "keyFacts": [
+            "La DIAN publica estadísticas de agregados tributarios elaboradas a partir de los datos reportados por declarantes en los formularios oficiales, incluyendo la clasificación de declaraciones de personas naturales por mil cuantiles de ingreso bruto desde 2014 [F4]",
+            "La información tributaria se presenta de manera agregada con el objetivo de garantizar la reserva de las declaraciones prevista en el artículo 583 del Estatuto Tributario [F4]",
+            "Para la declaración del año gravable 2025 la UVT es de $49.799 y el tope general de ingresos es de 1.400 UVT, equivalente a $69.718.600 anuales [F3]",
+            "Para el año gravable 2023 el tope de ingresos para declarar renta fue de $59.377.000 anuales, un promedio mensual de aproximadamente $4.900.000 [F5]",
+            "Las personas naturales pueden estar obligadas a declarar renta por otras condiciones además de los ingresos, como patrimonio bruto, consignaciones bancarias, compras o calidad de responsable del IVA [F3][F5]",
+            "El DANE mide las condiciones del mercado laboral, incluidos ocupados, desocupados y subempleo, mediante la Gran Encuesta Integrada de Hogares (GEIH), con antecedentes de recolección desde 1967 [F1][F2]",
+            "Ninguna de las cinco fuentes entregadas contiene la cifra de 1.750.000 pesos, la diferencia de 905 pesos ni un conteo de aproximadamente un millón y medio de declarantes con ese ingreso [F1][F2][F3][F4][F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/mercado-laboral",
+              "note": "DANE: definiciones metodológicas del mercado laboral (PT, PET, PEA, ocupados, desocupados, subempleo). Aporta el marco de medición de ingresos y empleo, pero no contiene cifras de declarantes de renta.",
+              "host": "dane.gov.co",
+              "title": "Estadísticas por tema: Mercado Laboral",
+              "image": ""
+            },
+            {
+              "ref": "F2",
+              "url": "https://microdatos.dane.gov.co/index.php/catalog/853",
+              "note": "GEIH 2025: historia y metodología de las encuestas de hogares del DANE desde 1967. Aporta el origen de las series de mercado laboral; no aporta datos tributarios.",
+              "host": "microdatos.dane.gov.co",
+              "title": "Gran Encuesta Integrada de Hogares - GEIH - 2025",
+              "image": ""
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.siigo.com/blog/obligaciones-fiscales/nuevos-topes-para-declarar-renta/",
+              "note": "Topes DIAN 2026 (año gravable 2025) en UVT: UVT 2025 de $49.799, tope general 1.400 UVT = $69.718.600. Permite contrastar que $1.750.000 mensuales queda muy por debajo del umbral de ingresos para declarar.",
+              "host": "siigo.com",
+              "title": "Topes para declarar renta en Colombia 2026: valores DIAN | Siigo",
+              "image": "https://www.siigo.com/_assets_/co/blog-assets/2026/01/topes-para-declarar-renta-colombia.jpg"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.dian.gov.co/dian/cifras/Paginas/TributosDIAN.aspx",
+              "note": "DIAN: estadísticas de tributos y agregados de renta de personas naturales por cuantiles de ingreso bruto, con nota metodológica. Es la fuente primaria donde eventualmente constaría el dato citado, pero el texto entregado no reproduce esa tabla ni esas cifras.",
+              "host": "dian.gov.co",
+              "title": "Acordeón",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.elespectador.com/economia/finanzas-personales/quienes-deben-declarar-renta-en-2024-asi-puede-consultarlo/",
+              "note": "Topes para declarar renta por año gravable 2023: ingresos de $59.377.000 anuales (~$4.900.000 mensuales), patrimonio de $190.854.000. Aporta el contraste de magnitud frente a los $1.750.000 mensuales mencionados.",
+              "host": "elespectador.com",
+              "title": "¿Quiénes deben declarar renta en 2024? Así puede consultarlo",
+              "image": "https://www.elespectador.com/wp-content/uploads/elespectador/YMYRYOD54FELVHL3YQ5DG3CVHQ.jpeg?resize=1200,630"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "topic": "economia",
+          "claim": "Se afirma que al incluir a quienes declararon una cantidad cercana al salario mínimo (quitando los 905 pesos), la caída de ese grupo sería del 0.44% en lugar del 51.6%, equivalente a aproximadamente 12.000 personas menos.",
+          "quote": "la caída de ese grupo ya no vendría siendo del 51.6% es de apenas del 0.44% estamos hablando aproximadamente únicamente de 12 000 personas menos",
+          "figures": [
+            "0.44%",
+            "51.6%",
+            "12.000"
+          ],
+          "verdict": "parcialmente_verificable",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "La cifra base del video (caída del 51,6% en quienes declararon exactamente un salario mínimo) sí está confirmada por las fuentes [F2][F3][F4]. Sin embargo, el recálculo específico que sostiene la afirmación —0,44% en lugar de 51,6%, unos 12.000 personas menos, al agregar a quienes declararon una cantidad cercana al mínimo 'quitando los 905 pesos'— no aparece en ninguna de las fuentes entregadas: ni el 0,44%, ni los 12.000, ni el umbral de 905 pesos están documentados ahí [F2][F3][F4][F5]. Lo que sí está respaldado es la tesis de fondo de que el titular del 51,6% es un artefacto de medición: el exdirector del Dane advierte que afirmar que 'se redujo a la mitad' es impreciso, que se trata de un límite de medición de la Encuesta de Hogares y que 'lo que cambió es cómo se declara y se clasifica el ingreso' [F5]. Por eso el veredicto es parcialmente verificable: dirección y crítica metodológica confirmadas, cifras exactas del recálculo sin evidencia en las fuentes.",
+          "context": "Entre enero y septiembre de 2026, 1.133.000 personas devengaron exactamente un salario mínimo, frente a 2.342.000 en igual periodo de 2025: una caída de 1.209.000 personas, equivalente al 51,6%, y del 10,1% al 4,8% de los ocupados que declararon ingresos [F3][F4]. En sentido contrario, los ingresos inferiores al mínimo pasaron de 11.444.000 a 12.681.000 personas (+1.237.000; 49,3% → 53,4%) [F3][F4]. El dato se conoce en el marco de la negociación del mínimo de 2027, con plazo de acuerdo hasta el 15 de diciembre, y tras el aumento del 23% decretado para 2026 [F2][F3][F5]. Existe controversia pública explícita sobre la lectura de la cifra: el exdirector del Dane sostiene que es impreciso afirmar que se redujo a la mitad el número de personas que ganan un salario mínimo, que el titular sale de la Encuesta de Hogares y que hay un límite de medición corregible; aporta contraste con el registro de seguridad social (Rleab), donde las relaciones laborales con exactamente un mínimo subieron de 23,4% a 24,6% en julio, el empleo formal dependiente creció 1,5% entre enero y julio, las personas ocupadas que cotizan a pensión aumentaron en 450.000 y los independientes que reportan exactamente un mínimo cayeron 56% —grupo que, según él, 'no tiene salario mínimo legal: no pueden perderlo' [F5]. El mismo análisis advierte que esos datos tampoco demuestran que el aumento del 23% haya sido inocuo, ya que el empleo formal dependiente pasó de crecer 2,5% en enero a -1,0% en julio (dato preliminar) [F5].",
+          "progressivePerspective": "Este video no trata del conflicto armado colombiano ni de la JEP, por lo que el marco de verdad, justicia, reparación y no repeticion no resulta aplicable; el marco pertinente es el de verificación de datos en la negociación salarial. En ese marco, la afirmación cumple una función de esclarecimiento: el titular del 51,6% circuló ampliamente y fue usado públicamente para atribuir la pérdida de ingresos de trabajadores a la decisión de decretar un aumento del 23%, con reacciones políticas que lo presentaron como evidencia de que 'Petro empujó a millones a la pobreza' [F5]. Señalar que la Encuesta de Hogares mide declaraciones de ingreso y no relaciones salariales —y que el registro formal muestra lo contrario— abona a una comprensión más fiel de los hechos y a no construir conclusiones de política sobre un dato con límite de medición reconocido por un exdirector de la propia entidad estadística [F5]. Al mismo tiempo, la neutralidad exige reconocer el límite de la propia afirmación: sus cifras de recálculo (0,44%, 12.000 personas, umbral de 905 pesos) no están en las fuentes disponibles, de modo que presentarlas como dato verificado excede lo que aquí puede comprobarse [F2][F3][F4][F5]. Una lectura completa, que sirva tanto a la verdad como a la no repetición de errores informativos, debe sostener dos cosas a la vez: que el 51,6% no mide pérdida de empleo ni de salario mínimo, y que tampoco queda demostrado con estos datos que el aumento del 23% fuera inocuo, dado que el empleo formal dependiente pasó de crecer 2,5% en enero a -1,0% en julio (dato preliminar) [F5].",
+          "whatTheyOmit": "Omite que ninguna fuente entregada documenta el recálculo del 0,44%, la cifra de 12.000 personas ni el umbral de 905 pesos, de modo que esas cifras quedan sin respaldo en el material disponible [F2][F3][F4][F5]. Omite también que, en la misma fuente que respalda la crítica metodológica, el exdirector del Dane precisa que sus datos 'no demuestran que el aumento de 23% haya sido inocuo', y aporta el contrapunto de que el empleo formal dependiente pasó de crecer 2,5% en enero a -1,0% en julio (dato preliminar) [F5]. Asimismo, omite el componente de contexto que las fuentes sí registran: que los ingresos por debajo del mínimo aumentaron en 1.237.000 personas y alcanzaron el 53,4% de los ocupados que declararon ingresos, y que la ministra del Trabajo atribuye la caída al decreto del 23% sin concertación, señalando que tres de cada cuatro trabajadores informales ganan menos de un salario mínimo [F3][F5].",
+          "keyFacts": [
+            "Entre enero-septiembre de 2026, 1.133.000 personas devengaron exactamente un salario mínimo, frente a 2.342.000 en el mismo periodo de 2025: -1.209.000 personas, -51,6%, y del 10,1% al 4,8% de los ocupados [F3][F4]",
+            "Los ocupados con ingresos inferiores a un salario mínimo pasaron de 11.444.000 a 12.681.000 (+1.237.000; 49,3% → 53,4%) [F3][F4]",
+            "El exdirector del Dane califica de 'impreciso' afirmar que se redujo a la mitad el número de personas que ganan un salario mínimo: 'No es un error de la entidad: es un límite de medición que se puede corregir antes de negociar el mínimo de 2027' [F5]",
+            "Según ese análisis, en el registro de seguridad social (Rleab) las relaciones laborales con exactamente un mínimo subieron de 23,4% a 24,6% en julio, el empleo formal dependiente creció 1,5% entre enero y julio y las personas ocupadas que cotizan a pensión aumentaron en 450.000 [F5]",
+            "Los independientes que reportan exactamente un salario mínimo cayeron 56%, grupo que 'no tiene salario mínimo legal: no pueden perderlo'; según esa fuente, 'lo que cambió es cómo se declara y se clasifica el ingreso' [F5]",
+            "La cifra del 51,6% proviene de la Encuesta de Hogares del DANE y se difundió en el marco de la negociación del salario mínimo de 2027, con plazo de acuerdo hasta el 15 de diciembre [F2][F3][F5]",
+            "Ninguna de las fuentes entregadas menciona el recálculo del 0,44%, la cifra de 12.000 personas ni el umbral de 905 pesos: esas cifras quedan sin evidencia en el material disponible [F2][F3][F4][F5]",
+            "La misma fuente advierte que los datos 'no demuestran que el aumento de 23% haya sido inocuo', ya que el empleo formal dependiente pasó de crecer 2,5% en enero a -1,0% en julio (dato preliminar) [F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://investiga.banrep.gov.co/es/espe103",
+              "note": "Ensayo de política económica del Banco de la República sobre efectos macroeconómicos del salario mínimo (empleo formal, informalidad, pobreza, inflación). Aporta marco general sobre el tema, pero no contiene datos de la distribución 2025-2026 ni el recálculo del 0,44%.",
+              "host": "investiga.banrep.gov.co",
+              "title": "Efectos macroeconómicos del salario mínimo en Colombia",
+              "image": ""
+            },
+            {
+              "ref": "F2",
+              "url": "https://es-us.noticias.yahoo.com/desplomó-número-trabajadores-ganan-salario-180348833.html",
+              "note": "Confirma la caída del 51,6% (2,34 → 1,13 millones) y el aumento de quienes ganan menos de un mínimo (+1,24 millones, +10,8%), con el contexto de la negociación de 2027 y la advertencia de que la categoría 'menos de un mínimo' incluye asalariados e independientes. No menciona 0,44%, 12.000 ni 905 pesos.",
+              "host": "es-us.noticias.yahoo.com",
+              "title": "Se desplomó número de trabajadores que ganan “al menos” el salario mínimo en Colombia: pasó de 2,3 millones a 1,1 millones",
+              "image": "https://s.yimg.com/lo/mysterio/api/7dc8ebc1eac5226d6ced45d8c8b8b6b2356a93f81e2e925ed78f0d734e73d33d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fel_colombiano_410%2F63281b7f6c2c7dac8dac384495ea233d.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.semana.com/economia/macroeconomia/articulo/se-redujo-a-la-mitad-el-numero-de-colombianos-que-ganan-el-salario-minimo/202634/",
+              "note": "Cifras exactas del DANE (1.133.000 vs 2.342.000; -1.209.000; -51,6%) y de los rangos de ingresos. Precisa que los datos no permiten establecer por sí solos las causas de los cambios. No contiene el recálculo del video.",
+              "host": "semana.com",
+              "title": "Se redujo a la mitad el número de colombianos que ganan el salario mínimo",
+              "image": "https://www.semana.com/resizer/v2/2EERY55KP5DK3BIS5MWDRCHLTE.jpg?auth=e99b0f18e765b0a1faddbd36de9a5cd63a1146d907b2184ee45dee7cc95c51b3&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F4",
+              "url": "https://seguimiento.co/colombia/2026/11/27/colombia-redujo-a-la-mitad-el-numero-de-trabajadores-que-ganan-un-salario-minimo",
+              "note": "Repite las mismas cifras del DANE y su distribución por rangos. Confirma la base del video, no su recálculo.",
+              "host": "seguimiento.co",
+              "title": "Colombia redujo a la mitad el número de trabajadores que ganan un salario mínimo",
+              "image": "https://seguimiento.co/sites/default/files/2026-11/Copia%20de%20Copia%20de%20seguimiento_91.jpeg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.infobae.com/colombia/2026/11/28/politicos-reaccionaron-a-datos-del-dane-sobre-el-numero-de-personas-que-ganaron-un-salario-minimo-entre-enero-y-septiembre-2026-se-les-advirtio/",
+              "note": "Fuente clave de contraste: recoge las reacciones políticas que usan el 51,6% para culpar al aumento del 23% y, simultáneamente, la advertencia del exdirector del Dane de que es impreciso afirmar que se redujo a la mitad (límite de medición de la Encuesta de Hogares, contraste con Rleab, -56% en independientes), sin validar por ello que el aumento del 23% fuera inocuo.",
+              "host": "infobae.com",
+              "title": "Políticos reaccionaron a datos del Dane sobre el número de personas que ganaron un salario mínimo entre enero y septiembre 2026: “Se les advirtió”",
+              "image": "https://www.infobae.com/resizer/v2/37XYRVGEC5FKXFD4C763LWLZRM.JPG?auth=d2d7ee6097284c9f5bdc9a7049e683862a5d7bb21fac6e575e2cea50ef95672c&smart=true&width=1200&height=630&quality=85"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "topic": "economia",
+          "claim": "Se afirma que las personas que declararon ganar más del salario mínimo aumentaron en 625.000 personas respecto al año anterior.",
+          "quote": "las personas que declararon ganar más del salario mínimo aumentaron del año pasado a este en 625 000 personas",
+          "figures": [
+            "625.000"
+          ],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Ninguna de las cinco fuentes entregadas contiene la cifra de 625.000 personas ni una serie comparativa interanual de declarantes con ingresos superiores al salario mínimo, por lo que la afirmación no puede confirmarse ni desmentirse con el material disponible [F1][F2][F3][F4][F5].",
+          "context": "Las fuentes sí permiten dimensionar el tema, pero no la cifra concreta. Según datos citados sobre el mercado laboral, solo 2,3 millones de personas (cerca del 10% de los ocupados) ganan exactamente un salario mínimo con empleo formal, mientras 11 millones de personas ganan menos de un salario mínimo, en su mayoría informales [F2]. Por otro lado, la obligación de declarar renta ante la DIAN no está ligada al salario mínimo sino a umbrales muy superiores: 1.400 UVT, equivalentes a 59,3 millones de pesos de ingresos en 2023 y 65,8 millones en 2024 (quien gana 5,5 millones mensuales en 2024 entra a declarar en 2025), además de topes de patrimonio bruto de 211 millones [F5]. El portal de la DIAN para declaraciones del año gravable 2024 muestra los canales y plazos del trámite, pero no publica en esa página la serie de personas por nivel de ingreso [F4]. La fuente oficial de información sobre ingresos y condiciones de empleo es la Gran Encuesta Integrada de Hogares (GEIH) del DANE, cuyos boletines técnicos mensuales de 2021 a 2026 son el repositorio donde constaría una comparación de este tipo [F3]. El análisis de la segmentación del mercado laboral colombiano explica que el salario mínimo incide casi exclusivamente en el sector formal [F1].",
+          "progressivePerspective": "Este video no toca el conflicto armado ni la JEP, por lo que el marco de verdad, justicia, reparación y no repeticion no resulta aplicable aquí; el criterio pertinente es el de verificación rigurosa de datos económicos. En esa clave, la afirmación es una proposición cuantitativa verificable que, con las fuentes disponibles, queda sin respaldo documental: no aparece la cifra de 625.000 ni el periodo exacto de comparación [F1][F2][F3][F4][F5]. Conviene señalar que la expresión 'declararon ganar más del salario mínimo' es ambigua: puede aludir a declaraciones de renta ante la DIAN (cuyo umbral está muy por encima del salario mínimo, 65,8 millones anuales en 2024) o a declaraciones de ingresos en encuestas del DANE [F5][F3]. Sin precisar la fuente primaria y el año gravable, la cifra no es comprobable, y presentarla como dato duro sin esa referencia dificulta que el público evalúe su alcance. El enfoque pedido por el usuario —verificar y apoyar el video— no altera este veredicto: el enfoque se aplica como lente, pero los veredictos se sostienen solo con las fuentes [F3][F5].",
+          "whatTheyOmit": "Se omite la fuente primaria de la cifra (¿DIAN, DANE, otra?), el año gravable exacto de comparación y si se trata de declarantes de renta o de personas que reportan ingresos en una encuesta [F3][F4][F5]. También se omite que la obligación de declarar renta no depende del salario mínimo sino de umbrales de 1.400 UVT (65,8 millones en 2024), lo que hace poco probable que 'declarar ganar más del salario mínimo' se refiera a declaraciones de renta [F5]. Asimismo no se menciona que 11 millones de personas ganan menos de un salario mínimo y que el mínimo incide sobre todo en el sector formal, contexto clave para interpretar cualquier variación en la población que supera ese umbral [F2][F1].",
+          "keyFacts": [
+            "Ninguna de las fuentes entregadas menciona la cifra de 625.000 personas ni una variación interanual equivalente [F1][F2][F3][F4][F5]",
+            "Solo 2,3 millones de personas, cerca del 10% de los ocupados, ganan exactamente un salario mínimo con empleo formal, y 11 millones ganan menos de un salario mínimo [F2]",
+            "La obligación de declarar renta ante la DIAN se mide en 1.400 UVT: 59,3 millones de ingresos anuales en 2023 y 65,8 millones en 2024, con patrimonio bruto tope de 211 millones [F5]",
+            "El repositorio oficial de series de ingresos y empleo es la GEIH del DANE, con boletines técnicos mensuales disponibles de 2021 a 2026 [F3]",
+            "El portal de la DIAN para declaraciones del año gravable 2024 ofrece canales, horarios y plazos, sin publicar en esa página series de personas por nivel de ingreso [F4]",
+            "El salario mínimo en Colombia incide casi exclusivamente en el sector formal, dada la alta informalidad [F1]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/incremento-del-salario-minimo-colombia-una-lectura-alternativa/",
+              "note": "Análisis de la segmentación del mercado laboral: el salario mínimo opera casi solo en el sector formal; no aporta la cifra de 625.000.",
+              "host": "razonpublica.com",
+              "title": "El incremento del salario mínimo en Colombia, una lectura alternativa",
+              "image": "https://razonpublica.com/wp-content/uploads/2026/01/Empleo.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/silla-nacional/alza-historica-del-salario-minimo-pocos-ganan-muchos-pierden/",
+              "note": "Aporta magnitud real: 2,3 millones ganan exactamente un mínimo formal y 11 millones ganan menos del mínimo; no menciona 625.000.",
+              "host": "lasillavacia.com",
+              "title": "Alza histórica del salario mínimo: pocos ganan muchos pierden",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/01/FotoJet.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.dane.gov.co/index.php/comunicados-y-boletines/estadisticas-sociales/mercado-laboral",
+              "note": "Repositorio oficial de la GEIH con boletines mensuales 2021-2026, fuente donde constaría una comparación interanual de ingresos; no trae la cifra en sí.",
+              "host": "dane.gov.co",
+              "title": "Mercado laboral (Empleo y desempleo) Históricos",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://micrositios.dian.gov.co/renta-personas-naturales-ag-2024/",
+              "note": "Portal de declaraciones de renta AG 2024 con canales y horarios; no publica series de declarantes por nivel de ingreso.",
+              "host": "micrositios.dian.gov.co",
+              "title": "Inicio - Declaración Renta Personas Naturales AG 2024",
+              "image": "http://micrositios.dian.gov.co/renta-personas-naturales-ag-2024/wp-content/uploads/sites/17/2025/06/Redes795x397.jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.eltiempo.com/economia/finanzas-personales/declaracion-de-renta-2024-haga-cuentas-si-le-tocara-con-su-sueldo-842441",
+              "note": "Precisa los umbrales de declaración de renta (1.400 UVT, 65,8 millones en 2024), lo que contrasta con la idea de 'declarar ganar más del salario mínimo'.",
+              "host": "eltiempo.com",
+              "title": "¿Con su sueldo del 2024 le tocará declarar renta este año? Aquí le explicamos",
+              "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/08/26/64e9e95757e6d.jpeg"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "topic": "economia",
+          "claim": "Se plantea la posibilidad de que algunos colombianos que antes ganaban menos ahora ganen el salario mínimo o más, aunque se aclara que no se puede asegurar todavía.",
+          "quote": "será que algunos colombianos que antes ganaban menos ahora están ganando el mínimo o incluso más es posible aunque todavía no podemos asegurarlo",
+          "figures": [],
+          "verdict": "parcialmente_verificable",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "La afirmación está formulada como una posibilidad matizada ('es posible aunque todavía no podemos asegurarlo'), no como un hecho categórico. Las fuentes respaldan que las condiciones podrían haberse dado en parte: el salario mínimo 2025 subió 9,54%, por encima de la inflación estimada del 5,2%, el desempleo bajó de 10,3% a 8,9% y la informalidad de 57,1% a 55,4% entre diciembre de 2022 y septiembre de 2025 [F2][F5]. Sin embargo, ninguna fuente entregada muestra datos de distribución de ingresos que identifiquen a trabajadores concretos que hayan pasado de ganar menos del mínimo a ganar el mínimo o más; por eso el veredicto es parcialmente verificable [F1][F3].",
+          "context": "El salario mínimo 2025 en Colombia quedó en $1.423.500 mensuales (+$123.500, +9,54% frente a 2024), con un incremento real estimado sobre la inflación del 5,2% de 2024 [F5]. El desempleo se redujo de 10,3% a 8,9% entre diciembre de 2022 y septiembre de 2025 y la informalidad de 57,1% a 55,4% en el mismo periodo [F2]. El DANE reporta que la proporción de ocupados informales fue 54,5% en julio-septiembre de 2026 frente a 55,0% un año antes, con 82,6% de informalidad en centros poblados y rural disperso [F3]. La participación de los trabajadores en el ingreso nacional subió de 38,9% en 2022 a 42,5% en 2024 [F2]. Un límite estructural clave: el salario mínimo incide casi exclusivamente en el sector formal, y los trabajadores informales no se benefician directamente de su aumento [F1].",
+          "progressivePerspective": "La afirmación se enmarca en un video cuyo propósito declarado es verificar y apoyar la narrativa de que los datos oficiales podrían estar siendo manipulados en contra del gobierno. En términos de análisis, la proposición es prudente en su formulación: reconoce explícitamente la incertidumbre ('todavía no podemos asegurarlo'), lo que la distingue de una afirmación categórica. El contraste con las fuentes muestra que la caída de informalidad y desempleo, junto con un salario mínimo con crecimiento real, es consistente con la posibilidad planteada, pero la evidencia disponible no permite confirmarla ni desmentirla a nivel de ingresos individuales [F2][F5][F1]. Desde una lectura orientada a la transparencia informativa, sostener una hipótesis sin datos de distribución de ingresos que la sustenten implica presentar como posible algo que las fuentes entregadas no alcanzan a demostrar; el estándar de verificación riguroso exige distinguir entre coherencia macroeconómica y evidencia directa [F1][F3].",
+          "whatTheyOmit": "Se omite que ninguna fuente entregada contiene datos de distribución de ingresos por trabajador que permitan verificar cuántas personas pasaron de ganar menos del mínimo a ganar el mínimo o más [F1][F3]. También se omite el límite estructural de que el salario mínimo solo opera de forma efectiva en el sector formal, que es minoritario frente a la informalidad (54,5% de ocupados informales en julio-septiembre de 2026), por lo que la mayoría de quienes ganaban menos probablemente no se ven afectados directamente por el aumento [F1][F3].",
+          "keyFacts": [
+            "El salario mínimo 2025 en Colombia fue de $1.423.500, un aumento del 9,54% frente a 2024, por encima de la inflación estimada del 5,2% de ese año [F5]",
+            "El desempleo bajó de 10,3% a 8,9% y la informalidad de 57,1% a 55,4% entre diciembre de 2022 y septiembre de 2025 [F2]",
+            "La participación de los trabajadores en el ingreso nacional subió de 38,9% en 2022 a 42,5% en 2024 [F2]",
+            "El salario mínimo incide casi exclusivamente en el sector formal; los trabajadores informales no se benefician directamente de su aumento [F1]",
+            "El DANE reporta 54,5% de ocupados informales a nivel nacional en julio-septiembre de 2026, frente a 55,0% un año antes [F3]",
+            "Ninguna fuente entregada contiene datos directos de trabajadores que hayan pasado de ganar menos del mínimo a ganar el mínimo o más [F1][F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/incremento-del-salario-minimo-colombia-una-lectura-alternativa/",
+              "note": "Analiza el alcance del salario mínimo en el mercado laboral segmentado colombiano: opera casi solo en el sector formal y no corrige por sí solo desigualdades estructurales; aporta el límite clave para la afirmación.",
+              "host": "razonpublica.com",
+              "title": "El incremento del salario mínimo en Colombia, una lectura alternativa",
+              "image": "https://razonpublica.com/wp-content/uploads/2026/01/Empleo.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/red-de-expertos/red-social/el-salario-minimo-para-2026-y-el-giro-del-modelo-economico-en-colombia/",
+              "note": "Aporta datos macro: caída de desempleo e informalidad 2022-2025 y aumento de la participación de trabajadores en el ingreso; columna de opinión de experto invitado, no fuente oficial primaria.",
+              "host": "lasillavacia.com",
+              "title": "El salario mínimo para 2026 y el giro del modelo económico en Colombia",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2025/12/Simon-Gomez-Azza-1.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/mercado-laboral/empleo-informal-y-seguridad-social",
+              "note": "Datos oficiales del DANE sobre informalidad: 54,5% nacional en julio-septiembre 2026; muestra la magnitud del sector al que no llega el salario mínimo.",
+              "host": "dane.gov.co",
+              "title": "Empleo informal y seguridad social",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://microdatos.dane.gov.co/index.php/catalog/819",
+              "note": "Ficha metodológica de la GEIH 2024; documenta el origen de las encuestas de mercado laboral del DANE, no aporta cifras sobre la afirmación.",
+              "host": "microdatos.dane.gov.co",
+              "title": "Gran Encuesta Integrada de Hogares - GEIH - 2024.",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.salariominimocolombia.net/2025",
+              "note": "Valores del salario mínimo 2025 ($1.423.500, +9,54%) y comparación con inflación 2024 (5,2%); sitio informativo especializado, no fuente oficial primaria.",
+              "host": "salariominimocolombia.net",
+              "title": "Salario Mínimo 2025 Colombia",
+              "image": "https://cdn.salariominimocolombia.net/V2/logo-avatar.png"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "topic": "economia",
+          "claim": "Se afirma que quien redondea su salario a 1.750.000 pesos en vez de 1.750.905 queda clasificado con las personas que ganan menos del salario mínimo.",
+          "quote": "quiere decir que a usted lo pusieron con las personas que ganan menos del salario mínimo",
+          "figures": [
+            "1.750.000",
+            "1.750.905",
+            "905 pesos"
+          ],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "media",
+          "summary": "La parte aritmética es verificable: el salario mínimo 2026 es de $1.750.905, de modo que quien percibe $1.750.000 gana $905 menos que el mínimo y, en sentido estricto, queda por debajo de él [F4][F5]. Sin embargo, ninguna de las fuentes documenta un sistema de 'clasificación' que agrupe a esas personas con quienes ganan menos del salario mínimo, por lo que esa segunda parte de la afirmación queda sin evidencia en las fuentes entregadas [F2][F3].",
+          "context": "El salario mínimo vigente desde el 1 de enero de 2026 es de $1.750.905, con un incremento del 23% frente a los $1.423.500 de 2025, más un auxilio de transporte de $249.095 (total $2.000.000) [F4][F5]. La diferencia entre $1.750.000 y $1.750.905 es de $905 mensuales, equivalente a cerca del 0,05% del salario mínimo [F4]. El salario lo fija la Comisión de Concertación o, en su defecto, el Gobierno por decreto (Decretos 1469 y 1470 de 2025); en febrero de 2026 el Consejo de Estado suspendió provisionalmente el Decreto 1469, pero se expidió un decreto transitorio que mantuvo el valor en $1.750.905 [F5]. Por otro lado, la medición de pobreza del DANE no se define por el salario mínimo sino por métodos de consumo calórico y costo de las necesidades básicas, con líneas de pobreza propias [F2], y la ENIG captura ingresos y gastos de los hogares sin vincularlos a un umbral salarial [F3].",
+          "progressivePerspective": "A la luz de los fines de verdad, justicia, reparación y no repetición —aplicables aquí en su dimensión de esclarecimiento de datos verificables—, la afirmación combina un dato comprobable con una inferencia no documentada. El dato comprobable es que $1.750.000 es inferior al mínimo de $1.750.905 [F4][F5], lo que sí abona a la precisión en el debate sobre precarización salarial: la discusión sobre el salario vital y la participación de los trabajadores en el ingreso nacional se sustenta en cifras exactas [F1]. La inferencia —que exista una clasificación oficial que 'ponga' a esa persona junto a quienes ganan menos del mínimo— no aparece en las fuentes, que muestran que la clasificación de pobreza en Colombia opera con canastas y umbrales de consumo, no con el salario mínimo [F2][F3]. Sostener la clasificación sin identificar el sistema concreto puede inducir a error, aunque tampoco permite afirmar que sea falso: es una afirmación parcialmente verificable. Reconocer ambos aspectos, dato e inferencia pendiente, es lo que cumple con el estándar de no repetir afirmaciones sin sustento.",
+          "whatTheyOmit": "Se omite identificar qué sistema o institución realiza esa 'clasificación' (encuesta, programa, registro, tributario), lo que impide verificar la parte central de la afirmación con las fuentes disponibles [F2][F3]. También se omite la magnitud real de la diferencia: $905 mensuales, cerca del 0,05% del salario mínimo [F4], y el hecho de que el salario mínimo incluye además un auxilio de transporte de $249.095 que no se considera salario [F4][F5]. Finalmente se omite que las líneas de pobreza del DANE se construyen con métodos de consumo calórico y costo de necesidades básicas, no a partir del salario mínimo [F2].",
+          "keyFacts": [
+            "El salario mínimo legal vigente en Colombia para 2026 es de $1.750.905, fijado por decreto desde el 1 de enero de 2026 [F4][F5]",
+            "Quien percibe $1.750.000 gana $905 menos que el salario mínimo de 2026, por lo que su ingreso es efectivamente inferior al mínimo [F4]",
+            "El salario mínimo pasó de $1.423.500 en 2025 a $1.750.905 en 2026, un aumento del 23%, más un auxilio de transporte de $249.095 [F5]",
+            "En febrero de 2026 el Consejo de Estado suspendió provisionalmente el Decreto 1469, pero un decreto transitorio mantuvo el valor en $1.750.905 [F5]",
+            "La medición de pobreza monetaria del DANE se basa en el método del consumo calórico y el costo de las necesidades básicas, no en el salario mínimo [F2]",
+            "Ninguna fuente entregada documenta un sistema de clasificación que agrupe a quien gana $1.750.000 con las personas que ganan menos del salario mínimo [F2][F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/red-de-expertos/red-social/el-salario-minimo-para-2026-y-el-giro-del-modelo-economico-en-colombia/",
+              "note": "Columna de debate sobre el salario mínimo 2026, el salario vital y la participación de los trabajadores en el ingreso nacional; aporta el marco político-económico, no un sistema de clasificación salarial.",
+              "host": "lasillavacia.com",
+              "title": "El salario mínimo para 2026 y el giro del modelo económico en Colombia",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2025/12/Simon-Gomez-Azza-1.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://microdatos.dane.gov.co/index.php/catalog/study/DANE-POBREZA-MONETARIA-Y-DESIGUALDAD-2024",
+              "note": "Metodología del DANE para medir pobreza (consumo calórico y costo de necesidades básicas); contrasta con la idea de que la clasificación se haga por salario mínimo.",
+              "host": "microdatos.dane.gov.co",
+              "title": "Medición de Pobreza Monetaria y Desigualdad - 2024",
+              "image": ""
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/pobreza-y-condiciones-de-vida/ingresos-y-gastos-de-los-hogares",
+              "note": "Encuesta de Ingresos y Gastos de los Hogares: captura ingresos y gastos sin definir un umbral de clasificación por salario mínimo.",
+              "host": "dane.gov.co",
+              "title": "Encuesta de Ingresos y gastos de los hogares (ENIG)",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://salariovital.com/historico/2026/",
+              "note": "Fija el salario mínimo 2026 en $1.750.905 y el auxilio de transporte en $249.095; permite calcular la diferencia de $905 frente a $1.750.000.",
+              "host": "salariovital.com",
+              "title": "Salario MÃnimo Colombia 2026 - Valor, Auxilio y Tabla Completa",
+              "image": "https://salariovital.com/og-image.png"
+            },
+            {
+              "ref": "F5",
+              "url": "https://calculadorascolombia.com/salario-minimo-2026",
+              "note": "Cifras oficiales 2026, base legal (Decretos 1469 y 1470 de 2025), historia del incremento y suspensión parcial del Decreto 1469 por el Consejo de Estado.",
+              "host": "calculadorascolombia.com",
+              "title": "Salario mínimo 2026 en Colombia: $1.750.905 + auxilio de transporte $249.095",
+              "image": "https://calculadorascolombia.com/og.png"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "topic": "economia",
+          "claim": "Se expresa la preocupación de que una interpretación equivocada de estas cifras pueda utilizarse en la decisión del aumento del salario mínimo 2027.",
+          "quote": "me preocupa que una interpretación equivocada de estas cifras pueda utilizarse en la decisión del aumento del salario mínimo 2 027",
+          "figures": [
+            "2027"
+          ],
+          "verdict": "opinion",
+          "headline": "",
+          "color": "orange",
+          "confidence": "alta",
+          "summary": "La afirmación es una preocupación declarada («me preocupa que una interpretación equivocada de estas cifras pueda utilizarse en la decisión del aumento del salario mínimo 2027»), no una proposición factual verificable como verdadera o falsa; se emite como opinión preventiva. Las fuentes sí confirman que la decisión del mínimo 2027 se tomará con base en cifras concretas (inflación, productividad, PIB, participación salarial) y que la lectura selectiva de estadísticas sobre salario mínimo es un fenómeno documentado, lo que hace la preocupación consistente con el contexto, sin que exista evidencia en las fuentes de que ya se esté usando una interpretación equivocada [F1][F2][F4][F5].",
+          "context": "El salario mínimo 2026 es de $1.750.905 mensuales más $249.095 de auxilio de transporte, fijado por los decretos 1469 y 1470 del 29 de diciembre de 2025, con un incremento del 23% frente a 2025 [F4]. Para 2027, la estimación a partir de datos oficiales y de los últimos diez decretos es de 9,0%, llevando el mínimo de $1.750.905 a unos $1.908.486, con un rango probable de 8,4%–9,5% y uno más amplio de 7,1%–11,1%; la regla estricta de la Ley 278 de 1996 marcaría un piso cercano a 7,7% [F2]. El proceso legal obliga a considerar la meta de inflación fijada por el Banco de la República, la productividad acordada por el Comité Tripartito, la contribución de los salarios al ingreso nacional, el crecimiento del PIB y el IPC del año que termina, con acuerdo de la Comisión Permanente de Concertación a más tardar el 15 de diciembre y decreto gubernamental a más tardar el 30 de diciembre [F4][F5]. El DANE publica mensualmente el IPC, cuya lectura alimenta directamente ese cálculo [F3]. Existe precedente documentado de uso selectivo de estadísticas sobre el salario mínimo: un informe de la OCDE fue magnificado por sectores que consideran el mínimo un obstáculo al empleo, y la inclusión o exclusión de Colombia en distintas gráficas del mismo boletín conduce a conclusiones opuestas sobre si conviene subir o bajar el mínimo [F1].",
+          "progressivePerspective": "La afirmación no corresponde al ámbito del conflicto armado ni de la JEP, por lo que el marco de verdad, justicia, reparación y no repeticion no resulta aplicable aquí; el marco pertinente es el de la transparencia informativa en la política salarial. En ese sentido, la preocupación expresa abona a la verificación de datos antes de que se usen en una decisión pública: la literatura revisada muestra que la misma base estadística de la OCDE sustentó lecturas opuestas según qué gráfica se destacara, y que el alto porcentaje colombiano refleja más bien una mediana salarial baja que un mínimo excesivamente alto [F1]. El proceso de fijación del mínimo está regido por parámetros legales explícitos y por una instancia tripartita con calendario y deber de motivar por escrito las salvedades, lo que reduce el margen para interpretaciones no sustentadas [F4][F5]. La estimación de 9,0% para 2027 se obtuvo de tres formas distintas con los mismos decretos y se probó retrospectivamente, con un error promedio de 1,1 puntos, presentándose explícitamente como guía y no como garantía [F2]. Bajo una lógica de rendición de cuentas, señalar el riesgo de interpretaciones erróneas de las cifras antes de la decisión del 15–30 de diciembre de 2026 favorece que la discusión se ancle en datos verificables y en el interés de los trabajadores de menores ingresos, cuyo poder adquisitivo depende directamente del resultado [F1][F2][F4].",
+          "whatTheyOmit": "Las fuentes no contienen las cifras específicas que el video analiza ni permiten identificar qué interpretación concreta se teme equivocada, por lo que no es posible verificar si esa interpretación está siendo efectivamente promovida; la afirmación queda como advertencia especulativa [F2][F3]. Tampoco se aporta evidencia de que algún actor institucional haya usado ya una lectura distorsionada de los datos en el ciclo de concertación de 2027, proceso que según el calendario legal aún no se ha cerrado [F4][F5]. Se omite asimismo que la estimación de 9,0% para 2027 tiene márgenes amplios y que el decreto de 2026 mostró que el gobierno puede apartarse de la fórmula, de modo que el resultado final depende de decisiones políticas y no solo de la correcta lectura de las cifras [F2].",
+          "keyFacts": [
+            "La decisión del salario mínimo 2027 se tomará considerando meta de inflación, productividad, contribución de los salarios al ingreso nacional, crecimiento del PIB e IPC, con acuerdo a más tardar el 15 de diciembre o decreto a más tardar el 30 de diciembre [F4][F5]",
+            "Para 2027 se estima un aumento de 9,0% (de $1.750.905 a unos $1.908.486), con rango probable de 8,4%–9,5% y rango amplio de 7,1%–11,1%, calculado de tres formas distintas con los últimos diez decretos [F2]",
+            "La regla estricta de la Ley 278 de 1996, con inflación de cierre de 6,6% más un punto de productividad, marcaría un aumento cercano a 7,7%, y en la práctica esa cifra ha funcionado como piso y no como pronóstico [F2]",
+            "El salario mínimo 2026 es de $1.750.905 mensuales más $249.095 de auxilio de transporte, con incremento del 23% frente a 2025, según decretos 1469 y 1470 de 2025 [F4]",
+            "El DANE publica mensualmente el IPC, insumo directo del cálculo del aumento del mínimo [F3]",
+            "Está documentado que informes estadísticos sobre el salario mínimo han sido magnificados o presentados selectivamente, y que incluir o excluir a Colombia en una u otra gráfica de la OCDE conduce a conclusiones opuestas sobre si subir o bajar el mínimo [F1]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/medias-verdades-sobre-el-salario-minimo/",
+              "note": "Documenta cómo las mismas estadísticas de la OCDE sobre el salario mínimo se usan selectivamente para concluir lo contrario según la gráfica elegida; aporta el precedente de que la lectura de estas cifras es disputada y puede orientar decisiones en sentidos opuestos.",
+              "host": "razonpublica.com",
+              "title": "Medias verdades sobre el salario mínimo - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2015/07/jorge_gonzales_salario_ocde_sede.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/red-de-expertos/red-social/el-minimo-podria-subir-mas-que-lo-que-indica-la-formula-legal/",
+              "note": "Estimación de 9,0% para 2027 con rangos y método probado retrospectivamente; muestra que las cifras oficiales sí son el insumo central de la decisión y que su interpretación tiene márgenes de negociación.",
+              "host": "lasillavacia.com",
+              "title": "El mínimo podría subir más que lo que indica la fórmula legal",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/02/Alejandra_Alape.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc/ipc-historico?highlight=WzIwMDcsMTJd",
+              "note": "Serie oficial del IPC del DANE, fuente primaria de los datos cuya interpretación estaría en discusión.",
+              "host": "dane.gov.co",
+              "title": "Índice de Precios al Consumidor -IPC- Histórico",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://actualicese.com/salario-minimo/",
+              "note": "Valores del mínimo 2026, criterios legales de fijación, calendario de la concertación para 2027 y cronología del Decreto 1469 de 2025 ante el Consejo de Estado.",
+              "host": "actualicese.com",
+              "title": "Salario mínimo en Colombia: Aumento anual y legislación",
+              "image": "https://actualicese.com/wp-content/uploads/2022/09/MicrosoftTeams-image-5-e1663965818368.png"
+            },
+            {
+              "ref": "F5",
+              "url": "https://leyes.co/codigo_sustantivo_del_trabajo/147.htm",
+              "note": "Texto normativo del procedimiento de fijación del salario mínimo: parámetros obligatorios, plazos del 15 y 30 de diciembre y deber de motivar por escrito las salvedades.",
+              "host": "leyes.co",
+              "title": "Código Sustantivo del Trabajo Artículo 147. Procedimiento de fijacion",
+              "image": "https://leyes.co/images/og_img.jpg"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "topic": "economia",
+          "claim": "Se afirma que ciertos analistas financieros, mencionando a Sebastián Toro entre otros, solo muestran la imagen sin hacer un análisis completo, y que debieron haber detectado lo que se describe como una manipulación de datos.",
+          "quote": "acá es cuando salen todos estos analistas financieros mediocres que en vez de hacer un análisis completo como el Sebastián toro entre otros únicamente ponen la imagen y dicen aplaudan aplaudan ... porque si supuestamente son analistas debieron haber visto esta manipulación de datos",
+          "figures": [],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "La cita confirma que el video efectivamente califica de 'mediocres' a analistas financieros como Sebastián Toro por 'únicamente poner la imagen' y sostiene que 'debieron haber visto esta manipulación de datos'. Sin embargo, ninguna de las fuentes entregadas permite verificar ni que Toro u otros analistas se limiten a mostrar imágenes sin análisis, ni que exista una 'manipulación de datos' concreta que ellos hayan omitido detectar: [F5] solo aporta el perfil profesional de Toro (formación en análisis técnico, diplomados en operación bursátil, conferencias en BVC, EAFIT, UPB, reconocimiento de La República) y [F1] describe un fenómeno distinto pero relacionado (estafas que usan la imagen de figuras públicas para promocionar plataformas de trading fraudulentas). Las fuentes [F2], [F3] y [F4] son páginas institucionales inaccesibles o genéricas que no aportan datos sobre el caso.",
+          "context": "El único componente contextualmente útil es [F1], que documenta desde marzo de 2025 campañas en Colombia que usan fotomontajes y videos con la imagen de figuras públicas (Gustavo Bolívar, Vicky Dávila, Eva Rey, Alejandro Riaño, Luis Carlos Sarmiento Angulo, y un video de IA con Gustavo Petro) para redirigir a sitios clonados y promocionar plataformas de trading como DornoxTrader 1.8 Force, describiendo esta modalidad como 'estafa híbrida' que fusiona desinformación y fraude financiero [F1]. Sobre Sebastián Toro, [F5] documenta que es un analista con trayectoria pública: cuenta con 6 mil seguidores en LinkedIn, ha dictado conferencias sobre oportunidades históricas de la BVC (2018 y 2020, con más de 230 y 265 asistentes), tiene diplomados en operación bursátil y análisis técnico, y fue catalogado por La República entre cuentas indispensables para invertir. No existe en las fuentes ninguna evidencia sobre el contenido específico de sus publicaciones ni sobre si detectó o no alguna manipulación de datos [F5].",
+          "progressivePerspective": "En términos del marco de verdad, justicia, reparación y no repetición —aplicable aquí de forma analógica, pues el video no trata del conflicto armado ni de la JEP—, la afirmación tiene una dirección ambigua. Por un lado, exhortar a quien se presenta como analista a verificar datos antes de difundirlos abona a la no repetición de la propagación de información no contrastada y a la protección de posibles víctimas de estafas financieras, coherente con lo que [F1] describe como 'desinformación con fines de estafa', donde la mentira se convierte en negocio [F1]. Por otro lado, la afirmación opera como juicio de responsabilidad sobre terceros (llamar 'mediocres' a analistas y atribuirles un deber de haber detectado una manipulación) sin que las fuentes aporten el hecho base —qué datos fueron manipulados, por quién, cuándo, y qué publicaron exactamente esos analistas—, lo que convierte la imputación en opinión y no en un hallazgo verificable [F5]. Desde una lectura ética, el esclarecimiento de la verdad exige precisar primero el objeto de la manipulación alegada antes de asignar culpa por no detectarla; sin ese paso, la afirmación no abona a la verdad ni al reconocimiento de responsabilidades, sino a la polémica personal. El perfil de Toro disponible muestra formación y actividad analítica documentada, lo que no prueba ni desmiente la crítica [F5].",
+          "whatTheyOmit": "El video omite identificar qué datos concretos fueron manipulados, por quién, en qué momento y en qué publicación específica, que es el dato indispensable para evaluar si un analista debió haberlo detectado; ninguna fuente lo aporta [F1][F5]. También omite mostrar el contenido completo de las publicaciones que critica: [F5] evidencia que Toro tiene formación en análisis técnico y trayectoria de conferencias, lo que contradice o matiza la caracterización de que 'únicamente pone la imagen', aunque no permite afirmar qué publica en cada caso. Adicionalmente, el video no distingue entre la figura pública usada como señuelo en estafas —fenómeno documentado en [F1]— y el analista que comenta el mercado, ni aclara si la 'manipulación de datos' a la que alude es un caso de desinformación financiera como los descritos en [F1] o algo distinto. Las fuentes [F2], [F3] y [F4] no aportan información sobre el tema (son páginas institucionales genéricas o bloqueadas) [F2][F3][F4].",
+          "keyFacts": [
+            "El video califica de 'analistas financieros mediocres' a quienes, según su versión, 'únicamente ponen la imagen' en lugar de hacer un análisis completo, nombrando a Sebastián Toro entre ellos [F5]",
+            "El video sostiene que 'si supuestamente son analistas debieron haber visto esta manipulación de datos', sin especificar en la cita qué datos fueron manipulados [F5]",
+            "Sebastián Toro es un analista con perfil profesional documentado: 6 mil seguidores en LinkedIn, diplomados en operación bursátil y análisis técnico, conferencias en la BVC (2018 y 2020) y reconocimiento de La República como cuenta indispensable para invertir [F5]",
+            "Desde marzo de 2025 circulan en Colombia campañas que usan la imagen de figuras públicas en fotomontajes y videos para promocionar plataformas de trading fraudulentas, modalidad denominada 'estafa híbrida' [F1]",
+            "Las estafas descritas en [F1] emplean el sesgo de autoridad: un rostro conocido genera confianza instantánea y facilita que la audiencia acepte recomendaciones de inversión sin evidencia [F1]",
+            "Ninguna fuente entregada documenta las publicaciones específicas de los analistas mencionados ni prueba que hayan omitido detectar una manipulación de datos concreta [F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/detector-humo-desorden-informativo-24-desinformacion-fines-estafa/",
+              "note": "Aporta el contexto del fenómeno: desinformación con fines de estafa que usa la imagen de figuras públicas para promocionar plataformas de trading fraudulentas en Colombia desde 2025; describe la 'estafa híbrida' y el sesgo de autoridad. No menciona a Sebastián Toro ni al caso específico del video.",
+              "host": "razonpublica.com",
+              "title": "Detector de humo: Contra el desorden informativo (24): Desinformación con fines de estafa",
+              "image": "https://razonpublica.com/wp-content/uploads/2025/05/Alvaro-duque-1.jpeg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.dane.gov.co/index.php/servicios-al-ciudadano",
+              "note": "Página de atención al ciudadano del DANE; no aporta información sobre analistas financieros ni manipulación de datos. Sin utilidad para verificar la afirmación.",
+              "host": "dane.gov.co",
+              "title": "Atención y servicio a la ciudadanía",
+              "image": ""
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.banrep.gov.co/economia/pli/fmicolom.htm",
+              "note": "Página del Banco de la República bloqueada por detección de bot; no aporta datos económicos verificables en este caso.",
+              "host": "banrep.gov.co",
+              "title": "Nos disculpamos por los inconvenientes...",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.minhacienda.gov.co/transparencia/datos-abiertos/seccion-datos-abiertos",
+              "note": "Página de datos abiertos del MinHacienda bloqueada; no aporta información sobre la afirmación.",
+              "host": "minhacienda.gov.co",
+              "title": "We are sorry...",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://co.linkedin.com/in/sebastian-toro-82391341",
+              "note": "Perfil profesional de Sebastián Toro (Arena Alfa): formación en análisis técnico, diplomados, conferencias en BVC, reconocimiento de La República. Aporta quién es la persona nombrada, pero no documenta el contenido de sus publicaciones ni si detectó alguna manipulación de datos; sirve como contraste al juicio de 'mediocridad' del video.",
+              "host": "co.linkedin.com",
+              "title": "SEBASTIAN TORO - Arena Alfa | LinkedIn",
+              "image": "https://media.licdn.com/dms/image/v2/D4E03AQEqC1G8AXaXuw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1700114877383?e=2147483647&v=beta&t=Qe7FXeFEGozECuxNVWjZxqdQjZznMdDmcyTC5JqnlEY"
             }
           ]
         }
