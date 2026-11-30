@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:06:06",
+  "generatedAt": "2026-11-29T21:04:02",
   "videos": [
     {
       "slug": "respuesta-a-richard-valdez-pertuz",
@@ -22318,6 +22318,355 @@
               "host": "co.linkedin.com",
               "title": "SEBASTIAN TORO - Arena Alfa | LinkedIn",
               "image": "https://media.licdn.com/dms/image/v2/D4E03AQEqC1G8AXaXuw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1700114877383?e=2147483647&v=beta&t=Qe7FXeFEGozECuxNVWjZxqdQjZznMdDmcyTC5JqnlEY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "779k-views-22k-reactions-ni-con-toda-la-riqueza-de-los-mas-ricos-se-cu",
+      "title": "779K views · 22K reactions | NI CON TODA LA RIQUEZA DE LOS MÁS RICOS SE CUBRE EL DÉFICIT QUE DEJO PETRO Alberto Bernal planteó un dato contundente para dimensionar el problema fiscal de Colombia: incluso si hipotéticamente el Estado se quedara con toda la riqueza de los cinco colombianos más ricos, esos recursos apenas alcanzarían para cubrir aproximadamente un año del enorme déficit fiscal proyectado para 2027. Su argumento es claro: el problema fiscal no se soluciona simplemente cobrando más impuestos a los ricos. Para Bernal, Colombia necesita reducir el gasto público y recuperar la capacidad de generar inversión, empleo y crecimiento. El Gobierno de Abelardo de la Espriella ha presentado precisamente un presupuesto de $634,9 billones para 2027 y ha planteado un plan de ajuste para enfrentar el desequilibrio fiscal. #AbelardoPresidente #AbelardoDeLaEspriella #colombia #JulioCesarIglesias | La Era Del Tigre Abelardo",
+      "uploader": "La Era Del Tigre Abelardo",
+      "url": "https://m.facebook.com/watch/?v=4382075332055617&_rdr",
+      "duration": 70.867,
+      "thumbnail": "/media/779k-views-22k-reactions-ni-con-toda-la-riqueza-de-los-mas-ricos-se-cu/thumb.jpg",
+      "conclusion": "## Una cifra cierta que sostiene una conclusión que no se sostiene\n\nEl video construye una narrativa con un objetivo claro: persuadir al espectador de que el problema fiscal colombiano es tan enorme que ninguna medida tributaria puede resolverlo, y que por lo tanto la única vía plausible es recortar gasto público. Para lograrlo, parte de una metáfora aritmética contundente: si el Estado se quedara con toda la riqueza de los cinco colombianos más ricos, apenas cubriría un año del déficit proyectado para 2027. El efecto que produce es de desproporción y urgencia: la riqueza privada aparece como insignificante frente a la magnitud del desbalance, y la propuesta de subir impuestos a los ricos queda descalificada antes de ser discutida.\n\nVarios de los datos que sostienen esa metáfora son ciertos. La cifra de aproximadamente 200 billones de pesos de déficit para 2027 está respaldada por estimaciones del CARF y de ANIF. Las fortunas de los cinco colombianos más ricos, convertidas a pesos a un tipo de cambio cercano a 3.200, efectivamente suman alrededor de 153 billones. Y es cierto que el Pacto Histórico radicó una ponencia que concentra el ajuste sobre patrimonios altos y grandes empresas. Los datos no son inventados.\n\nEl problema de interpretación comienza en la forma de articularlos. La comparación toma una cifra de déficit proyectado —no ejecutado— y la confronta con un patrimonio cuya conversión total en efectivo para el Estado ni siquiera es factible: buena parte está en acciones, empresas e inversiones cuya venta tendría efectos sobre empleo e inversión. Además, el déficit de 200 billones es un escenario condicionado a que no se aprueben medidas de ajuste, y parte de su magnitud se explica por un efecto de sinceramiento contable: la exclusión de 30,2 billones en ingresos contingentes y el reconocimiento de obligaciones previamente no registradas en salud, pensiones y combustibles.\n\nEl punto de quiebre ocurre cuando el video pasa de \"este dato es cierto\" a \"por lo tanto, el problema no se resuelve cobrando más impuestos a los ricos\". Esa conclusión no se deriva de la comparación aritmética. Que la riqueza de cinco personas no cubra el déficit completo no implica que una reforma tributaria progresiva carezca de efecto: la propia propuesta del Pacto Histórico estimaba recaudo potencial superior a 20 billones solo con regalías, más medidas adicionales. El video omite ese contenido concreto y reduce la alternativa a una caricatura.\n\nEl contexto que falta modifica sustancialmente la lectura: el déficit de 2027 incluye intereses de deuda por 104,7 billones, responde en parte a decisiones presupuestarias de gobiernos anteriores y posteriores, y la atribución total a la administración saliente es una simplificación. Una interpretación más completa sería: el déficit es efectivamente severo, las opciones son varias y ninguna por sí sola es suficiente, y la discusión real gira en torno a cómo distribuir el esfuerzo entre ingresos, gasto y crecimiento, no sobre una falsa dicotomía que el video presenta como demostrada.",
+      "conclusionLabel": "Engañoso",
+      "conclusionColor": "orange",
+      "verdict": "",
+      "claims": [
+        {
+          "id": 1,
+          "topic": "politica",
+          "claim": "Se atribuye a los políticos del Pacto Histórico la propuesta de subir más los impuestos a los ricos.",
+          "quote": "los políticos del pacto histórico es que hay que subirle más los impuestos a los ricos",
+          "figures": [],
+          "verdict": "verdadero",
+          "headline": "Verdadero, pero omite lo esencial",
+          "color": "lime",
+          "confidence": "alta",
+          "summary": "La afirmación de que los políticos del Pacto Histórico proponen subir más los impuestos a los ricos está respaldada por las fuentes: el propio Pacto Histórico radicó una ponencia alternativa de ajuste fiscal con el peso mayor sobre patrimonios altos, grandes empresas y multinacionales extractivistas [F5].",
+          "context": "El Pacto Histórico es una coalición de izquierda fundada en 2021 que incluye partidos como Colombia Humana, Polo Democrático Alternativo, Unión Patriótica, MAIS, Comunes, Partido Comunista Colombiano, Marcha Patriótica, entre otros [F2]. En el contexto de la ley de ajuste fiscal presentada por el Gobierno de Abelardo de la Espriella (presupuesto de $634,9 billones para 2027), la bancada del Pacto Histórico radicó una ponencia alternativa que propone mantener el impuesto al patrimonio, aumentar la tributación a grandes patrimonios y a multinacionales extractivistas, recuperar el pago de regalías y su no deducibilidad para el sector extractivo, con un recaudo potencial de más de 20 billones en el primer año [F5]. También plantean eliminar subsidios a la gasolina para evitar la pérdida de más de 700.000 empleos según sus cálculos [F5].",
+          "progressivePerspective": "La afirmación del video es factualmente correcta: efectivamente el Pacto Histórico propone que los que más tienen aporten más [F5]. Sin embargo, la forma en que se enmarca en el video —como una propuesta irrelevante dado que no alcanzaría para cubrir el déficit— omite el contenido específico de esa propuesta, que no se limita a 'subir impuestos a los ricos' en sentido genérico sino que incluye medidas concretas como mantener el impuesto al patrimonio, gravar multinacionales extractivistas, recuperar regalías y eliminar subsidios a la gasolina [F5]. Además, la propuesta del Pacto Histórico también incluye una preocupación explícita por proteger el empleo y a las clases trabajadoras y medias del ajuste fiscal [F5]. La discusión sobre la distribución de la carga fiscal es una legítima disputa de política pública que involucra los principios de justicia tributaria y no puede reducirse a un argumento cuantitativo aislado sobre la magnitud del déficit, sin considerar las alternativas de gasto y la progresividad del sistema tributario [F4].",
+          "whatTheyOmit": "El video omite el contenido concreto de la ponencia alternativa del Pacto Histórico, que incluye medidas específicas más allá de 'subir impuestos a los ricos': mantener el impuesto al patrimonio, aumentar tributación a multinacionales extractivistas, recuperar regalías no deducibles para el sector extractivo, eliminar subsidios a la gasolina, y un recaudo potencial de más de 20 billones en el primer año [F5]. También omite que la propuesta busca evitar que el ajuste recaiga sobre clases medias y trabajadores, y que proteger el empleo es un objetivo central de esa alternativa [F5]. No se presentan datos de Banco de la República sobre la magnitud del déficit fiscal [F4], por lo que la comparación cuantitativa entre la riqueza de los cinco más ricos y el déficit no puede ser verificada con las fuentes disponibles [F4].",
+          "keyFacts": [
+            "El Pacto Histórico radicó una ponencia alternativa al proyecto de ley de ajuste fiscal con el objetivo de que el recaudo tributario se concentre en patrimonios más altos y grandes empresas [F5]",
+            "La propuesta incluye mantener el impuesto al patrimonio y aumentar la tributación a multinacionales extractivistas [F5]",
+            "El senador David Racero planteó recuperar el pago de regalías y su no deducibilidad para el sector extractivo, con recaudo potencial de más de 20 billones en el primer año [F5]",
+            "El Pacto Histórico busca evitar que el ajuste fiscal recaiga sobre clases medias y trabajadores, y proteger más de 700.000 empleos según sus cálculos [F5]",
+            "El Pacto Histórico es una coalición de izquierda fundada en 2021 con múltiples partidos y organizaciones sociales [F2]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/abelardo-de-la-espriella-candidato-presidencial-2026/",
+              "note": "Información sobre Abelardo de la Espriella como candidato presidencial 2026. No aporta datos directos sobre la atribución al Pacto Histórico.",
+              "host": "lasillavacia.com",
+              "title": "Abelardo de la Espriella: candidato presidencial 2026",
+              "image": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2026/01/Abelardo_de_la_Espriella_2026.jpeg?fit=1200%2C900&quality=80&strip=all&ssl=1"
+            },
+            {
+              "ref": "F2",
+              "url": "https://razonpublica.com/pacto-historico-una-coalicion-partido-politico/",
+              "note": "Describe el Pacto Histórico como coalición de izquierda fundada en 2021 con múltiples partidos y organizaciones. Proporciona contexto sobre la naturaleza de la agrupación.",
+              "host": "razonpublica.com",
+              "title": "El Pacto Histórico: ¿de una coalición a un partido político?",
+              "image": "https://razonpublica.com/wp-content/uploads/2024/01/presidente-petro-pacto-historico-Javier-Duque.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.minhacienda.gov.co/documents/d/portal/2022-08-23-reforma-tributaria-congreso-jao?download=true",
+              "note": "Documento sobre Reforma Tributaria para la Igualdad y la Justicia Social. La fuente no fue accesible (bloqueo por bot).",
+              "host": "minhacienda.gov.co",
+              "title": "We are sorry...",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.banrep.gov.co/es/tags/deficit-fiscal",
+              "note": "Sección de Banco de la República sobre déficit fiscal. La fuente no fue accesible (bloqueo por bot). No se pudieron verificar cifras de déficit fiscal.",
+              "host": "banrep.gov.co",
+              "title": "Nos disculpamos por los inconvenientes...",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.colombia.com/actualidad/economia/pacto-historico-presenta-proyecto-alternativo-de-ajuste-fiscal-con-peso-sobre-los-que-mas-tienen-613249",
+              "note": "Fuente central que confirma que el Pacto Histórico radicó una ponencia alternativa de ajuste fiscal con el peso sobre los que más tienen, incluyendo propuestas concretas de tributación a grandes patrimonios y multinacionales extractivistas.",
+              "host": "colombia.com",
+              "title": "“Que no la paguen los pobres”: Pacto Histórico presenta proyecto alternativo de ajuste fiscal",
+              "image": "https://cdn.colombia.com/sdi/2026/11/19/pacto-historico-presenta-proyecto-alternativo-de-ajuste-fiscal-con-peso-sobre-los-que-mas-tienen-1366922.jpg"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "topic": "economia",
+          "claim": "Los cinco colombianos más ricos del mundo serían los Santo Domingo, David Belles, Gilinsky y Luz Carlos Armiento.",
+          "quote": "los cinco colombianos más ricos del mundo, los Santo Domingo, David Belles, Gilinsky, Luz Carlos Armiento",
+          "figures": [
+            "5"
+          ],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "alta",
+          "summary": "La identificación de los cinco colombianos más ricos es esencialmente correcta según Forbes 2025, aunque los nombres 'David Belles' y 'Luz Carlos Armiento' son pronunciaciones erradas de David Vélez y Luis Carlos Sarmiento respectivamente [F4].",
+          "context": "Según Forbes 2025, los colombianos más ricos son: Jaime Gilinski Bacal (US$10.700M), David Vélez (US$10.400M), Luis Carlos Sarmiento Angulo (US$7.900M), Beatriz Dávila de Santo Domingo (US$4.400M) y Alejandro Santo Domingo (US$3.300M), con Andrés Santo Domingo (US$1.800M) en sexto lugar [F4]. La suma de los cuatro más ricos da US$33.400 millones según Forbes 2025 [F4]. Jaime Gilinski superó a David Vélez como el colombiano más rico, alcanzando US$10.700 millones [F2]. Luis Carlos Sarmiento tiene un patrimonio en tiempo real de US$9.700 millones según Forbes [F3].",
+          "progressivePerspective": "La afirmación de los cinco más ricos es verificable y sustancialmente correcta. Sin embargo, el argumento del video —que la riqueza de los más ricos no cubriría el déficit fiscal— es un análisis político-económico, no un dato en sí. Desde la perspectiva de verdad y no repetición, la mención de la concentración de riqueza en pocas familias sí aporta al esclarecimiento de datos estructurales: la fortuna de la familia Santo Domingo se originó en gran parte bajo monopolios protegidos por el Estado y privilegios estatales, según documentación analítica [F1]. Esto contrasta con la narrativa de que el problema fiscal se resuelve solo recortando gasto, pues no aborda la estructura de concentración patrimonial heredada de décadas de 'capitalismo de compadrazgo' [F1]. El video no menciona el origen de estas fortunas ni su relación con políticas públicas históricas [F1].",
+          "whatTheyOmit": "El video omite que la fortuna de la familia Santo Domingo se construyó con apoyo de monopolios protegidos por el Estado, privilegios estatales y 'capitalismo de compadrazgo', según análisis documentado [F1]. También omite que la concentración de riqueza en cinco familias/personas no es un dato neutral sino resultado de décadas de estructuras económicas con privilegios [F1]. No se especifica en la cita si el orden de riqueza es el correcto ni se menciona a David Vélez o Luis Carlos Sarmiento con sus nombres exactos [F4].",
+          "keyFacts": [
+            "Jaime Gilinski Bacal es el colombiano más rico con US$10.700 millones según Forbes 2025 [F4]",
+            "David Vélez (CEO de Nubank) ocupa el segundo lugar con US$10.400 millones [F4]",
+            "Luis Carlos Sarmiento Angulo está en tercer lugar con US$7.900 millones [F4]",
+            "Beatriz Dávila de Santo Domingo tiene US$4.400 millones y Alejandro Santo Domingo US$3.300 millones, cerrando el top 5 [F4]",
+            "La fortuna de la familia Santo Domingo se originó en monopolios protegidos por el Estado y privilegios estatales [F1]",
+            "Los nombres 'David Belles' y 'Luz Carlos Armiento' en el video son errores de pronunciación de David Vélez y Luis Carlos Sarmiento [F4]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/julio-mario-santo-domingo-herencia-acrecentada-al-amparo-de-privilegios-estatales/",
+              "note": "Análisis del origen de la fortuna Santo Domingo bajo monopolios protegidos y capitalismo de compadrazgo; documenta que Julio Mario Santo Domingo tenía entre 8.600 y 11.500 millones de dólares al momento de su muerte.",
+              "host": "razonpublica.com",
+              "title": "Julio Mario Santo Domingo: herencia acrecentada al amparo de privilegios estatales - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2011/10/Julio-Silva.gif"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/en-vivo/jaime-gilinski-se-convirtio-en-el-hombre-mas-rico-de-colombia/",
+              "note": "Confirma que Gilinski superó a David Vélez como el más rico de Colombia con US$10.700 millones según Forbes.",
+              "host": "lasillavacia.com",
+              "title": "Jaime Gilinski se convirtió en el hombre más rico de Colombia",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2025/02/Jaime-Gilinski-en-vivo.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.forbes.com/profile/luis-carlos-sarmiento/",
+              "note": "Perfil Forbes de Luis Carlos Sarmiento con patrimonio en tiempo real de US$9.700 millones; confirma fuente de riqueza en banca y construcción.",
+              "host": "forbes.com",
+              "title": "Luis Carlos Sarmiento",
+              "image": "https://imageio.forbes.com/specials-images/imageserve/5e758645c7b02d000666c32a/0x0.jpg?format=jpg&crop=1119,1118,x947,y21,safe&height=416&width=416&fit=bounds"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.vanguardia.com/economia/nacional/2025/04/01/los-colombianos-mas-ricos-del-mundo-segun-la-lista-forbes-2025-cuanto-suma-su-fortuna/",
+              "note": "Ranking completo Forbes 2025 de colombianos más ricos con cifras exactas; permite verificar quiénes son los cinco primeros.",
+              "host": "vanguardia.com",
+              "title": "Ellos son los colombianos más ricos, según la lista Forbes 2025: ¿cuánto suma su fortuna?",
+              "image": "https://www.vanguardia.com/resizer/v2/LNGQGSL3CVBTRGVP7TEFKUPKXY.JPG?auth=8c8fb8d37055dc5933ecc17efe2696d4b696d795afb1b58828a827e8962629ad&smart=true&width=1200&height=630&quality=70"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.larepublica.co/globoeconomia/jaime-gilinski-david-velez-y-luis-carlos-sarmiento-los-mas-ricos-de-colombia-en-2025-4099657",
+              "note": "Confirma los tres primeros colombianos más ricos en 2025 y los patrimonios de Beatriz Dávila de Santo Domingo; complementa con datos del ranking global Forbes.",
+              "host": "larepublica.co",
+              "title": "Jaime Gilinski, David Vélez y Luis Carlos Sarmiento, los más ricos de Colombia de 2025",
+              "image": "https://img.lalr.co/cms/2025/04/01095055/WEB_Globo_Multimillonarios.jpg?size=sm&ratio=sq&f=jpg"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "topic": "economia",
+          "claim": "El patrimonio de los cinco colombianos más ricos sumaría 153 billones de pesos.",
+          "quote": "Vale 153 billones de pesos, 153",
+          "figures": [
+            "153 billones de pesos"
+          ],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "media",
+          "summary": "La cifra de 153 billones de pesos es aproximadamente coherente con las fortunas de los cinco colombianos más ricos según Forbes, convertidas a pesos colombianos a un tipo de cambio de ~3.200 COP/USD. Según Forbes Colombia (marzo 2026), el top 5 suma US$47.700 millones [F3], lo que equivale a ~153 billones COP a ese tipo de cambio. Sin embargo, la cifra varía según la fecha de datos y el tipo de cambio utilizado: con datos en tiempo real de Forbes el patrimonio del top 5 es mayor (US$49.400 millones) [F4], y con tipos de cambio más depreciados del peso la cifra en pesos subiría.",
+          "context": "Según Forbes Colombia (datos a marzo 2026), los cinco colombianos más ricos son: Jaime Gilinski (US$14.700M), David Vélez (US$14.500M), Luis Carlos Sarmiento Angulo (US$10.000M), Beatriz Dávila de Santo Domingo (US$4.700M) y Alejandro Santo Domingo (US$3.800M), sumando US$47.700 millones [F3]. En el ranking en tiempo real de Forbes, Gilinski asciende a US$16.400M y Vélez baja a US$13.200M, con Sarmiento en US$11.300M [F4], lo que elevaría el total del top 5 a ~US$49.400 millones. El PGN 2027 asciende a $634,9 billones, con un déficit proyectado entre 7,2% y 9,4% del PIB según se apruebe o no la Ley de Rescate [F1]. A un tipo de cambio de ~3.200 COP/USD, US$47.700M equivale a ~153 billones COP; a ~4.000 COP/USD sería ~191 billones.",
+          "progressivePerspective": "La afirmación se enmarca en un argumento que busca demostrar que la recaudación fiscal no puede depender de la tributación a los más ricos, sino que requiere reducción del gasto público. Desde la perspectiva de verdad, justicia, reparación y no repetición aplicables al conflicto armado y a la JEP, este tipo de argumentos fiscales no se vinculan directamente con el marco de la JEP [F1]. Sin embargo, conviene señalar que el contexto fiscal descrito en las fuentes —un gasto público que alcanza el 24,9% del PIB y un déficit estructural severo [F1]— es relevante para la sostenibilidad del gasto público, incluyendo las partidas de reparación a víctimas del conflicto que financian programas del Estado. La afirmación en sí, sobre la magnitud del patrimonio del top 5, es un dato cuantitativo verificable aproximadamente, y su uso como argumento político (que 'no se soluciona cobrando a los ricos') es opinión e interpretación, no dato [F3].",
+          "whatTheyOmit": "El video no especifica el tipo de cambio utilizado ni la fecha exacta de los datos de Forbes, lo que hace que la cifra de 153 billones sea una aproximación dependiente de variables no declaradas [F3][F4]. Tampoco considera que la riqueza de los más ricos no es un monto disponible para el Estado en su totalidad: buena parte está en acciones, empresas e inversiones cuya venta tendría efectos en empleo e inversión [F3]. Además, no menciona que el patrimonio combinado de los siete colombianos del listado Forbes es de US$51.100 millones [F3], ni que las fortunas fluctúan según mercados y tipos de cambio [F4]. Finalmente, omite que el propio artículo de contexto fiscal señala que el problema requiere 'consenso entre bancadas políticas y sector empresarial' y que el ajuste implica recorte del gasto, no solo impuestos [F1].",
+          "keyFacts": [
+            "Los cinco colombianos más ricos según Forbes (marzo 2026) suman US$47.700 millones de patrimonio [F3]",
+            "A un tipo de cambio de ~3.200 COP/USD, esa cifra equivale aproximadamente a 153 billones de pesos colombianos, consistente con la afirmación del video [F3]",
+            "En el ranking en tiempo real de Forbes, Gilinski tiene US$16.400M y Vélez US$13.200M, lo que haría el total del top 5 ~US$49.400 millones, por encima de 153 billones COP a casi cualquier tipo de cambio [F4]",
+            "El PGN 2027 del gobierno de De La Espriella asciende a $634,9 billones, con un déficit proyectado entre 7,2% y 9,4% del PIB según se apruebe o no la reforma [F1]",
+            "El gasto total del gobierno nacional central alcanza el 24,9% del PIB, lo que las fuentes describen como 'asfixia fiscal estructural' [F1]",
+            "Alberto Bernal es economista con maestría en macroeconomía, investigador en Columbia University y columnista de medios internacionales [F5]",
+            "El argumento de que el problema fiscal 'no se soluciona cobrando impuestos a los ricos' es una interpretación política del dato, no un hecho verificable per se [F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/pgn-2027-el-costo-de-sincerar-la-asfixia-fiscal/",
+              "note": "Contexto fiscal: PGN 2027 de $634,9 billones, déficit de 7,2%-9,4% del PIB, gasto en 24,9% del PIB. Aporta la magnitud del déficit contra la cual se compara el patrimonio del top 5.",
+              "host": "razonpublica.com",
+              "title": "PGN 2027: el costo de sincerar la asfixia fiscal - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2026/09/4.1-Finanzas-publicas.png"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/en-vivo/jaime-gilinski-se-convirtio-en-el-hombre-mas-rico-de-colombia/",
+              "note": "Contexto sobre Gilinski como el más rico de Colombia con US$10.700M (dato anterior al de Forbes 2026). Muestra la trayectoria de crecimiento de su fortuna.",
+              "host": "lasillavacia.com",
+              "title": "Jaime Gilinski se convirtió en el hombre más rico de Colombia",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2025/02/Jaime-Gilinski-en-vivo.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://forbes.co/actualidad/estos-son-los-mas-ricos-de-colombia-2026",
+              "note": "Fuente principal para verificar el dato: ranking Forbes Colombia 2026 con fortunas del top 7 colombiano. Permite calcular el patrimonio del top 5 en dólares.",
+              "host": "forbes.co",
+              "title": "Estos son los más ricos de Colombia 2026",
+              "image": "https://cdn.forbes.co/2026/03/Web-1280x720-1.png"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.elcolombiano.com/negocios/carlos-slim-mas-rico-america-latina-us-117-500-millones-AB41627766",
+              "note": "Ranking Forbes en tiempo real con cifras actualizadas de los colombianos más ricos. Aporta contraste: las fortunas fluctúan y suelen ser mayores que en el corte anual, lo que podría hacer la cifra en pesos incluso superior a 153 billones.",
+              "host": "elcolombiano.com",
+              "title": "Carlos Slim encabeza la lista de los mÃ¡s ricos de AmÃ©rica Latina con US$117.500 millones, Â¿y quiÃ©nes aparecen por Colombia?",
+              "image": "https://estaticos.elcolombiano.com/binrepository/1080x720/0c0/0d0/none/11101/GUNB/carlos-slim_51750085_20260928164606.jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.larepublica.co/analisis/alberto-j-bernal-leon-500059",
+              "note": "Perfil de Alberto Bernal: economista con formación en macroeconomía, investigador en Columbia University. Aporta contexto sobre la credibilidad técnica de quien formula la afirmación.",
+              "host": "larepublica.co",
+              "title": "Alberto J. Bernal-León | LaRepublica.co",
+              "image": "https://img.lalr.co/cms/2017/06/10184648/Alberto-Bernal-2.jpg?size=sm&ratio=rr16_9&f=jpg"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "topic": "economia",
+          "claim": "El déficit esperado para 2027 es de 200 billones de pesos.",
+          "quote": "¿Sabe cuánto es el déficit esperado del 2027? 200 billones de pesos",
+          "figures": [
+            "200 billones de pesos",
+            "2027"
+          ],
+          "verdict": "verdadero",
+          "headline": "Verdadero, pero omite lo esencial",
+          "color": "lime",
+          "confidence": "alta",
+          "summary": "La cifra de aproximadamente 200 billones de pesos de déficit esperado para 2027 corresponde a estimaciones publicadas: el CARF proyecta un déficit total de 9,5% del PIB, equivalente a unos 200,4 billones, y ANIF reporta necesidades de financiamiento cercanas a los 200 billones con un déficit de 9,4% del PIB [F4][F5]. El dato es una proyección, no un resultado ejecutado, y depende de que no se aprueben las medidas de ajuste [F4][F5].",
+          "context": "El Comité Autónomo de la Regla Fiscal (CARF) calcula que el déficit del Gobierno Nacional Central alcanzaría $200,4 billones en 2027 (9,5% del PIB), cifra 'ligeramente por encima' del 9,4% del PIB contemplado por el Gobierno en la actualización del Plan Financiero de agosto y que duplica el 4,5% del PIB previsto en el Marco Fiscal de Mediano Prazo 2026 [F5]. ANIF proyecta que las necesidades de financiamiento para 2027 podrían acercarse a $200 billones ante un déficit de 9,4% del PIB sin ajuste, el mayor en aproximadamente 30 años [F4]. La OCDE y Visión Davivienda estiman un déficit de 7,2% del PIB en 2027 si se aplica parte de la Ley de Rescate Económico [F2][F3].",
+          "progressivePerspective": "El dato en sí es verificable y coincide con fuentes oficiales y de gremios empresariales [F4][F5]. El matiz relevante para la valoración de fondo es la atribución de responsabilidad: el deterioro proyectado no proviene de una sola causa. Según el análisis del plan financiero, la exclusión de $30 billones de ingresos asociados a medidas tributarias —incluidos los $22 billones que Petro esperaba recaudar con su reforma— amplió el déficit proyectado en cerca de 1,4 puntos del PIB, y casi la mitad del aumento del gasto primario proviene de gastos presupuestados por el gobierno anterior [F1]. Al mismo tiempo, la OCDE atribuye el deterioro fiscal al aumento del gasto primario y de los intereses, a las rigideces presupuestales y a un sistema tributario con numerosas exenciones [F3], lo que sugiere una responsabilidad distribuida entre decisiones de gasto, de ingresos y de encadenamiento interpresidencial, más que el saldo de una sola administración [F1][F3].",
+          "whatTheyOmit": "El video no precisa que los 200 billones son una proyección condicionada a la no aprobación del ajuste: la propia ANIF señala que ese escenario supone que no se adopten medidas, y la Ley de Rescate Económico buscaría llevar el déficit a 7,2% del PIB [F4][F2]. Tampoco distingue entre déficit y necesidades de financiamiento, ni menciona que parte del déficit proyectado se explica por la exclusión de ingresos tributarios en el nuevo plan financiero [F1][F4]. Se omite que el gasto total del GNC llegaría a 529,2 billones en 2027 frente a 465,3 billones en el MFMP, con intereses de 104,7 billones, dato que muestra el peso de la deuda en el desbalance [F5].",
+          "keyFacts": [
+            "El CARF estima que el déficit total del GNC en 2027 sería de 9,5% del PIB, equivalente a cerca de 200,4 billones de pesos [F5]",
+            "ANIF proyecta que las necesidades de financiamiento de 2027 podrían acercarse a los $200 billones ante un déficit de 9,4% del PIB sin ajuste, el mayor en unos 30 años [F4]",
+            "El Plan Financiero de agosto del Gobierno proyecta un déficit primario de 4,5% y un déficit total de 9,4% del PIB para 2027 [F1][F2]",
+            "El Marco Fiscal de Mediano Prazo 2026 contemplaba originalmente un déficit total de 4,5% del PIB para 2027 [F5]",
+            "La exclusión de $30 billones de ingresos tributarios en el nuevo plan financiero amplió el déficit proyectado en cerca de 1,4 puntos del PIB [F1]",
+            "Si se aprueba parte de la Ley de Rescate Económico, el déficit bajaría a 7,2% del PIB en 2027 según Visión Davivienda y la OCDE [F2][F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/red-de-expertos/red-social/presupuesto-2027-mas-gasto-y-mas-deuda/",
+              "note": "Desglose del plan financiero: gasto primario, déficit de 9,4% del PIB y origen de los $30 billones excluidos de ingresos; aporta el contraste sobre responsabilidades compartidas entre gobiernos.",
+              "host": "lasillavacia.com",
+              "title": "Presupuesto 2027: más gasto y más deuda",
+              "image": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2025/07/oliver_pardo_portada.jpg?fit=1200%2C900&quality=80&strip=all&ssl=1"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.portafolio.co/economia/ley-de-rescate-economico-sera-decisiva-para-contener-el-deficit-fiscal-de-colombia-en-2027-vision-davivienda-501982",
+              "note": "Visión Davivienda: déficit de 4,5% a 9,4% del PIB y escenario de 7,2% con la Ley de Rescate; aporta el contraste del escenario con ajuste.",
+              "host": "portafolio.co",
+              "title": "Ley de Rescate Económico será decisiva para contener el déficit fiscal de Colombia en 2027: Visión Davivienda",
+              "image": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/01/27/6979176bb07ea.r_d.600-267-0.jpeg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.lafm.com.co/economia/ocde-preve-deficit-de-7-2-por-ciento-del-pib-en-colombia-hasta-2027-417803",
+              "note": "OCDE: déficit de 7,2% del PIB en 2027 con medidas, atribución del deterioro a gasto primario, intereses y rigideces; aporta visión multilateral.",
+              "host": "lafm.com.co",
+              "title": "La OCDE prevé dos años con déficit de 7,2 % del PIB en Colombia y pide un ajuste que vaya más allá de 2030",
+              "image": "https://files.lafm.com.co/media/news-images/2026/11/20/163839/bogota-y-monserrate-con-bandera-colombiana-1200x675.png?w=400&r=1_1"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.infobae.com/colombia/2026/11/04/anif-alerta-que-deficit-fiscal-podria-llegar-al-94-del-pib-en-2027-sin-ajuste/",
+              "note": "ANIF: déficit de 9,4% del PIB y necesidades de financiamiento cercanas a $200 billones sin ajuste; confirma la cifra citada y su condicionalidad.",
+              "host": "infobae.com",
+              "title": "ANIF alerta que déficit fiscal podría llegar al 9,4 % del PIB en 2027 sin ajuste",
+              "image": "https://www.infobae.com/resizer/v2/2IEXVNV3ZZF7ZLC4VLKSMLSSBA.jpeg?auth=06c16e0299835927cf07260d03e35f25ae36d04a08639582d10338ee95379959&smart=true&width=1200&height=630&quality=85"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.eltiempo.com/economia/sectores/carf-advierte-que-deficit-fiscal-llegaria-a-9-5-del-pib-en-3590456",
+              "note": "CARF: déficit total de 9,5% del PIB, unos 200,4 billones en 2027, gasto total de 529,2 billones y deuda neta de 67,4% del PIB; fuente oficial que respalda la cifra.",
+              "host": "eltiempo.com",
+              "title": "CARF advierte que déficit fiscal llegaría a 9,5% del PIB en 2027",
+              "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/04/6a9afd45295e3.r_d.1797-1065-0.jpeg"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "topic": "economia",
+          "claim": "Toda la riqueza de los colombianos no alcanzaría ni para pagar un año de déficit de lo que dejó Petro.",
+          "quote": "Toda la riqueza de los colombianos no alcanza ni para pagar un año de déficit de lo que dejó Petro",
+          "figures": [
+            "1 año"
+          ],
+          "verdict": "parcialmente_verificable",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "El dato central de un déficit fiscal muy elevado proyectado para 2027 (9,4% del PIB) está ampliamente respaldado [F4][F5], pero la comparación específica con 'toda la riqueza de los colombianos' no puede cuantificarse con las fuentes disponibles, y la atribución total del déficit al gobierno saliente requiere matices importantes [F3][F4][F5].",
+          "context": "El proyecto de Presupuesto General de la Nación 2027 por $634,9 billones elevó el déficit fiscal proyectado a 9,4% del PIB si no se adoptan nuevas medidas, con necesidades de financiamiento que casi se duplican de $125,6 a $238,6 billones en emisiones de deuda [F5]. Anif advierte que se requeriría un ajuste cercano a $45 billones equivalentes a 2,2 puntos del PIB [F4]. Este escenario se produjo tras un 'sinceramiento' contable que excluyó $30,2 billones en ingresos tributarios contingentes no tramitados y reconoció obligaciones previamente insuficientemente financiadas en salud, pensiones y combustibles [F4]. El ministro de Hacienda admitió que estabilizar la deuda requerirá un ajuste de más de cuatro puntos del PIB a lo largo de los cuatro años de gobierno, privilegiando recortes de gasto sobre aumentos de impuestos [F5]. El déficit del gobierno saliente fue de 6,4% del PIB con deuda bruta de 64,7% [F1].",
+          "progressivePerspective": "La afirmación sitúa el problema fiscal exclusivamente como legado del gobierno saliente, pero las propias fuentes muestran que parte del deterioro obedece a decisiones de política fiscal de gobiernos anteriores y a una reforma estructural del SGP que aumentó transferencias a regiones [F1]. El marco de verdad y no repetición exige reconocer que la deuda y el déficit se construyeron de forma acumulativa: la regla fiscal fue rota durante la pandemia y el nivel de deuda actual es 'prácticamente igual al pico de la pandemia' [F1]. Presentar el déficit como responsabilidad exclusiva de un gobierno individualizable simplifica la historia fiscal del país y puede dificultar un análisis riguroso de las decisiones estructurales que lo produjeron, como los subsidios a combustibles no corregidos durante años [F1], los compromisos de pensiones y salud insuficientemente financiados [F4], y la rigidez presupuestal que fue señalada por economistas de distintas administraciones [F1].",
+          "whatTheyOmit": "Se omite que la cifra del déficit para 2027 incluye un efecto de 'sinceramiento' contable: la exclusión de $30,2 billones en ingresos contingentes y el reconocimiento de obligaciones previamente no registradas [F4][F5]. También se omite que la ley de ajuste fiscal aún no ha sido aprobada por el Congreso y que el déficit sin medidas es un escenario proyectado, no un hecho consumado [F4]. No se proporciona la cifra concreta de la riqueza total de los colombianos más ricos para permitir la comparación con el déficit, lo cual impide verificar aritméticamente la afirmación [F3]. Finalmente, se omite que las recomendaciones de reducir gasto público y no subir impuestos a los ricos son una posición política específica, no un consenso entre los economistas consultados [F5].",
+          "keyFacts": [
+            "El déficit fiscal de Colombia llegaría al 9,4% del PIB en 2027 si no se adoptan nuevas medidas [F4][F5]",
+            "Las necesidades de emisión de deuda para 2027 casi se duplicarían, de $125,6 a $238,6 billones [F5]",
+            "El proyecto de PGN 2027 asciende a $634,9 billones, $59,3 billones más que la propuesta inicial [F4][F5]",
+            "Parte del deterioro se explica por la exclusión de $30,2 billones en ingresos tributarios contingentes no tramitados y reconocimiento de obligaciones insuficientemente financiadas en salud, pensiones y combustibles [F4]",
+            "El gobierno saliente dejó un déficit de 6,4% del PIB y deuda bruta de 64,7%, similar al pico de la pandemia [F1]",
+            "Estabilizar la deuda requerirá un ajuste de más de cuatro puntos del PIB según el viceministro de Hacienda y Fitch Ratings [F5]",
+            "El artículo de La Silla Vacía atribuye al gobierno saliente reducciones históricas en pobreza y desempleo junto con deterioro fiscal [F1]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/silla-nacional/el-legado-economico-de-petro-mejoras-sociales-a-costa-de-problemas-fiscales/",
+              "note": "Balance del legado económico del gobierno saliente: logros sociales (pobreza, desempleo a mínimos históricos) y deterioro fiscal (déficit 6,4% del PIB, deuda 64,7%, regla fiscal rota). Aporta contexto sobre las decisiones de política fiscal acumuladas.",
+              "host": "lasillavacia.com",
+              "title": "El legado económico de Petro: mejoras sociales a costa de problemas fiscales",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/07/Gustavo-Petro-presenta-datos-de-pobreza-en-2025.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.banrep.gov.co/es/publicaciones-investigaciones/comentario-presupuesto-general-nacion-2027",
+              "note": "Fuente bloqueada por medidas anti-bot; no se pudo acceder al contenido.",
+              "host": "banrep.gov.co",
+              "title": "Nos disculpamos por los inconvenientes...",
+              "image": ""
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.youtube.com/watch?v=hfItDZljrZU",
+              "note": "Video de Alberto Bernal donde plantea la tesis de que ni con toda la riqueza de los más ricos se cubre el déficit. No aporta cifras específicas de riqueza de los colombianos más adinerados.",
+              "host": "youtube.com",
+              "title": "¿Colombia podría quedarse sin financiación en 2027? | Alberto Bernal |Entrevista Vélez por la mañana",
+              "image": "https://i.ytimg.com/vi/hfItDZljrZU/maxresdefault.jpg"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.portafolio.co/economia/finanzas/deficit-fiscal-llegaria-a-9-4-del-pib-en-2027-y-exigiria-un-ajuste-cercano-a-45-billones-advierte-anif-501607",
+              "note": "Proyección de Anif: déficit 9,4% del PIB en 2027, ajuste de $45 billones. Explica el rol del 'sinceramiento' contable en el deterioro de las cifras.",
+              "host": "portafolio.co",
+              "title": "Déficit fiscal llegaría a 9,4% del PIB en 2027 y exigiría un ajuste cercano a $45 billones, advierte Anif",
+              "image": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/03/08/69adaa67c575d.png"
+            },
+            {
+              "ref": "F5",
+              "url": "https://forbes.co/economia-y-finanzas/sinceramiento-fiscal-del-gobierno-revela-un-deficit-fiscal-de-94-del-pib-para-2027",
+              "note": "Análisis de XP Investments sobre duplicación de emisiones de deuda y déficit de 9,4%. Incluye declaraciones del viceministro de Hacienda y Fitch sobre la magnitud del ajuste necesario.",
+              "host": "forbes.co",
+              "title": "“Sinceramiento” fiscal del Gobierno eleva el déficit a 9,4% del PIB para 2027",
+              "image": "https://cdn.forbes.co/2026/08/E53DEC73-FCF5-425F-8037-9881C02A5FF2.png"
             }
           ]
         }
