@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:04:02",
+  "generatedAt": "2026-12-03T11:00:03",
   "videos": [
     {
       "slug": "respuesta-a-richard-valdez-pertuz",
@@ -22667,6 +22667,981 @@
               "host": "forbes.co",
               "title": "“Sinceramiento” fiscal del Gobierno eleva el déficit a 9,4% del PIB para 2027",
               "image": "https://cdn.forbes.co/2026/08/E53DEC73-FCF5-425F-8037-9881C02A5FF2.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "113k-views-14k-reactions-siempre-aparecen-las-llaves-colombia-politica",
+      "title": "113K views · 14K reactions | Siempre aparecen las llaves!!!🔑 #colombia #politica #Noticias #firmesporlapatria | Cris Sin Pelos En La Lengua",
+      "uploader": "Cris Sin Pelos En La Lengua",
+      "url": "https://m.facebook.com/watch/?v=1679045027005276&_rdr",
+      "duration": 179.907,
+      "thumbnail": "/media/113k-views-14k-reactions-siempre-aparecen-las-llaves-colombia-politica/thumb.jpg",
+      "conclusion": "## Una denuncia tratada como sentencia\n\nEl video construye una narrativa de continuidad del menoscabo institucional: el ICBF y otras entidades habrían sido capturados por un sistema de contratación política heredado de la administración anterior, mientras la actual directora destapa lo que sus propias palabras llaman \"un nido de corrupción\". La percepción que produce es de un país donde las instituciones ya no funcionaban, donde el presupuesto se desvió a campañas y favores, y donde quienes ahora gobiernan apenas si logran contener el daño. Ese relato tiene un núcleo verificable: Carolina Restrepo sí fue designada y posecionada, la entidad sí acumula irregularidades documentadas desde hace décadas, con hallazgos de la Contraloría y procesos de la Procuraduría y la Fiscalía, y el hallazgo del cruce entre Cuentas Claras y las bases del ICBF sí arrojó 29 personas, unos 55 contratos y más de $2.300 millones. También son ciertos los plantones, el debate de control político y las indignaciones de padres y madres.\n\nEl problema no está en la cifra, sino en el trato que el video les da. El punto de quiebre se produce en el salto entre \"la directora presentó un hallazgo preliminar en una comisión\" y \"existe la red de enchufados\". Ese hallazgo es, según las propias fuentes, un cruce de bases de datos cuya funcionaria advirtió que debe ser verificada por la Fiscalía; el video lo enuncia como hecho consumado. El mismo mecanismo reaparece en las acusaciones sobre el DAPRE: las mujeres vinculadas se presentan como una red probada, y se añaden detalles de fiestas con drogas, alcohol y estudios webcam montados en instalaciones oficiales que ninguna fuente respalda. La afirmación sobre una infiltración en la Casa de Nariño para involucrar al presidente Abelardo carece de evidencia, y las cámaras de seguridad presentadas como prueba definitiva son material narrado por el propio funcionario interesado, sin pronunciamiento judicial y sin cobertura del episodio del baño, donde existía un acta que registra un \"registro\".\n\nLo que falta modifica por completo la lectura: el carácter presunto de los hallazgos, la ausencia de condenas, la distinción entre irregularidades administrativas y delitos probados, la magnitud del servicio que el ICBF sí presta a millones de niños, el hecho de que la contratación política es un fenómeno documentado en distintas administraciones, y que el universo total del informe (unos 1.700 contratos, 7.650 personas) excede a cualquier particularismo partidista. En un contexto así, la interpretación más razonable es que existen denuncias serias que deben tramitarse por las vías de control, no un veredicto ya dictado sobre qué administración fue la responsable y qué institución estaba ya condenada.",
+      "conclusionLabel": "Engañoso",
+      "conclusionColor": "orange",
+      "verdict": "",
+      "claims": [
+        {
+          "id": 1,
+          "topic": "politica",
+          "claim": "La nueva directora del ICBF fue Carolina Restrepo.",
+          "quote": "la nueva directora del ICBF, la doctora Carolina Restrepo",
+          "figures": [],
+          "verdict": "verdadero",
+          "headline": "Verdadero, pero incompleto",
+          "color": "lime",
+          "confidence": "alta",
+          "summary": "La afirmación es correcta: la abogada María Carolina Restrepo Cañavera fue designada y posesionada como directora del Instituto Colombiano de Bienestar Familiar (ICBF), anunciada el 29-30 de julio de 2026 y oficializada por decreto el 11 de agosto de 2026 [F2][F3][F4][F5].",
+          "context": "El nombramiento fue anunciado por el presidente electo Abelardo de la Espriella el 29 de julio de 2026 y formalizado mediante decreto publicado en la noche del martes 11 de agosto de 2026, en reemplazo de Adriana Velásquez, quien actuaba como directora encargada [F3][F4][F5]. Restrepo es abogada de la Universidad Javeriana, especialista en derecho tributario y socia fundadora de Restrepo Cañavera Legal & Business Hub, con más de 30 años de experiencia en el sector privado en asuntos jurídicos, financieros y corporativos; fue candidata al Senado por el Centro Democrático y jefa de debate de la campaña vicepresidencial de José Manuel Restrepo [F2][F3][F4][F5]. Su designación ha generado cuestionamientos por su falta de experiencia específica en temas de infancia, crítica a la que ella respondió argumentando que la dirección del ICBF exige capacidad administrativa y que dentro de la entidad ya existen profesionales especializados en atención a la niñez [F3].",
+          "progressivePerspective": "El hecho verificado —una funcionaria sin trayectoria en políticas de infancia al frente de la entidad que protege a niños, niñas y adolescentes en Colombia— plantea preguntas legítimas sobre la pertinencia del perfil para una de las instituciones centrales de la política social del Estado, que administra programas para sectores vulnerables y cuyo impacto llega a millones de familias [F3]. El ICBF es una entidad con alta responsabilidad social y un presupuesto significativo, de modo que su dirección requiere combinar capacidad administrativa con conocimiento de las necesidades de las políticas de infancia [F3]. En un marco de transparencia y rendición de cuentas, el reto del nuevo gobierno es garantizar que la gestión se juzgue por resultados concretos en protección infantil, nutrición y bienestar, y no solo por la declarada intención de combatir la corrupción [F3][F4]. La mera verificación del nombramiento no dice nada sobre su calidad: corresponde al seguimiento público evaluar si la gestión cumple con la protección integral de la niñez [F3].",
+          "whatTheyOmit": "La afirmación se reduce a identificar a la nueva directora y no desarrolla el debate sobre el perfil de la designada: su ausencia de experiencia en infancia, sus vínculos políticos descritos por las fuentes como parte de una designación con sello cercano al uribismo junto a otras nombramientos, ni los retos institucionales del ICBF en contratación, nutrición y adopción [F2][F3][F4]. Tampoco aporta el contexto de los cambios de gobierno ni la polémica sobre el matrimonio y la adopción igualitaria que el presidente electo ha mencionado en entrevistas, tema relevante para una entidad cuya misión incluye la adopción [F2][F3].",
+          "keyFacts": [
+            "María Carolina Restrepo Cañavera fue designada como directora del ICBF por el presidente electo Abelardo de la Espriella; el nombramiento fue anunciado el 29 de julio de 2026 [F2][F4]",
+            "La designación se formalizó mediante decreto firmado por el mandatario y publicado en la noche del 11 de agosto de 2026 [F3][F5]",
+            "Restrepo reemplazó a Adriana Velásquez, quien venía actuando como directora general encargada [F3]",
+            "Es abogada de la Universidad Javeriana, especialista en Derecho Tributario, con más de 30 años de experiencia jurídica, financiera y corporativa en el sector privado [F3][F4][F5]",
+            "Fue candidata al Senado por el Centro Democrático, cabeza de lista a la Cámara por Salvación Nacional en 2022, y jefa de debate de la campaña vicepresidencial de José Manuel Restrepo [F2][F3][F4]",
+            "Su designación ha recibido críticas por su falta de experiencia específica en temas de infancia, cuestionamiento al que ella respondió destacando su perfil administrativo [F3]",
+            "El ICBF es una de las instituciones centrales de la política social del Estado colombiano, con responsabilidad en protección integral de niños, niñas, adolescentes y familias, nutrición, protección y bienestar [F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/caricatura-directora-del-icbf/",
+              "note": "Caricatura de Razón Pública sobre la directora del ICBF; el contenido recuperado corresponde solo a un aviso de cookies, por lo que no aporta datos verificables sobre la designación.",
+              "host": "razonpublica.com",
+              "title": "Caricatura Directora del ICBF | B&B | Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2026/08/Directora-ICBF-ninas-caricatura-Beibe.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/en-vivo/maria-carolina-restrepo-sera-la-directora-del-icbf-en-el-gobierno-de-abelardo/",
+              "note": "Confirma el anuncio de María Carolina Restrepo Cañavera como próxima directora del ICBF, su perfil profesional y político, y la crítica sobre su falta de experiencia en infancia; aporta contexto sobre los nombramientos del gobierno de De la Espriella y su posición sobre adopción igualitaria.",
+              "host": "lasillavacia.com",
+              "title": "María Carolina Restrepo será la directora del Icbf en el gobierno de Abelardo",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/07/Maria-Carolina-Restrepo.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://elrepublicano.co/2026/08/12/maria-carolina-restrepo-icbf/",
+              "note": "Confirma la formalización del nombramiento por decreto el 11 de agosto de 2026, el reemplazo de Adriana Velásquez, la biografía de Restrepo, las críticas por su falta de experiencia en infancia y los retos institucionales del ICBF.",
+              "host": "elrepublicano.co",
+              "title": "María Carolina Restrepo nueva directora del ICBF",
+              "image": "https://elrepublicano.co/wp-content/uploads/2026/08/imagen-blog-1200x800-42.webp"
+            },
+            {
+              "ref": "F4",
+              "url": "https://abceconomia.co/2026/07/30/maria-carolina-restrepo-nueva-directora-icbf-abelardo-de-la-espriella/",
+              "note": "Confirma el anuncio del 30 de julio de 2026 de la designación de María Carolina Restrepo Cañavera al frente del ICBF, su trayectoria profesional y las prioridades del nuevo gobierno para la entidad.",
+              "host": "abceconomia.co",
+              "title": "Quién es María Carolina Restrepo, Nueva Directora del ICBF - ABC Economía",
+              "image": "https://abceconomia.co/wp-content/uploads/2026/07/Maria-Carolina-Restrepo-redes-sociales.png"
+            },
+            {
+              "ref": "F5",
+              "url": "https://caracol.com.co/2026/07/30/quien-es-maria-carolina-restrepo-perfil-de-la-nueva-directora-del-icbf-de-abelardo-de-la-espriella/",
+              "note": "Perfil de Caracol Radio que confirma la posesión del 11 de agosto de 2026, la trayectoria académica y profesional de Restrepo, su rol en la campaña y las metas declaradas al frente del ICBF.",
+              "host": "caracol.com.co",
+              "title": "¿Quién es María Carolina Restrepo? Perfil de la nueva directora del ICBF de Abelardo de la Espriella",
+              "image": "https://caracol.com.co/resizer/v2/V7DYERTST5GYTJ54JEWF3QDOCM.png?auth=30b822b675d53984a0f255596fe1cda4c523e09866dba4c64e5dccac78dc01c1&quality=70&width=1200&height=675&smart=true"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "topic": "politica",
+          "claim": "Se presentaron irregularidades en el ICBF desde hace muchos años atrás.",
+          "quote": "reclamándole por irregularidades que se han presentado en el ICBF desde hace muchos años atrás",
+          "figures": [],
+          "verdict": "verdadero",
+          "headline": "Verdadero, pero a medias",
+          "color": "lime",
+          "confidence": "alta",
+          "summary": "Las fuentes respaldan que en el ICBF se han documentado irregularidades de manera sostenida durante muchos años: problemas de corrupción y contratación señalados desde finales de la década de 1980 y reiterados por sus propios directores, casos regionales con directores cuestionados entre 2016 y 2021, y una auditoría reciente de la Contraloría con 147 hallazgos y 24 con incidencia fiscal por $15.549 millones [F1][F2][F4]. La afirmación es genérica en tiempo y magnitud, pero su contenido central está ampliamente respaldado.",
+          "context": "El ICBF fue creado por la Ley 75 de 1968; durante los últimos 25 años ha sufrido múltiples reestructuraciones. Desde finales de los años 80, según la fuente, cambió la gestión del Estado y 'la atención a los niños y niñas también cayó en ese juego', con directores nacionales y regionales acusados de corrupción y manejo politizado (caso de un exdirector que habría montado un 'feudo político' con madres comunitarias) [F1]. En la seccional de Sucre hubo seis directores en seis años, varios cuestionados: una encargada salió tras vincularse su contratación con un senador y un director fue declarado insubsistente tras firmar contratos durante una parranda y ser capturado con arma y dinero en efectivo [F2]. En la vigencia 2023 la Contraloría encontró 147 hallazgos administrativos (70 con presunta incidencia disciplinaria, 24 con incidencia fiscal por $15.549 millones), 18 indagaciones preliminares, pérdida de apropiación de $111.642 millones y dos obras inconclusas con pagos sin justificar [F4]. Entre 2022 y 2024 los contratos de prestación de servicios habrían pasado de 6.427 a 9.795 y el presupuesto de cinco a ocho billones, según la directora actual, quien afirmó haber hallado irregularidades en contratos de la administración anterior y remitió los casos a la Fiscalía [F3].",
+          "progressivePerspective": "Desde la perspectiva de rendición de cuentas, la afirmación es consistente con el registro documental: las irregularidades no son un hecho aislado ni exclusivo de un período, sino un patrón que atraviesa varias administraciones y niveles de la entidad [F1][F2][F3][F4]. Ese carácter transversal refuerza el valor de la denuncia como aporte a la verdad institucional, siempre que se acompañe de cifras, periodos y responsabilidades concretas, que son lo que permite distinguir hechos probables de responsabilidad individual. También cabe señalar que el registro incluye mecanismos de control actuando —auditoría de la Contraloría, veedurías ciudadanas que radicaron denuncias en Procuraduría, Contraloría y Fiscalía, y una directora que remitió hallazgos a la Fiscalía—, lo cual es relevante para la garantía de no repetición: la existencia de investigación y sanción es la vía para no convertir la irregularidad en impunidad [F2][F3][F4]. En el caso del artículo 5, la fuente corresponde a un exdirector nacional de Estupefacientes condenado por irregularidades en bienes incautados, no a funcionarios del ICBF, por lo que no sirve para cuantificar este caso [F5].",
+          "whatTheyOmit": "La afirmación no precisa cuántos años, qué administraciones, qué tipo de irregularidades ni su magnitud; sin esos datos queda como una generalización verificable en su núcleo pero sin alcance cuantitativo. El video, según la cita, la formula como reclamo genérico y no aporta las cifras disponibles: 147 hallazgos y $15.549 millones en incidencia fiscal para la vigencia 2023, la pérdida de apropiación de $111.642 millones, o el aumento de contratos del 89 % entre 2022 y 2024 [F4][F3]. Tampoco distingue entre irregularidades administrativas, disciplinarias, fiscales y penales, ni señala que parte de los casos están en investigación de la Fiscalía [F3][F4]. La quinta fuente tratada en la lista se refiere a un exdirector de Estupefacientes, no al ICBF, por lo que no es aplicable a esta afirmación [F5].",
+          "keyFacts": [
+            "Desde finales de la década de 1980 la gestión del ICBF cambió y directores nacionales y regionales han sido acusados de corrupción y manejo politizado; su propio director denunció un 'cartel de la contratación de alimentos' [F1]",
+            "En la seccional de Sucre hubo seis directores en seis años, varios cuestionados por manejo de contratación y vínculos políticos entre 2016 y 2021 [F2]",
+            "La Contraloría encontró 147 hallazgos administrativos en la auditoría del ICBF (vigencia 2023), 24 con incidencia fiscal por $15.549 millones, 18 indagaciones preliminares y pérdida de apropiación de $111.642 millones [F4]",
+            "La directora actual afirmó que entre 2022 y 2024 los contratos de servicios pasaron de 6.427 a 9.795 y que se hallaron irregularidades en la contratación de la administración anterior, remitidas a los órganos de control [F3]",
+            "Veedurías ciudadanas radicaron denuncias sobre un contrato de $4.122 millones en Sucre en Procuraduría, Contraloría, Fiscalía y el mismo ICBF [F2]",
+            "La fuente [F5] trata de la condena de un exdirector nacional de Estupefacientes por irregularidades con bienes incautados, no de asuntos del ICBF [F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/bienestar-familiar-mas-alla-de-los-escandalos/",
+              "note": "Historia y problemas estructurales del ICBF; documenta acusaciones de corrupción de directores desde finales de los años 80 y un cartel de contratación de alimentos; aporta la dimensión de décadas que sustenta la afirmación.",
+              "host": "razonpublica.com",
+              "title": "Bienestar Familiar: más allá de los escándalos - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2011/03/Yolanda-Puyana.gif"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/silla-nacional/caribe/el-icbf-de-sucre-adjudico-4-mil-millones-a-contratista-con-sede-en-la-casa-de-una-de-sus-funcionarios/",
+              "note": "Caso regional de Sucre con directores cuestionados entre 2016 y 2021 y contrato irregular de $4.122 millones; muestra que las irregularidades se han documentado en distintos periodos y niveles.",
+              "host": "lasillavacia.com",
+              "title": "El Icbf de Sucre adjudicó 4 mil millones a contratista con sede en la casa de una de sus funcionarias",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2022/05/icbf_sucre_ninos_portada_15.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.lafm.com.co/politica/carolina-restrepo-icbf-directora-denuncias-contratos-irregulares-abuso-menores-419062",
+              "note": "Debate de control político: hallazgos de la administración actual sobre contratos 2022-2024 (aumento del 89 %) y remisión a Fiscalía; aporta la dimensión más reciente y los mecanismos de control.",
+              "host": "lafm.com.co",
+              "title": "Directora del ICBF responde por denuncias de contratos y abusos",
+              "image": "https://files.lafm.com.co/media/news-images/2026/09/02/175000/carolina-restrepo-e-icbf-1200x675.jpg?w=400&r=1_1"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.eltiempo.com/justicia/investigacion/irregularidades-por-15-549-millones-de-pesos-en-el-icbf-esto-fue-lo-que-encontro-la-contraloria-general-3373415",
+              "note": "Auditoría de la Contraloría con cifras precisas: 147 hallazgos, $15.549 millones en incidencia fiscal, $111.642 millones de pérdida de apropiación; da magnitud verificable.",
+              "host": "eltiempo.com",
+              "title": "Irregularidades por 15.549 millones de pesos en el ICBF: esto fue lo que encontró la Contraloría General",
+              "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2020/05/10/5eb88ba15cc2e.r_d.133-127-0.jpeg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.elheraldo.co/colombia/2026/07/17/corte-suprema-confirma-condena-de-casi-20-anos-contra-carlos-albornoz-por-irregularidades-en-bienes-de-la-mafia/",
+              "note": "Contraste: se refiere a un exdirector nacional de Estupefacientes (DNE) condenado por irregularidades con bienes incautados, no al ICBF; no es aplicable a esta afirmación.",
+              "host": "elheraldo.co",
+              "title": "Corte Suprema confirma condena de casi 20 años contra Carlos Albornoz por irregularidades en bienes de la mafia",
+              "image": "https://www.elheraldo.co/resizer/v2/M3HYGNZX2RDTRNITIY3QLPW4MM.jpg?smart=true&auth=d24aca4e7506fc2d40649837455a0cf69443b693e7ac1ce56573069adb367015&width=1200&height=675"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "topic": "politica",
+          "claim": "Se realizaron plantones en la puerta del ICBF, se instrumentalizaron padres de familia y niños, se hicieron denuncias y llamados a debate de control político.",
+          "quote": "haciéndole plantones en la puerta instrumentalizando padres de familia y niños, haciéndole denuncias, llamándola cada rato a debate de control político",
+          "figures": [],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "media",
+          "summary": "Los plantones, denuncias y llamados a debate de control político están confirmados por las fuentes [F3][F4][F5]. Sin embargo, la afirmación de que se 'instrumentalizaron' padres de familia y niños es una valoración interpretativa: las fuentes muestran a progenitores con quejas legítimas sobre procesos de custodia [F3], pero también registran que la directora y funcionarios consideraron que menores fueron llevados con fines políticos [F4]. Mezcla hechos verificables con un juicio de valor sobre los motivos de los participantes.",
+          "context": "El 30 de noviembre de 2026 un grupo de madres y padres de familia realizó un plantón en la sede principal del ICBF en Bogotá, exigiendo respuestas sobre procesos de custodia de menores y mesas de diálogo con la dirección [F3][F4]. La directora Carolina Restrepo denunció que ella y funcionarios quedaron retenidos, calificando la situación como un 'secuestro' [F4]. Pocos días después, el 2 de diciembre, se realizó un debate de control político en la Comisión Séptima del Senado donde padres de familia, entre ellos Antonia Gómez (fundadora de Resistencia Chiquita), intervinieron y la sesión terminó con tensiones [F5]. El 24 de noviembre la misma comisión había aprobado una moción de observación contra la directora por ausencias a debates [F4].",
+          "progressivePerspective": "Esta afirmación no se enmarca en el conflicto armado colombiano ni en la JEP, por lo que el marco de verdad, justicia, reparación y no repetición no aplica directamente. Desde una perspectiva ética, el uso de la palabra 'instrumentalizar' para describir la participación de progenitores con reclamos sobre custodia de sus hijos puede reducir legítimas quejas a meros instrumentos políticos, sin reconocer que las propias fuentes documentan situaciones graves denunciadas por esas familias: entregas de custodia a padres presuntamente violentos, irregularidades en actuaciones de funcionarios y falta de protocolos adecuados [F3]. Al mismo tiempo, las fuentes también registran la preocupación del ICBF por la presencia de menores en contextos partidistas [F4]. Ambos elementos merecen ser considerados por separado sin que uno invalide al otro [F3][F4].",
+          "whatTheyOmit": "La afirmación omite el contenido sustantivo de las denuncias de los padres y madres: procesos de custodia donde, según sus testimonios, se entregaron menores a progenitores presuntamente violentos o se separaron familias sin pruebas ni protocolos adecuados [F3]. También omite que las madres alegaban haber enviado cartas y agotado vías institucionales antes de protestar [F3], y que varias participaban con rostro cubierto por presuntas amenazas [F3]. Igualmente se omite que los llamados a debate de control político incluían observaciones formales previas por ausencias de la directora a sesiones de la Comisión Séptima [F4].",
+          "keyFacts": [
+            "Se realizó un plantón en la sede principal del ICBF en Bogotá por parte de madres y padres de familia que exigían respuestas sobre procesos de custodia de menores [F3]",
+            "Los manifestantes solicitaron mesas de diálogo con la dirección del instituto y denunciaron presuntas irregularidades funcionales [F3]",
+            "La directora del ICBF, Carolina Restrepo, denunció que ella y otros funcionarios quedaron retenidos, calificando la situación como un 'secuestro' [F4]",
+            "Según funcionarios de la entidad, entre los manifestantes habían menores de edad que habrían sido llevados con fines políticos [F4]",
+            "Se produjo un debate de control político en la Comisión Séptima del Senado el 2 de diciembre donde padres de familia intervinieron contra la directora [F5]",
+            "El 24 de noviembre la Comisión Séptima aprobó una moción de observación contra la directora por no asistir a debates programados, con nueve votos a favor y ocho en contra [F4]",
+            "Diversos progenitores denunciaron situaciones graves como entregas de custodia a padres presuntamente violentos y ausencia de protocolos adecuados [F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/de-la-calle-a-la-casa-los-suenos-reconstruir-lo-que-el-desastre-derribo/",
+              "note": "Artículo sobre un hogar del ICBF en Pereira; no aporta información directa sobre los plantones o debates en cuestión.",
+              "host": "razonpublica.com",
+              "title": "Página no encontrada - Razón Pública",
+              "image": ""
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.icbf.gov.co/instituto",
+              "note": "Información institucional del ICBF: naturaleza jurídica, misión, directores generales; aporta contexto sobre la entidad.",
+              "host": "icbf.gov.co",
+              "title": "Plan Indicativo Institucional 2022 - 2026",
+              "image": ""
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.lafm.com.co/orden-publico/madres-protestan-icbf-irregularidades-cuestodias-manifestacion-418789",
+              "note": "Reportaje que documenta el plantón de madres y padres en el ICBF, sus motivos, denuncias sobre custodia y la existencia de una mesa de diálogo como exigencia.",
+              "host": "lafm.com.co",
+              "title": "“La institución no responde”: madres protestaron frente al ICBF y revelaron presuntas irregularidades en custodias",
+              "image": "https://files.lafm.com.co/media/news-images/2026/11/30/220310/protestas-icbf-1200x675.jpg?w=400&r=1_1"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.infobae.com/colombia/2026/11/30/directora-del-icbf-denuncio-que-manifestantes-la-retuvieron-junto-con-otros-funcionarios-en-la-sede-en-bogota-nos-tienen-secuestrados/",
+              "note": "Reportaje sobre la retención de funcionarios, la denuncia de la directora, la presencia de menores en la protesta, el vínculo con Resistencia Chiquita y la moción de observación del 24 de noviembre.",
+              "host": "infobae.com",
+              "title": "Directora del Icbf denunció que manifestantes la retuvieron, junto con otros funcionarios, en la sede en Bogotá: “Nos tienen secuestrados”",
+              "image": "https://www.infobae.com/resizer/v2/HGEXHB35ZRENTB6PQY54B6BBSQ.jpg?auth=f3b01d15b27aeb82632f21846fa9c67ce5b7fb2f3cfbdd06704c53c165f38c8c&smart=true&width=1200&height=630&quality=85"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.semana.com/confidenciales/articulo/tension-durante-el-debate-de-control-politico-al-icbf-padres-fueron-retirados-y-mafe-carrascal-se-quedo-sin-uso-de-la-palabra/202655/",
+              "note": "Reportaje sobre el debate de control político en la Comisión Séptima del Senado, la intervención de padres de familia y de Antonia Gómez, y la tensión que obligó a levantar la sesión.",
+              "host": "semana.com",
+              "title": "Tensión durante el debate de control político al ICBF: padres fueron retirados y Mafe Carrascal se quedó sin uso de la palabra",
+              "image": "https://www.semana.com/resizer/v2/UIHE3NHBZ5F5ZKEFDAQR6CF5EU.jpg?auth=71d7b03040b8b0948d6c100503c029a202da704e8e75125240aa9b4ce1b072d7&smart=true&quality=75&width=1280&height=720"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "topic": "politica",
+          "claim": "Se alega que hubo 55 contratos por más de 2300 millones de pesos a 29 personas vinculadas a campañas electorales para el Congreso.",
+          "quote": "55 contratos por más de 2300 millones de pesos a 29 personas vinculadas a campañas electorales para el Congreso",
+          "figures": [
+            "55 contratos",
+            "2300 millones de pesos",
+            "29 personas"
+          ],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "alta",
+          "summary": "Las cifras coinciden con las fuentes: la directora del ICBF reportó al menos 29 personas con funciones en campañas al Congreso vinculadas contractualmente a la entidad, en unos 55 contratos que suman más de $2.300 millones. Es 'mayormente_verdadero' porque se trata de hallazgos preliminares de un cruce de bases de datos presentados en un debate de control político, no de irregularidades judicialmente probadas, y el video los enuncia como hecho consumado sin precisar la entidad ni el carácter de la denuncia [F2][F3].",
+          "context": "El hallazgo fue expuesto el 2 de diciembre de 2026 por la directora del ICBF, Carolina Restrepo, en un debate de control político de la Comisión Séptima de la Cámara, mediante el cruce de la plataforma Cuentas Claras del CNE con las bases de contratación del instituto: al menos 29 personas que habrían sido gerentes, candidatos o contadores de campañas al Congreso aparecen vinculadas contractualmente con el ICBF, en aproximadamente 55 contratos cuyo valor conjunto supera los $2.300 millones [F2]. La cifra es coherente con otro medio que reporta 55 contratos por más de $2.000 millones con esas 29 personas, incluida una contadora de campaña con contratos por más de $375 millones [F3]. Magnitud real adicional presentada en el mismo debate: durante el periodo preelectoral el ICBF habría contratado a más de 7.650 personas por cerca de $273.973 millones, y la revisión documental identificó alrededor de 1.700 contratos relacionados con presuntos vínculos políticos, de los cuales cerca de 800 estarían vigentes [F2]. El contexto de contratación estatal en Colombia muestra patrones recurrentes de picos de contratación previos a la Ley de Garantías y un total de 13.427.514 contratos públicos entre 2016 y septiembre de 2026, con promedio de 104.089 contratos mensuales [F4]; también existen casos documentados de contratación electoral en otras entidades, como los contratos del CNE por acreditar testigos electorales y el 'fondo paralelo' del MinIgualdad durante la temporada electoral [F1][F5].",
+          "progressivePerspective": "Este asunto no pertenece al ámbito del conflicto armado ni de la JEP, por lo que no aplican directamente los ejes de verdad, justicia, reparación y no repetición; el marco aplicable es el de transparencia, control político y debida proceso. Desde esa óptica, el dato aporta al esclarecimiento de la verdad en la medida en que proviene de un funcionario que rindió cuentas en un escenario de control parlamentario y presenta metodología verificable (cruce CNE–ICBF) [F2]. Sin embargo, el estándar ético exige distinguir entre el hecho de que la denuncia existe y la afirmación de que hubo irregularidad: las fuentes hablan de 'presuntos vínculos' y 'habrían', es decir, hallazgos que aún no han pasado por fiscalía o jurisdicción [F2][F3]. Presentarlos como culpabilidad consumada traslada al espectador la carga de la prueba y anticipa un veredicto; presentarlos como denuncia en trámite abona al control sin anticipar condena. Además, la comparación con otros casos muestra que la contratación vinculada a ciclos electorales es un fenómeno transversal a entidades y administraciones —CNE bajo magistrados de distintos partidos, MinIgualdad, picos previos a la Ley de Garantías en varios gobiernos—, de modo que la lectura de responsabilidad individual o de un solo gobierno resultaría incompleta sin ese contexto [F1][F4][F5].",
+          "whatTheyOmit": "Omite la entidad exacta (ICBF), lo cual impide al espectador dimensionar de qué contratación se trata y su función de protección de niñez; omite que es una denuncia/hallazgo preliminar de un cruce de datos presentada en un debate de control político, no una decisión judicial ni una sanción confirmada; omite que la funcionaria describe 'presuntos vínculos' y coincidencias, no responsabilidad probada [F2][F3]. También omite el contexto de mayor magnitud del mismo informe (más de 7.650 personas contratadas por cerca de $273.973 millones en el periodo preelectoral y unos 1.700 contratos con presuntos vínculos políticos), así como el precedente de que patrones similares de contratación en temporada electoral se han documentado en otras entidades y administraciones [F2][F1][F4][F5].",
+          "keyFacts": [
+            "La directora del ICBF, Carolina Restrepo, presentó el 2 de diciembre de 2026 en la Comisión Séptima de la Cámara un hallazgo de al menos 29 personas que habrían sido gerentes, candidatos o contadores de campañas al Congreso y que también aparecen vinculadas contractualmente con el ICBF [F2]",
+            "Esas coincidencias se relacionan con aproximadamente 55 contratos cuyo valor conjunto supera los $2.300 millones, según el reporte presentado en el debate [F2]",
+            "Un medio reporta la misma cifra de 55 contratos por más de $2.000 millones con 29 personas vinculadas a campañas al Congreso [F3]",
+            "El hallazgo proviene del cruce de la plataforma Cuentas Claras del CNE con las bases de contratación del ICBF, y las fuentes lo califican como 'presuntos vínculos' [F2]",
+            "En el mismo informe se expuso que el ICBF habría contratado a más de 7.650 personas por cerca de $273.973 millones durante el periodo preelectoral, y que se identificaron alrededor de 1.700 contratos con presuntos vínculos políticos, unos 800 vigentes [F2]",
+            "Entre los casos señalados figura una contadora de campaña con contratos que superan los $375 millones [F3]",
+            "La contratación estatal en Colombia presentó picos recurrentes previos a la Ley de Garantías, con más de 13 millones de contratos públicos entre 2016 y septiembre de 2026 [F4]",
+            "Se han documentado casos análogos de contratación en temporada electoral en otras entidades, como el CNE (contratos por acreditar testigos electorales) y el fondo paralelo del Ministerio de la Igualdad [F1][F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/silla-nacional/el-derroche-electoral-del-cne-438-mil-millones-con-sobrecostos-y-favorecimientos/",
+              "note": "Investigación sobre contratos del CNE en temporada electoral: contexto de contratación ligada a ciclos electorales en otra entidad; no trata del ICBF.",
+              "host": "lasillavacia.com",
+              "title": "El derroche electoral del CNE: $438 mil millones con sobrecostos y favorecimientos",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2025/12/linktic-cnne.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.elpais.com.co/colombia/directora-del-icbf-denuncio-presuntos-vinculos-entre-campanas-politicas-y-contratos-de-la-entidad-durante-el-gobierno-petro-0251.html",
+              "note": "Fuente principal: confirma 55 contratos por más de $2.300 millones con 29 personas vinculadas a campañas al Congreso, aporta entidad (ICBF), fecha, metodología y carácter de 'presuntos vínculos'.",
+              "host": "elpais.com.co",
+              "title": "ICBF: denuncian contratos por más de $2.300 millones relacionados con personas de campañas políticas",
+              "image": "https://www.elpais.com.co/resizer/v2/XB7V3MCOUBCO3DSWBDLLU3IYTY.jpg?auth=7860613db1326a511ccefed2541782b8646a0168a16820903e5da9ac1fab789d&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F3",
+              "url": "https://noticiasbq.com/directora-del-icbf-denuncia-hallazgo-de-55-contratos-por-mas-de-2-000-millones-con-personas-vinculadas-a-campanas-al-congreso/",
+              "note": "Confirma el hallazgo de 55 contratos por más de $2.000 millones con 29 personas; aporta el caso de la contadora de campaña con más de $375 millones.",
+              "host": "noticiasbq.com",
+              "title": "Directora del ICBF denuncia hallazgo de 55 contratos por más de $2.000 millones con personas vinculadas a campañas al Congreso",
+              "image": "https://noticiasbq.com/wp-content/uploads/2026/12/IMG_6034.jpeg"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.eliespectador.com/politica/cuantos-contratos-se-firman-al-mes-en-colombia-13-millones-de-contratos-estatales-en-una-decada/",
+              "note": "Contexto macro de contratación estatal colombiana y picos pre-electorales: sirve de contraste para dimensionar la magnitud real.",
+              "host": "eliespectador.com",
+              "title": "",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.elcolombiano.com/colombia/denuncian-feria-de-contratos-en-fondo-paralelo-de-minigualdad-en-plenas-elecciones-KK32293678",
+              "note": "Caso paralelo de contratación en temporada electoral en el MinIgualdad: contraste que muestra el patrón transversal de denuncias de este tipo.",
+              "host": "elcolombiano.com",
+              "title": "âFeria de contratosâ en fondo paralelo de MinIgualdad: mÃ¡s de $70.000 millones para vincular a 3.304 personas en plenas elecciones",
+              "image": "https://estaticos.elcolombiano.com/binrepository/1200x800/0c0/1200d675/none/11101/QJYJ/tamanos-el-colombiano-2026-01-06t1_49645628_20260106110736.jpg"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "topic": "social",
+          "claim": "Se afirma que en el ICBF no funcionaba nada, los procesos no avanzaban y los casos no se resolvían.",
+          "quote": "por eso es que allá no funcionaba nada, los procesos no avanzaban, los casos no se resolvían",
+          "figures": [],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Las fuentes disponibles no contienen datos sobre el funcionamiento general del ICBF en el periodo al que se refiere la frase («allá no funcionaba nada, los procesos no avanzaban, los casos no se resolvían»); solo listan informes de gestión [F2][F3] e indicadores [F5], sin resultados que permitan afirmar ni descartar que «no funcionaba nada». La única fuente con contenido sustantivo [F1] documenta demoras y fallas, pero correspondientes al periodo reciente (2024), no al periodo anterior que la frase pretende describir, por lo que la afirmación queda sin respaldo verificable en el material entregado.",
+          "context": "El ICBF publica informes de gestión de manera anual desde al menos 2010, lo que da cuenta de una institución que produce rendición de cuentas de forma continua [F2][F3]. Además, el portal del ICBF publica indicadores públicos descargables, por ejemplo en salud mental infantojuvenil y en Rendición Pública de Cuentas 2020-2023, disponibles por departamento y municipio [F5]. Por otro lado, La Silla Vacía documentó en 2024 demoras de 15 a 20 días en el pago a madres comunitarias, protestas de 500 cuidadoras frente a la sede nacional en Medellín y de 300 más en Medellín, y un litigio interno entre el ICBF y el Ministerio de Hacienda sobre el origen de las demoras, con al menos 70 mil madres comunitarias cuidando a más de un millón de niños de 2 a 5 años [F1].",
+          "progressivePerspective": "La afirmación es una generalización absoluta («no funcionaba nada») sobre un periodo no especificado en la cita, y las fuentes no aportan series de gestión, tiempos de respuesta, tasas de resolución de casos ni comparaciones entre administraciones que permitan sustentarla [F2][F3][F5]. Desde el criterio de verificación, corresponde distinguir: existe evidencia de fallos concretos y graves en la gestión del ICBF —demoras de pago que afectan la alimentación de más de un millón de niños atendidos por madres comunitarias—, pero esa evidencia corresponde al periodo 2024, no al periodo anterior que la frase sugiere [F1]. Sustentar una afirmación categórica sobre el pasado con problemas documentados del presente constituye una descontextualización temporal. Un análisis imparcial de la frase exige indicadores comparables por periodo administrativo, que no están en las fuentes entregadas [F2][F3][F5].",
+          "whatTheyOmit": "Omite el periodo concreto al que se refiere «allá», sin lo cual la afirmación no es falsable ni verificable [F1]. Omite cualquier indicador de gestión del ICBF (tiempos de resolución de casos, porcentaje de trámites completados, coberturas) que permita contrastar «no funcionaba nada» con datos [F2][F3][F5]. Omite que el ICBF ha producido informes de gestión anuales y publica indicadores públicos desde al menos 2010, lo que sugiere funcionamiento institucional continuo, aunque no permite evaluar su calidad [F2][F3][F5]. También omite que los problemas documentados de pagos corresponden a la administración en curso (2024), no necesariamente al periodo que la frase describe [F1].",
+          "keyFacts": [
+            "El ICBF publica informes de gestión de forma anual, con series disponibles desde 2010 y hasta 2025 [F2][F3]",
+            "El ICBF publica indicadores públicos descargables por departamento y municipio, incluidos los de Rendición Pública de Cuentas 2020-2023 [F5]",
+            "En 2024, madres comunitarias reportaron retrasos de 15 a 20 días en el pago mensual y protestaron con al menos 500 personas en Bogotá y 300 en Medellín [F1]",
+            "El ICBF atiende a más de un millón de niños de 2 a 5 años a través de aproximadamente 70 mil madres comunitarias [F1]",
+            "Ninguna de las fuentes entregadas contiene datos de gestión del periodo anterior a la administración Petro que permitan afirmar que «no funcionaba nada» [F2][F3][F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/silla-nacional/contratos-cortos-y-pagos-demorados-icbf-le-falla-a-las-madres-comunitarias/",
+              "note": "Única fuente con contenido sustantivo: documenta demoras de pago, protestas y fallas de gestión del ICBF en 2024, es decir, en la administración reciente, no en el periodo anterior que la frase pretende describir. Aporta el contraste temporal clave.",
+              "host": "lasillavacia.com",
+              "title": "Contratos cortos y pagos demorados: Icbf les falla a las madres comunitarias",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2024/06/Madres-comunitarias_Icbf.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.icbf.gov.co/planeacion/informe-de-gestion",
+              "note": "Listado de informes de gestión anuales del ICBF (2010-2025); aporta la constatación de rendición de cuentas institucional regular, pero no contiene datos que permitan evaluar el funcionamiento descrito en la afirmación.",
+              "host": "icbf.gov.co",
+              "title": "Informe de Gestión | Portal ICBF",
+              "image": ""
+            },
+            {
+              "ref": "F3",
+              "url": "https://test-portal.icbf.gov.co/transparencia-icbf/informes/gestion",
+              "note": "Portal de transparencia con informes de gestión consolidados 2019-2024; confirma la existencia de reportes institucionales, sin cifras en el extracto que permitan verificar o refutar la afirmación.",
+              "host": "test-portal.icbf.gov.co",
+              "title": "Gestion",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.tiktok.com/@cristina_gav",
+              "note": "Perfil de la creadora del contenido; no aporta información sobre el funcionamiento del ICBF.",
+              "host": "tiktok.com",
+              "title": "",
+              "image": ""
+            },
+            {
+              "ref": "F5",
+              "url": "https://portalsuin.icbf.gov.co/sites/suin/consultar-indicadores",
+              "note": "Portal de indicadores del ICBF con datos por departamento y municipio (salud mental, RPC 2020-2023); demuestra la existencia de medición pública, pero los indicadores entregados no cubren la variable de la afirmación (avance de procesos y resolución de casos en el periodo descrito).",
+              "host": "portalsuin.icbf.gov.co",
+              "title": "Consultar Indicadores",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "topic": "seguridad",
+          "claim": "Se atribuye la negligencia con casos de abusos a menores al hecho de que no se hizo nada, no se trabajó y se apropió el presupuesto.",
+          "quote": "por eso la negligencia con los casos de abusos a menores, porque no hicieron nada, no trabajaron, se la robaron toda",
+          "figures": [],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Las fuentes confirman la magnitud de los casos de abuso sexual a menores en Colombia y documentan fallas de persecución e impunidad, pero ninguna respalda la afirmación causal concreta de que la negligencia se deba a que 'no se hizo nada, no se trabajó y se apropió el presupuesto' [F1][F4][F5]",
+          "context": "El ICBF registró 15.294 víctimas de abuso sexual hasta octubre de 2024 y 19.065 casos de violencia sexual contra menores en 2023; en el primer trimestre de 2025 abrió 4.375 procesos (unos 50 por día), con 85% de víctimas niñas [F4][F5]. En 2024 se reportaron 78.124 denuncias por delitos contra niños, niñas y adolescentes, un aumento del 8% frente a 2023 [F4]. Sobre la respuesta estatal, se documenta un déficit histórico de sentencias: apenas 90 condenas en un cuatrienio pese a que se estiman del orden de 20.000 agresiones denunciables al año y que el 86,5% fueron cometidas por personas cercanas a las víctimas [F1]. También consta que la protección de la niñez exige cumplimiento del deber del Estado y que el problema no se resuelve solo aumentando penas, sino logrando 'pronta y cumplida justicia' [F1]. El ICBF ha documentado acciones institucionales recientes: inspecciones, cierres temporales, denuncias a la Fiscalía, revisión de contratos y medidas de selección de personal [F5].",
+          "progressivePerspective": "A la luz del marco de verdad, justicia, reparación y no repetición, la afirmación presenta dos componentes distintos. El primero —que existe un problema grave de negligencia en la atención de los casos de abuso a menores— tiene respaldo indirecto en las cifras de casos y en el déficit de condenas documentado [F1][F4][F5]. El segundo —que esa negligencia se explica porque 'no hicieron nada, no trabajaron, se la robaron toda'— no es verificable con las fuentes entregadas: ninguna aporta datos presupuestales, auditorías, hallazgos de corrupción ni decisiones judiciales que vinculen desviación de recursos con la falla en la atención de estos casos [F1][F2][F3][F4][F5]. Desde una perspectiva ética, atribuir la causa sin evidencia corre el riesgo de instrumentalizar a las víctimas para una discusión política, en lugar de aportar al esclarecimiento de responsabilidades individuales e institucionales concretas, que es lo que exige la garantía de no repetición [F1]. Las propias fuentes sugieren líneas verificables de responsabilidad: fallas en investigación y persecución, subregistro, barreras de denuncia y déficit de justicia pronta y cumplida [F1][F4], así como responsabilidades administrativas específicas que el ICBF está investigando en casos concretos [F5].",
+          "whatTheyOmit": "El video no identifica a quién se atribuye la apropiación del presupuesto ni aporta cifras, contratos, auditorías o decisiones judiciales que sustenten la desviación de recursos; las fuentes no contienen evidencia de esa conexión causal [F1][F2][F3][F4][F5]. Tampoco se mencionan los factores documentados que explican el problema: que la mayoría de agresiones proviene de personas cercanas a la víctima, que persiste el subregistro por miedo y falta de canales de denuncia, y que las instituciones han registrado acciones de atención e investigación en casos recientes [F1][F4][F5]. Se omite igualmente el debate experto sobre qué medidas sí impactan la protección de la niñez, centrado en prevención, rutas de denuncia e impunidad, no solo en sanción penal [F1].",
+          "keyFacts": [
+            "Hasta octubre de 2024, 15.294 niños, niñas y adolescentes fueron víctimas de abuso sexual según informe del ICBF; en 2023 se registraron 19.065 casos de violencia sexual contra menores [F4]",
+            "En el primer trimestre de 2025 el ICBF abrió 4.375 procesos por delito sexual contra menores, un promedio de 50 investigaciones diarias, con 85% de víctimas niñas [F5]",
+            "En 2024 se reportaron 78.124 denuncias por delitos contra niños, niñas y adolescentes, un aumento del 8% frente a las 71.851 de 2023 [F4]",
+            "Se estiman del orden de 20.000 agresiones sexuales denunciables al año y solo 90 sentencias condenatorias en un cuatrienio, con el 86,5% de los delitos cometidos por personas cercanas a las víctimas [F1]",
+            "El ICBF ha realizado acciones institucionales en casos recientes: inspecciones, cierre temporal de sedes, denuncias a la Fiscalía, revisión de contratos e investigación interna por responsabilidades administrativas [F5]",
+            "No hay evidencia en las fuentes entregadas de desviación o apropiación de presupuesto como causa de la negligencia en los casos de abuso a menores [F1][F2][F3][F4][F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/cadena-perpetua-para-violadores-de-menores-otra-jugadita/",
+              "note": "Razón Pública: análisis de la impunidad en delitos sexuales contra menores (90 condenas en un cuatrienio frente a ~20.000 agresiones/año), el perfil de los agresores (personas cercanas a las víctimas) y el debate sobre medidas efectivas. Aporta el contraste central: el déficit estatal documentado no se atribuye a desviación presupuestal sino a fallas de investigación y justicia pronta y cumplida.",
+              "host": "razonpublica.com",
+              "title": "Cadena perpetua para violadores de menores: ¿otra jugadita? - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2019/09/preso-violadores-Marcela-Briceno-Donn.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.fiscalia.gov.co/",
+              "note": "Portal de la Fiscalía General con boletines de casos. Confirma la actividad de investigación y capturas por delitos contra menores, pero no aporta datos presupuestales ni hallazgos de corrupción vinculados a la atención de estos casos.",
+              "host": "fiscalia.gov.co",
+              "title": "Fiscalia General de la Nación",
+              "image": "https://www.fiscalia.gov.co/media-portalweb-prd/logo_fisc.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://es.scribd.com/document/921025752/informe-abuso-infantil",
+              "note": "Documento no accesible por bloqueo técnico; no fue posible extraer información de la fuente para la verificación.",
+              "host": "es.scribd.com",
+              "title": "Client Challenge",
+              "image": ""
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.infobae.com/colombia/2024/12/28/alarma-en-colombia-mas-de-15000-menores-victimas-de-abuso-sexual-segun-informe-del-icbf/",
+              "note": "Infobae sobre informe del ICBF: magnitud de los casos, subregistro, factores de barreras de denuncia y falta de acceso a canales de justicia. Aporta la escala del problema y las limitaciones documentadas del sistema.",
+              "host": "infobae.com",
+              "title": "Alarma en Colombia: más de 15.000 menores víctimas de abuso sexual, según informe del ICBF",
+              "image": "https://www.infobae.com/resizer/v2/BPGYQBQ6ZRGIPPPQPWPYAHOPZ4.png?auth=87d83d8ee0444d766ee5643402ac1f67f797d822aacdf10cee7ab93d77eff0e3&smart=true&width=1200&height=630&quality=85"
+            },
+            {
+              "ref": "F5",
+              "url": "https://cambiocolombia.com/pais/articulo/2025/5/van-4375-casos-de-violencia-sexual-contra-menores-en-el-primer-trimestre-de-2025",
+              "note": "Cambio: cifras del ICBF en 2025 y acciones institucionales concretas en casos específicos (inspecciones, cierres, denuncias, investigación interna). Contrasta con la afirmación de que 'no se hizo nada', al documentar respuestas institucionales, sin aportar evidencia de desviación presupuestal.",
+              "host": "cambiocolombia.com",
+              "title": "ICBF investiga 4.375 casos de abuso sexual infantil en Colombia entre enero y marzo de 2025",
+              "image": "https://d2anbic24wxii4.cloudfront.net/uploads/crops/full-width/article_37907_main_20260425051927_006215948d_full-width.webp"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "topic": "politica",
+          "claim": "El Instituto Colombiano de Bienestar Familiar estaría convertido en un nido de corrupción (\"unularar\").",
+          "quote": "el instituto crombiano y bienestar familiar está convertido en unularar",
+          "figures": [],
+          "verdict": "exagerado",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Existen investigaciones formales de la Procuraduría y de la Fiscalía por corrupción en el ICBF (contratos por más de $42.000 millones en Magdalena y el 'cartel de las familias falsas' en Nariño), y el propio director de la entidad ha reconocido un 'cartel de la contratación de alimentos'; sin embargo, las fuentes no respaldan la afirmación absoluta de que la institución 'esté convertida' en su totalidad en un nido de corrupción: se trata de casos investigados, no de condenas, y al mismo tiempo la fuente documenta la magnitud del servicio que la entidad presta [F1][F4].",
+          "context": "El ICBF fue creado por la Ley 75 de 1968 con el mandato de integrar la familia y proteger al menor; atiende a 5,2 millones de niños y niñas, recibe 1.600.000 menores en hogares infantiles y 690.000 en protección especial. En abril de 2024 la Procuraduría abrió indagación contra funcionarios del ICBF por presunto direccionamiento de contratos por $42.290 millones en la regional Magdalena, y otra contra doce exservidores en Nariño por el 'cartel de las familias falsas' (contrato de $8.399 millones para visitar 3.930 familias). Razón Pública documenta décadas de escándalos de corrupción, manejo politizado y un caso emblemático: un exdirector que, tras su gestión, usó la entidad para montar un feudo político, pero también reconoce avances institucionales y diagnósticos de problemas estructurales más allá de la mala gestión contractual [F1][F4].",
+          "progressivePerspective": "Desde el marco de verdad, justicia, reparación y no repetición, la denuncia de corrupción en una entidad que protege a la niñez abona al esclarecimiento y a la rendición de cuentas cuando se sostiene en hechos verificables: las investigaciones de la Procuraduría están documentadas y el propio director reconoció un cartel de contratación de alimentos, lo que exige investigación, sanción a los responsables y reparación del daño a los niños y familias afectadas [F1][F4]. El riesgo ético aparece cuando la generalización totalizante ('convertida en un nido de corrupción') se formula sobre investigaciones aún no concluidas: presenta como culpables a funcionarios que están siendo investigados, no condenados, y puede erosionar la confianza ciudadana en una entidad que atiende a millones de menores vulnerables, sin distinguir entre los casos probados, los en investigación y la gestión ordinaria de la institución [F4][F1]. La afirmación, tal como está formulada, es una valoración de opinión apoyada en hechos parciales, no un hecho demostrado en su totalidad.",
+          "whatTheyOmit": "Omite que los casos documentados corresponden a investigaciones disciplinarias abiertas en 2024, no a condenas firmes; omite la magnitud del servicio que la entidad presta (5,2 millones de niños atendidos) y los avances reconocidos por la propia fuente analítica; omite que la corrupción señalada incluye actores regionales y contratistas, no solo la estructura nacional del Instituto; y no distingue entre ICBF y otras entidades: dos de las fuentes de corrupción disponibles corresponden al caso de la UNGRD, entidad distinta, cuyo macrocaso la Fiscalía viene tramitando con un grupo de tareas especiales [F1][F2][F3][F4].",
+          "keyFacts": [
+            "En abril de 2024 la Procuraduría abrió indagación contra funcionarios del ICBF por presunto direccionamiento de contratos por más de $42.000 millones en la regional Magdalena [F4]",
+            "La misma fecha, la Procuraduría investigó a doce exservidores del ICBF en Nariño por el caso 'cartel de las familias falsas', contrato de $8.399 millones del programa Mi Familia [F4]",
+            "El director del ICBF reconoció la existencia de un 'cartel de la contratación de alimentos' en la entidad [F1]",
+            "Se documentan antecedentes de directores regionales y nacionales acusados de corrupción y manejo politizado del ICBF, incluido el montaje de un feudo político [F1]",
+            "El ICBF atiende 5,2 millones de niños y niñas y recibe 1.600.000 en hogares infantiles y 690.000 en protección especial [F1]",
+            "Las fuentes revisadas no contienen condenas judiciales firmes por corrupción en el ICBF, sino investigaciones disciplinarias y penales en curso [F4]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/bienestar-familiar-mas-alla-de-los-escandalos/",
+              "note": "Análisis de la historia, los avances y los problemas estructurales del ICBF: reconoce escándalos de corrupción y manejo politizado, pero también la magnitud del servicio prestado. Aporta el contraste entre denuncia y desempeño institucional.",
+              "host": "razonpublica.com",
+              "title": "Bienestar Familiar: más allá de los escándalos - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2011/03/Yolanda-Puyana.gif"
+            },
+            {
+              "ref": "F2",
+              "url": "https://caracol.com.co/2026/09/18/fiscalia-redistribuye-investigaciones-por-corrupcion-en-la-ungrd-y-fortalece-equipo-especial/",
+              "note": "Refuerza que la corrupción pública investigada en otras entidades (UNGRD) sigue en etapa de investigación, no de condena. No se refiere al ICBF.",
+              "host": "caracol.com.co",
+              "title": "Fiscalía redistribuye investigaciones por corrupción en la UNGRD y fortalece equipo especial",
+              "image": "https://caracol.com.co/resizer/v2/ZUANIFEGJNAF5CEXZAMYSY6DTI.jpg?auth=d2372c5fccbe32fe6ef736e1d95b2a32e4686f7f921343d953b40f8c1cd379c2&quality=70&width=1200&height=675&smart=true"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.semana.com/nacion/articulo/corrupcion-en-la-ungrd-victimas-le-piden-a-la-fiscalia-explicaciones-sobre-la-investigacion-contra-jaime-ramirez-cobo/202652/",
+              "note": "Caso UNGRD: muestra la distinción entre menciones en declaraciones y procesos penales efectivos. No se refiere al ICBF.",
+              "host": "semana.com",
+              "title": "Corrupción en la UNGRD: Víctimas le piden a la Fiscalía explicaciones sobre la investigación contra Jaime Ramírez Cobo",
+              "image": "https://www.semana.com/resizer/v2/2PWJMPNZGFFHBDR4OKFMWIWLTI.jpg?auth=52fe6f5e4c4da356ecb90c136b6e18ebe3718c63d2ffd7b0ee1944186b26a22b&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.infobae.com/colombia/2024/04/26/corrupcion-en-el-icbf-investigan-a-funcionarios-por-presunta-adjudicacion-a-dedo-de-millonarios-contratos/",
+              "note": "Principal evidencia a favor de la denuncia: investigaciones de la Procuraduría por contratos de $42.290 millones en Magdalena y el 'cartel de las familias falsas' en Nariño. Son indagaciones, no condenas.",
+              "host": "infobae.com",
+              "title": "Corrupción en el Icbf: investigan a funcionarios por presunta adjudicación a dedo de millonarios contratos",
+              "image": "https://www.infobae.com/resizer/v2/E5ESNYTEMNC7VAQHIHFM36JPR4.jpg?auth=7ed499a7da2fbfeb1e374239227b0272fae8c85f2521413960d395d9fb06a9ac&smart=true&width=1200&height=630&quality=85"
+            },
+            {
+              "ref": "F5",
+              "url": "https://test-portal.icbf.gov.co/informacion-juridica/informe-trimestral-de-procesos-judiciales",
+              "note": "Portal oficial del ICBF con información sobre procesos judiciales; aporta el marco institucional de rendición de cuentas de la entidad, sin datos específicos de casos en el extracto disponible.",
+              "host": "test-portal.icbf.gov.co",
+              "title": "Informe Trimestral de Procesos Judiciales",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "topic": "social",
+          "claim": "Los padres de familia están indignados con la situación del ICBF.",
+          "quote": "los padres de familia que están indignados tienen toda la razón",
+          "figures": [],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "media",
+          "summary": "La existencia de indignación de padres de familia frente al ICBF está respaldada por fuentes independientes: un debate de control político en el Senado terminó tras gritos y reclamos de padres [F2], un caso de presunto abuso infantil en un jardín del ICBF generó 'indignación entre los padres de familia' por la respuesta institucional [F3], y un análisis de opinión se refiere a la 'contínua indignación de millones de padres de familia' [F4]. El problema es la generalización: el video presenta la indignación como un hecho universal y homogéneo sin acotar periodo, causa ni alcance, y las fuentes muestran episodios concretos y distintos entre sí [F2][F3][F4].",
+          "context": "Las fuentes documentan al menos dos episodios distintos de tensión. En diciembre, la Comisión Séptima del Senado suspendió un debate al ICBF tras increpaciones de padres de familia a la directora Carolina Restrepo, que tuvieron que ser retirados del recinto; la directora calificó previamente de 'secuestro' unos bloqueos de padres y presentó un balance de 120 días con 13 hallazgos contractuales, 3 en conocimiento de la fiscalía, y cobro coactivo por más de 278.000 millones de pesos [F2]. En otro episodio, un presunto caso de abuso sexual infantil en el jardín Canadá sede F de Bogotá, con al menos 12 menores denunciados y 7 confirmados por autoridades, dos con pruebas positivas de VIH, provocó el cierre temporal de la sede y la indignación de las familias por la respuesta inicial del ICBF [F3][F4]. En ese caso se señaló a Freddy Arley Castellanos, indiciado por acto sexual abusivo y acceso carnal abusivo con menor de 14 años, quien se declaró inocente, y se abrió denuncia penal contra la operadora Asociación Parque Canadá [F4]. Posteriormente, la directora Carolina Restrepo destacó la aprobación de un presupuesto 2027 por 634,9 billones y afirmó que su gestión se basa en 'optimizar' y no en recortar [F5].",
+          "progressivePerspective": "La afirmación no trata del conflicto armado colombiano ni de la JEP, por lo que el marco de verdad, justicia, reparación y no repetición no resulta aplicable directamente; el contraste pertenece al ámbito del control social y la rendición de cuentas sobre una entidad de protección a la niñez. Desde la lógica de verdad y no repetición, lo verificable es que la indignación parental existe y está documentada en fuentes independientes [F2][F3][F4], y reconocerla es un insumo legítimo de escrutinio público. Lo que exige prudencia es la magnitud: convertir episodios concretos en una sentencia general sobre 'la situación del ICBF' sin datos de cobertura, encuestas o series de gestión excede lo que las fuentes permiten [F2][F3][F4][F5]. El caso del jardín Canadá evidencia fallos reales de supervisión que las familias denuncian, al tiempo que la investigación judicial continúa y el señalado se declaró inocente, lo que impide presentar el desenlace como ya determinado [F3][F4].",
+          "whatTheyOmit": "El video no delimita el periodo al que se refiere la indignación ni la causa específica (abuso en un jardín, gestión presupuestal, bloqueos en la sede de Bogotá), cuando las fuentes muestran episodios diferenciados en el tiempo [F2][F3][F4]. Omite también el balance oficial del ICBF: la directora informó 13 hallazgos contractuales, 3 en conocimiento de la fiscalía, cobro coactivo por más de 278.000 millones, y la aprobación de un presupuesto 2027 de 634,9 billones con una agenda declarada de 'optimización' [F2][F5]. No se menciona que el caso del jardín sigue en manos de la justicia, que el indiciado se declaró inocente y que la operadora del servicio también enfrenta denuncia penal, elementos que matizan la narrativa de responsabilidad ya establecida [F4].",
+          "keyFacts": [
+            "Una sesión de control político al ICBF en la Comisión Séptima del Senado terminó tras increpaciones de padres de familia a la directora Carolina Restrepo, quien debió ser retirada y los padres sacados del recinto [F2].",
+            "El caso del jardín Canadá sede F de Bogotá generó 'indignación entre los padres de familia' por la respuesta inicial del ICBF ante denuncias de abuso [F3].",
+            "En el caso del jardín Canadá, las autoridades confirmaron siete casos de los al menos 12 menores denunciados, y dos menores dieron positivo en pruebas de VIH según los reportes citados [F3].",
+            "Freddy Arley Castellanos fue indiciado por acto sexual abusivo y acceso carnal abusivo con menor de 14 años y se declaró inocente; la Asociación Parque Canadá, operadora del jardín, también fue incluida en la denuncia penal [F4].",
+            "La directora del ICBF informó que la revisión contractual arrojó 13 hallazgos, tres en conocimiento de la fiscalía, y que el cobro coactivo recaudó más de 278.000 millones de pesos [F2].",
+            "El ICBF destaca la aprobación de un presupuesto 2027 por 634,9 billones en el Congreso, bajo una gestión que dice 'optimizar' y no recortar [F5]."
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.tiktok.com/@cristina_gav",
+              "note": "Perfil del autor del video; no aporta datos verificables sobre la afirmación.",
+              "host": "tiktok.com",
+              "title": "",
+              "image": ""
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.semana.com/confidenciales/articulo/tension-durante-el-debate-de-control-politico-al-icbf-padres-fueron-retirados-y-mafe-carrascal-se-quedo-sin-uso-de-la-palabra/202655/",
+              "note": "Documenta la indignación y reclamos de padres en un debate del Senado, y aporta el balance oficial del ICBF (13 hallazgos, 278.000 millones en cobro coactivo).",
+              "host": "semana.com",
+              "title": "Tensión durante el debate de control político al ICBF: padres fueron retirados y Mafe Carrascal se quedó sin uso de la palabra",
+              "image": "https://www.semana.com/resizer/v2/UIHE3NHBZ5F5ZKEFDAQR6CF5EU.jpg?auth=71d7b03040b8b0948d6c100503c029a202da704e8e75125240aa9b4ce1b072d7&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F3",
+              "url": "https://vibra.co/entretenimiento/indignacion-por-respuesta-del-icbf-tras-denuncia-de-abuso-infantil-en-jardin-de-bogota/",
+              "note": "Confirma indignación de padres por la respuesta del ICBF en un caso de presunto abuso; aporta cifras de menores afectados y cierre temporal de la sede.",
+              "host": "vibra.co",
+              "title": "Indignación por respuesta del ICBF tras denuncias de abuso infantil",
+              "image": "https://uploads.vibra.co/1/2023/11/Caso-de-abuso-en-el-ICBF-3.jpg"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.larepublica.co/analisis/jorge-hernan-pelaez-500047/directora-del-icbf-debe-renunciar-4129332",
+              "note": "Columna de opinión que describe la 'contínua indignación de millones de padres'; aporta datos judiciales (indiciado, se declaró inocente, denuncia penal a la operadora) pero su tesis central es opinión, no hecho.",
+              "host": "larepublica.co",
+              "title": "Directora del Icbf debe renunciar",
+              "image": "https://img.lalr.co/cms/2017/06/10164413/JORGE-HERNAN-PELAEZ-2.jpg?size=sm&ratio=rr16_9&f=jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.elheraldo.co/colombia/2026/09/15/un-presupuesto-al-servicio-de-la-ninez-icbf-destaca-aprobacion-del-monto-de-presupuesto-2027-en-el-congreso/",
+              "note": "Contraparte institucional: posicionamiento oficial del ICBF sobre presupuesto y gestión, sin datos sobre la indignación parental.",
+              "host": "elheraldo.co",
+              "title": "Un presupuesto al servicio de la niñez: ICBF destaca aprobación del monto de Presupuesto 2027 en el Congreso",
+              "image": "https://www.elheraldo.co/resizer/v2/LE5EJRHRV5BFNE5LBKHQZYPGCA.jpeg?smart=true&auth=b4f0dfb6e472db69b115d2f9f6d309ea1922ad882433f7dbc101694a1b9f1195&width=1200&height=675"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "topic": "politica",
+          "claim": "Los responsables de la situación serían quienes se robaron el presupuesto y convirtieron el instituto en una feria de contratos y burocracia.",
+          "quote": "los responsables son los que se robaron el presupuesto, los que convirtieron eso allá en una feria de contratos y de burocracia",
+          "figures": [],
+          "verdict": "opinion",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "La afirmación combina hechos documentados de corrupción y mala gestión en instituciones públicas colombianas con una atribución de responsabilidad de carácter político-interpretativo que excede lo que las fuentes permiten concluir de manera concluyente [F2][F3][F4][F5].",
+          "context": "Las fuentes documentan casos reales y concretos de corrupción en instituciones públicas colombianas. En el ICBF, la Fiscalía imputó a exfuncionarios y particulares por contratos con sobrecostos en La Guajira que generaron un detrimento patrimonial superior a 860 millones de pesos en tres contratos de alimentación a poblaciones vulnerables suscritos entre febrero y diciembre de 2019 [F4][F5]. La propia entidad, junto con la Secretaría de Transparencia de la Presidencia, identificó registros de personal en nóminas por valores superiores a los pagos reales, proyectos ejecutados en plazos menores para cobrar más y organizaciones con contratos vinculadas a clanes políticos [F3]. En la Ungrd, la Fiscalía investiga un esquema de corrupción donde se señaló al director del Dapre y exdirector del DNI por peculado, cohecho y lavado de activos, con condenas ya dictadas y congresistas en juicio por coimas gestionadas a través de contratos [F2]. En el Icetex, se documentan dificultades presupuestales para 2025 que amenazan el acceso a educación de miles de jóvenes, con señalamientos sobre deficiente gestión y promesas incumplidas [F1].",
+          "progressivePerspective": "Desde el marco de verdad, justicia, reparación y no repetición aplicable a la rendición de cuentas en lo público, la afirmación apunta hacia un principio legítimo: la exigencia de identificar responsabilidades por la desviación de recursos públicos. Las fuentes confirman que efectivamente existen procesos judiciales en curso que buscan individualizar responsabilidades —como las imputaciones por peculado en el ICBF [F4][F5] y la orden de captura del director del Dapre en el caso Ungrd [F2]—, lo que representa un avance en la dirección de la justicia y la no impunidad. Sin embargo, la afirmación se formula como un juicio generalizado de atribución de culpa sin identificar actores, periodos ni mecanismos concretos, lo cual dificulta la precisión necesaria para el esclarecimiento de la verdad. Una atribución de responsabilidad rigurosa exigiría distinguir entre administraciones, períodos de gobierno y niveles jerárquicos involucrados, tal como lo hacen los procesos judiciales que citan a funcionarios específicos con cargos específicos [F2][F4][F5].",
+          "whatTheyOmit": "La afirmación no identifica actores concretos, períodos de gobierno, instituciones específicas ni montos precisos de las presuntas desviaciones. Omite que existen procesos judiciales en curso que están individualizando responsabilidades de manera formal [F2][F4][F5], y no distingue entre casos documentados (como el ICBF La Guajira con 860 millones de pesos en detrimento [F4][F5]) y la caracterización genérica de \"feria de contratos y burocracia\" que no cuantifica ni circunscribe a hechos verificables específicos. También omite el contexto de dificultades estructurales del Icetex que preceden a las administraciones recientes [F1].",
+          "keyFacts": [
+            "La Fiscalía imputó a exfuncionarios del ICBF y particulares por contratos con sobrecostos en La Guajira con un detrimento patrimonial superior a 860 millones de pesos, por delitos de peculado y falsedad [F4][F5]",
+            "La Ungrd fue escenario de un esquema de corrupción donde se señaló al director del Dapre por peculado, cohecho y lavado de activos, con condenas dictadas y congresistas en juicio [F2]",
+            "El ICBF y la Secretaría de Transparencia identificaron irregularidades como nóminas infladas, contratos ejecutados en plazos menores y organizaciones vinculadas a clanes políticos [F3]",
+            "El Icetex enfrenta dificultades presupuestales para 2025 que amenazan el acceso a educación de miles de jóvenes [F1]",
+            "La atribución genérica de responsabilidad a \"los que se robaron el presupuesto\" sin identificar actores específicos es una interpretación política y no una conclusión derivada directamente de las fuentes [F2][F4][F5]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/icetex-los-retrocesos-del-progresismo/",
+              "note": "Contexto sobre las dificultades presupuestales del Icetex para 2025 y problemas estructurales de gestión en el acceso a créditos educativos",
+              "host": "razonpublica.com",
+              "title": "El Icetex y los retrocesos del progresismo | Fundación Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2024/12/ICETEX.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/silla-nacional/lo-que-se-sabe-y-lo-que-no-en-el-caso-de-corrupcion-de-la-ungrd/",
+              "note": "Detalla el esquema de corrupción en la Ungrd con condenas, imputaciones y orden de captura contra funcionarios de alto nivel, aportando evidencia de corrupción documentada en contratos públicos",
+              "host": "lasillavacia.com",
+              "title": "Todo lo que se sabe del caso de corrupción en la Ungrd de Petro",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2024/06/Sneyder-Pinilla.png"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.icbf.gov.co/noticias/el-icbf-enfrenta-la-corrupcion-y-denuncia-irregularidades-dentro-de-la-entidad",
+              "note": "Comunicado oficial del ICBF reconociendo irregularidades internas identificadas con la Secretaría de Transparencia, incluyendo nóminas infladas y vínculos con clanes políticos",
+              "host": "icbf.gov.co",
+              "title": "El ICBF enfrenta la corrupción y denuncia irregularidades dentro de la entidad",
+              "image": "https://www.icbf.gov.co/sites/default/files/26909fa4-6333-4414-bdef-42706c4c912c_4.jpeg"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.colombia.com/actualidad/nacionales/fiscalia-investiga-presunta-corrupcion-en-contratos-de-alimentacion-icbf-576906",
+              "note": "Detalla la imputación de la Fiscalía por contratos con sobrecostos en el ICBF La Guajira con detrimento patrimonial de 860 millones de pesos",
+              "host": "colombia.com",
+              "title": "¿A dónde fue el dinero de los niños? Revelan red de corrupción en el ICBF de La Guajira",
+              "image": "https://cdn.colombia.com/sdi/2026/04/01/fiscalia-investiga-presunta-corrupcion-en-contratos-de-alimentacion-icbf-1334360.jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.elpais.com.co/colombia/fiscalia-revela-presunto-caso-de-corrupcion-en-contratos-del-icbf-en-la-guajira-destinados-a-poblaciones-vulnerables-3137.html",
+              "note": "Corrobora el caso de corrupción en el ICBF La Guajira con los mismos hechos y cifras reportados por F4",
+              "host": "elpais.com.co",
+              "title": "Fiscalía imputó cargos por presuntas irregularidades en contratos del Icbf en La Guajira",
+              "image": "https://www.elpais.com.co/resizer/v2/7V24XWKIGRAUHL7W46I6C2USEQ.jpg?auth=24ccbb1d4fa9b9cc921a1849a7fe5b0febe8fbc71f2fda18d858ccbead950938&smart=true&quality=75&width=1280&height=720"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "topic": "politica",
+          "claim": "Se afirma que existen \"enchufados petristas\" en el ICBF.",
+          "quote": "la cantidad de enchufados petristas que hay allá",
+          "figures": [],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "media",
+          "summary": "Existen denuncias documentadas por la directora del ICBF sobre presuntos vínculos entre personas de campañas políticas y contratos de la entidad durante el gobierno Petro, con cifras concretas (29 personas, ~55 contratos, más de $2.300 millones, y un universo de ~1.700 contratos con presuntos vínculos políticos), lo que respalda el núcleo de la afirmación; sin embargo, se trata de hallazgos presentados como 'presuntos' que aún deben ser verificados por órganos de control, y las fuentes no identifican a los señalados como específicamente 'petristas', sino como vinculados a campañas al Congreso y a 'determinados sectores partidistas' [F1][F3].",
+          "context": "La afirmación corresponde a un debate de control político en la Comisión Séptima de la Cámara, el 2 de diciembre, donde la directora del ICBF, Carolina Restrepo, presentó un cruce entre la plataforma Cuentas Claras del Consejo Nacional Electoral y las bases de contratación del instituto: al menos 29 personas que habrían sido gerentes, candidatos o contadores de campañas al Congreso aparecen vinculadas contractualmente con el ICBF, relacionadas con unos 55 contratos que superan los $2.300 millones; la revisión documental identificó cerca de 1.700 contratos con presuntos vínculos políticos, de los cuales unos 800 estarían vigentes [F1][F3]. En el mismo período preelectoral se habrían vinculado más de 7.650 personas por cerca de $273.973 millones [F1][F3]. La propia directora advirtió que estos hallazgos deben ser aclarados por la Fiscalía y los órganos de control, y que las coincidencias 'deberán ser verificadas para establecer si existieron irregularidades, conflictos de interés o favorecimientos políticos' [F2][F3]. El debate también estuvo marcado por una moción de observación aprobada contra la directora por su viaje a Filipinas y por denuncias de violencia sexual contra menores y demoras en la atención [F2].",
+          "progressivePerspective": "A la luz de los principios de verdad, justicia, reparación y no repetición, la afirmación apunta a un problema real de uso político de una entidad que protege derechos de la niñez, y la denuncia pública en un debate de control político es una vía legítima de esclarecimiento: la propia funcionaria pidió que los hechos sean investigados y no quedarse sin respuesta [F2][F3]. Lo que el marco ético exige es que la verdad se construya con pruebas y no con etiquetas: presentar como hecho probado lo que las fuentes califican como 'presuntos vínculos' que 'deberán ser verificadas' [F3] adelanta una conclusión que aún no existe, y el rótulo 'petristas' no aparece en los registros citados, que hablan de campañas al Congreso y de 'determinados sectores partidistas' [F1][F3]. Sobre no repetición, la denuncia resulta más sólida cuando se enmarca como crítica estructural al clientelismo en la contratación estatal —práctica que trasciende a un solo gobierno— que como confirmación de responsabilidad de un sector político específico antes de que exista una decisión de control o judicial que la establezca [F1][F4].",
+          "whatTheyOmit": "Se omite que los hallazgos son 'presuntos' y que la propia directora advirtió que deben ser verificados por la Fiscalía y los órganos de control antes de concluir que hubo irregularidades [F2][F3]. También se omite que las fuentes no califican a los señalados como 'petristas': los registros se refieren a gerentes, candidatos y contadores de campañas al Congreso y a 'determinados sectores partidistas', sin precisar nombres ni responsabilidades individuales [F1][F3]. Se omite además que el mismo debate incluyó una moción de observación contra la directora por su viaje a Filipinas y cuestionamientos por demoras en la atención a la niñez [F2], y que el fenómeno de contratación política en entidades estatales tiene denuncias paralelas en otros sectores del gobierno y de la administración [F4].",
+          "keyFacts": [
+            "La directora del ICBF denunció, en un debate de control político de la Comisión Séptima de la Cámara, presuntos vínculos entre personas de campañas políticas y contratos de la entidad durante el gobierno Petro [F1][F3]",
+            "El cruce entre Cuentas Claras (CNE) y las bases del ICBF identificó al menos 29 personas que habrían sido gerentes, candidatos o contadores de campañas al Congreso con contratos en la entidad, relacionadas con unos 55 contratos por más de $2.300 millones [F1][F3]",
+            "La revisión documental habría encontrado cerca de 1.700 contratos con presuntos vínculos políticos, de los cuales unos 800 estarían vigentes [F1][F3]",
+            "Durante el periodo preelectoral se habrían vinculado más de 7.650 personas mediante contratos por cerca de $273.973 millones [F1][F3]",
+            "La funcionaria advirtió que las coincidencias deben ser verificadas por la Fiscalía y los órganos de control para establecer si hubo irregularidades, conflictos de interés o favorecimientos políticos [F2][F3]",
+            "Las fuentes no identifican a los contratistas señalados como específicamente 'petristas', sino como vinculados a campañas al Congreso y a 'determinados sectores partidistas' [F1][F3]",
+            "Denuncias de nepotismo con contratos estatales a familiares de funcionarios del gabinete Petro también han sido reportadas en otras carteras, con investigaciones en curso [F4]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.elpais.com.co/colombia/directora-del-icbf-denuncio-presuntos-vinculos-entre-campanas-politicas-y-contratos-de-la-entidad-durante-el-gobierno-petro-0251.html",
+              "note": "Reporta la denuncia de la directora del ICBF, las cifras del cruce CNE-ICBF (29 personas, ~55 contratos, $2.300 millones; 1.700 contratos con vínculos políticos) y que se trata de vínculos 'presuntos' durante el gobierno Petro",
+              "host": "elpais.com.co",
+              "title": "ICBF: denuncian contratos por más de $2.300 millones relacionados con personas de campañas políticas",
+              "image": "https://www.elpais.com.co/resizer/v2/XB7V3MCOUBCO3DSWBDLLU3IYTY.jpg?auth=7860613db1326a511ccefed2541782b8646a0168a16820903e5da9ac1fab789d&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lafm.com.co/politica/carolina-restrepo-icbf-directora-denuncias-contratos-irregulares-abuso-menores-419062",
+              "note": "Aporta el contexto del debate (moción de observación, viaje a Filipinas, denuncias de abuso y demoras) y la advertencia de la directora de que Fiscalía y órganos de control deben aclarar los hechos; incluye el aumento del 89% en contratos de prestación de servicios entre 2022 y 2024",
+              "host": "lafm.com.co",
+              "title": "Directora del ICBF responde por denuncias de contratos y abusos",
+              "image": "https://files.lafm.com.co/media/news-images/2026/09/02/175000/carolina-restrepo-e-icbf-1200x675.jpg?w=400&r=1_1"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.semana.com/politica/articulo/el-icbf-no-es-un-contratadero-directora-destapa-presunta-red-de-cuotas-politicas-con-millonarios-contratos-en-la-entidad/202634/",
+              "note": "Detalle de las cifras y del carácter 'presunto' de la red; precisa que no se publicaron nombres ni responsabilidades individuales y que las coincidencias deberán verificarse",
+              "host": "semana.com",
+              "title": "“El ICBF no es un contratadero”: directora destapa presunta red de cuotas políticas con millonarios contratos en la entidad",
+              "image": "https://www.semana.com/resizer/v2/XB7V3MCOUBCO3DSWBDLLU3IYTY.jpg?auth=7860613db1326a511ccefed2541782b8646a0168a16820903e5da9ac1fab789d&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F4",
+              "url": "https://lalinternaazul2.wordpress.com/2026/02/21/maria-fernanda-cabal-cuestiono-si-las-denuncias-de-nepotismo-en-el-gabinete-de-petro-eran-la-punta-del-iceberg-cuantos-familiares-enchufados/",
+              "note": "Contraste: denuncias de nepotismo y contratos a familiares de ministros del gabinete Petro con investigaciones en curso; muestra que el fenómeno de 'enchufes' se denuncia en múltiples entidades, con negaciones de los señalados",
+              "host": "lalinternaazul2.wordpress.com",
+              "title": "María Fernanda Cabal cuestionó si las denuncias de nepotismo en el gabinete de Petro eran la punta del iceberg: “¿Cuántos familiares enchufados?”",
+              "image": "https://lalinternaazul2.wordpress.com/wp-content/uploads/2019/09/3879fd37-f477-4fe2-b8d1-fd399bef25dc.jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://x.com/grok/status/2122170518287589596",
+              "note": "No aporta información verificable sobre la contratación del ICBF; es una interacción en redes con insultos dirigidos al creador del video, sin valor probatorio sobre el dato",
+              "host": "x.com",
+              "title": "Grok (@grok) on X",
+              "image": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_400x400.jpg"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "topic": "politica",
+          "claim": "El director del DAPRE habría destapado lo que se denomina \"el cartel de los cuchicontratos\".",
+          "quote": "El director del DAPRE terminó de destapar la olla podrida del cartel de los cuchicontratos",
+          "figures": [],
+          "verdict": "mayormente_verdadero",
+          "headline": "",
+          "color": "green",
+          "confidence": "media",
+          "summary": "El director del DAPRE, Carlos Ríos, efectivamente presentó y amplió ante la Fiscalía una denuncia sobre presuntos contratos irregulares (los llamados 'sexocontratos'/'cuchicontratos') y la Fiscalía abrió investigación el 23 de octubre de 2026 [F4][F5]. Sin embargo, la afirmación de que ya se 'destapó la olla podrida del cartel' adelanta una conclusión: el caso está en indagación preliminar, nadie ha sido imputado oficialmente y ningún organismo ha probado que existieran contratos a cambio de favores sexuales [F4][F5].",
+          "context": "Carlos Andrés Ríos Puerta es director del DAPRE desde agosto de 2026, militante del Centro Democrático, ex viceministro de Defensa y gerente de la campaña presidencial de Abelardo de la Espriella; su intervención más comentada fue el 'Libro de la Verdad', informe sobre irregularidades de la administración anterior, donde reportó una ejecución presupuestal del 15,1 % en el sector Presidencia (18,4 billones apropiados, 2,7 billones pagados entre 2022 y 2026) [F3]. La denuncia involucra 48 contratos de prestación de servicios (OPS) a mujeres, sin funciones claras ni justificación técnica; solo 4 de las 48 mujeres han rendido versión y sus nombres no han trascendido [F4]. La Fiscalía investiga desde el 23 de octubre de 2026 (citando a las exdirectoras Angie Rodríguez y Laura Sarabia) y la Procuraduría abrió indagación disciplinaria por posibles faltas de acoso, violencia de género, extralimitación de funciones e irregularidades contractuales; el caso se encuentra en etapa de indagación preliminar sin imputaciones formales [F4][F5]. El expresidente Petro niega las acusaciones: 'Nunca usé un contrato del Estado para obtener favores de nadie' [F5]. Ríos ratificó y amplió su denuncia el 18 de noviembre de 2026 pidiendo extenderla a otras entidades [F5]. El DAPRE está obligado por la Ley 1712 de 2014 a publicar sus contratos e informes de ejecución [F1].",
+          "progressivePerspective": "La afirmación mezcla un hecho verificable (una denuncia formal y una investigación en curso) con un juicio ya emitido ('olla podrida', 'cartel'), lo que puede anticipar la conclusión de un proceso que aún no ha determinado responsabilidades. En términos ético-políticos conviene separar dos planos: por un lado, la rendición de cuentas y la transparencia en la contratación pública son exigencias legítimas y están respaldadas por el marco de publicidad de contratos del DAPRE [F1] y por la apertura de investigaciones de Fiscalía y Procuraduría [F4][F5]; por otro, el proceso está en indagación preliminar y nadie ha sido acusado oficialmente, por lo que el principio de presunción de inocencia sigue vigente [F5]. Además, la construcción del relato sobre '48 mujeres' sin nombres ni cargos formales, mientras la Procuraduría investiga posibles faltas de acoso y violencia de género en el manejo del caso, plantea un riesgo de revictimización o estigmatización de personas que aún no han sido vinculadas penalmente [F4]. Una lectura orientada a la verdad y a la no repetición exige que las acusaciones públicas se sustancien en los entes de control y no se cierren en el ámbito mediático, sin que eso signifique inhibirse de investigar presuntos hechos de corrupción [F4][F5].",
+          "whatTheyOmit": "Omite que el caso está en indagación preliminar y que ninguna persona ha sido imputada oficialmente; omite que solo 4 de las 48 mujeres citadas han rendido versión y que sus nombres no son públicos; omite que ningún organismo de control ha comprobado la existencia de contratos a cambio de favores sexuales; omite la negativa expresa del exresidente Petro; omite que la Procuraduría investiga también posibles faltas de acoso y violencia de género en el manejo del asunto, y que la defensora del Pueblo pidió independencia y protección de quienes pudieran estar en riesgo [F4][F5]. Tampoco contextualiza que el denunciante proviene del gobierno entrante y que su denuncia se enmarca en el 'Libro de la Verdad' sobre la administración anterior [F3].",
+          "keyFacts": [
+            "Carlos Ríos, director del DAPRE, presentó ante la Fiscalía una denuncia sobre presuntos contratos irregulares y la ratificó y amplió el 18 de noviembre de 2026, pidiendo extenderla a otras entidades [F5]",
+            "La Fiscalía abrió investigación penal el 23 de octubre de 2026 por presuntas irregularidades en la contratación del DAPRE y citó a las exdirectoras Angie Rodríguez y Laura Sarabia [F4][F5]",
+            "La denuncia involucra 48 contratos de prestación de servicios a mujeres, alegadamente sin funciones asignadas claras ni justificación técnica [F5]",
+            "Solo 4 de las 48 mujeres han rendido versión; los nombres no han trascendido públicamente [F4]",
+            "Ningún organismo de control ha comprobado hasta ahora que existieran contratos asignados a cambio de favores sexuales; el caso está en indagación preliminar y nadie ha sido acusado oficialmente [F4][F5]",
+            "La Procuraduría adelanta indagación disciplinaria por posibles faltas de acoso, violencia de género, extralimitación de funciones e irregularidades contractuales [F4]",
+            "El expresidente Gustavo Petro niega las acusaciones: 'Nunca usé un contrato del Estado para obtener favores de nadie' [F5]",
+            "El DAPRE está obligado por la Ley 1712 de 2014 a publicar sus contratos y sus informes de ejecución [F1]",
+            "Carlos Ríos es director del DAPRE desde agosto de 2026, militante del Centro Democrático, y presentó el 'Libro de la Verdad' sobre la administración anterior [F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://dapre.presidencia.gov.co/AtencionCiudadana/informes-ejecucion/contratos-informes-ejecucion-2025",
+              "note": "Portal oficial del DAPRE: obligaciones de transparencia y publicación de contratos e informes de ejecución conforme a la Ley 1712 de 2014; aporta el marco normativo de publicidad contractual.",
+              "host": "dapre.presidencia.gov.co",
+              "title": "Informes de ejecución 2025",
+              "image": ""
+            },
+            {
+              "ref": "F2",
+              "url": "https://caracol.com.co/2025/09/11/resolucion-del-parlamento-europeo-urge-a-colombia-a-reconocer-la-existencia-del-cartel-de-los-soles/",
+              "note": "Resolución del Parlamento Europeo sobre el Cartel de los Soles: no guarda relación directa con la denuncia del DAPRE; sirve como contraste para distinguir hechos distintos y no confundir 'cartel' demostrado con el lenguaje metafórico del video.",
+              "host": "caracol.com.co",
+              "title": "Resolución del Parlamento Europeo urge a Colombia a reconocer la existencia del Cartel de los Soles",
+              "image": "https://caracol.com.co/resizer/v2/MXLLNRZAJFBX7NQYRZFZPGKEVY.jpg?auth=d56bcab15ec26a31e0d0377946986ce94d7860a6f745570d3d462c08be1cb625&quality=70&width=1200&height=675&smart=true"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.politicaelectoral.com/es/colombia/politicos/carlos-andres-rios",
+              "note": "Perfil del director del DAPRE: cargo desde agosto de 2026, vinculación con el Centro Democrático, participación en el 'Libro de la Verdad' y datos de ejecución presupuestal; aporta quién habla y en qué condición.",
+              "host": "politicaelectoral.com",
+              "title": "Carlos Andrés Ríos: director del DAPRE en Colombia",
+              "image": "https://www.politicaelectoral.com/og/politicos/colombia/carlos-andres-rios.png"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.pulzo.com/nacion/contratos-en-el-dapre-fiscalia-investiga-a-48-mujeres-por-presuntas-irregularidades-en-colombia-PP5343077A",
+              "note": "Cronología de la investigación: Fiscalía desde el 23 de octubre de 2026, 48 mujeres, solo 4 versiones, Procuraduría, petición de la Defensoría y ausencia de pruebas confirmadas; contraste clave con el tono concluyente del video.",
+              "host": "pulzo.com",
+              "title": "Defensa de Angie Rodríguez prepara denuncia ante Fiscalía por presuntas irregularidades de contratación en el DAPRE durante el gobierno Petro",
+              "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5343077A-h-o.jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://ifmnoticias.com/gobierno/director-del-dapre-amplia-ante-la-fiscalia-su-denuncia-por-los-presuntos-sexocon/",
+              "note": "Detalle de la ratificación de la denuncia (18 de noviembre de 2026), alcance de los 48 OPS, etapa de indagación preliminar sin imputaciones, citas a indiciados y negativa de Petro.",
+              "host": "ifmnoticias.com",
+              "title": "Director del Dapre ratifica ante la Fiscalía denuncia por presuntas irregularidades en contratación estatal",
+              "image": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/dapre-bajo-la-lupa-carlos-rios-denuncia-excesos-en-contratacion-y-anuncia-auditoria-1789602064340.webp"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "topic": "seguridad",
+          "claim": "Se trata de una red de modelos webcam vinculadas a plataformas de este tipo, a quienes se les adecuaban instalaciones oficiales como estudio y se llevaban de paseo con fiestas, drogas, alcohol y excesos.",
+          "quote": "una red de modelos webcam trabajadoras de este tipo de plataformas... les adecuaba instalaciones oficiales como estudio, las llevaba de paseo a todos lados y futifiestas, drogas, alcohol y todo tipo de excesos",
+          "figures": [],
+          "verdict": "engañoso",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "El video presenta como hechos establecidos denuncias aún no probadas derivadas de un informe del Dapre, y añade elementos no respaldados por las fuentes, como la utilización de instalaciones oficiales como estudio y el consumo de drogas y alcohol [F4].",
+          "context": "Según el informe presentado por Carlos Ríos, director del Dapre, en la Comisión Primera, se habría detectado la existencia de nueve intermediarias que llevaban mujeres, algunas provenientes de estudios webcam, hacia la Casa de Nariño, y se habrían realizado fiestas presuntamente en casas oficiales del Gobierno en Quinta Paredes y El Salitre. El exmandatario Gustavo Petro negó categóricamente estas acusaciones, afirmando que nunca organizó fiestas en esos lugares, que las fotografías presentadas le son desconocidas y que todos sus gastos particulares fueron pagados con su salario. También aclaró que no existen residencias oficiales del Gobierno diferentes a la Casa de Nariño, Hato Grande en Cajicá, la Casa de Huéspedes de Salmona y la de la Cancillería en Cartagena, descalificando las supuestas \"casas de Gobierno\" mencionadas por Ríos [F4].",
+          "progressivePerspective": "Desde el marco de la verdad y la no repetición, el tratamiento de estas denuncias requiere precisión: presentar como hechos establecidos acusaciones no comprobadas, sumado a detalles sin respaldo en las fuentes (drogas, alcohol, adaptación de oficinas como estudios), dificulta la verificación rigurosa y puede contribuir a la deslegitimación de funcionarios públicos sin proceso judicial concluyente [F4]. Al mismo tiempo, la denuncia de presuntas irregularidades en la contratación pública es legítima en una democracia y debe seguir el cauce de la investigación oficial y, de ser necesario, judicial. La falta de los hechos probados en las fuentes obliga a distinguir entre lo que el informe del Dapre alega, lo que el exmandatario niega y lo que efectivamente se ha comprobado [F4].",
+          "whatTheyOmit": "El video omite que las acusaciones son denuncias presentadas por el Dapre que el exmandatario niega categóricamente, sin que las fuentes muestren resolución judicial o investigaciones concluyentes. También omite que las fuentes no mencionan drogas ni alcohol, ni que instalaciones oficiales se adaptaran como estudios webcam; esas precisiones van más allá de lo reportado por Pulzo [F4].",
+          "keyFacts": [
+            "Carlos Ríos, director del Dapre, presentó un informe en la Comisión Primera en el que se habría detectado la existencia de nueve intermediarias encargadas de llevar mujeres, algunas provenientes de estudios webcam, hacia la Casa de Nariño [F4]",
+            "El informe señala que se habrían realizado fiestas presuntamente en casas oficiales del Gobierno en sectores de Bogotá como Quinta Paredes y El Salitre [F4]",
+            "Gustavo Petro negó categóricamente las acusaciones, afirmando que nunca organizó fiestas en esos lugares por voluntad propia y que las fotografías entregadas durante el debate le son desconocidas [F4]",
+            "Las fuentes no mencionan drogas ni alcohol en las fiestas denunciadas, ni que instalaciones oficiales se hayan adaptado como estudios webcam [F4]",
+            "La industria webcam en Colombia mueve cerca de mil millones de dólares al año y genera entre 120 mil y 400 mil puestos de trabajo según estimaciones de las federaciones del sector [F1]"
+          ],
+          "sources": [
+            {
+              "ref": "F4",
+              "url": "https://www.pulzo.com/nacion/contratacion-de-modelos-webcam-en-gobierno-petro-dapre-revela-presuntas-irregularidades-en-colombia-PP5371119A",
+              "note": "Fuente principal para la afirmación: informe del Dapre, acusaciones y negativa de Petro. Confirma el vínculo alegado con modelos webcam y fiestas en casas oficiales, pero no menciona drogas, alcohol ni que instalaciones se usaran como estudios.",
+              "host": "pulzo.com",
+              "title": "Acusaciones por presuntas irregularidades en contratación de mujeres en el gobierno anterior generan debate y respuesta de Gustavo Petro",
+              "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5371119A-h-o.jpg"
+            },
+            {
+              "ref": "F1",
+              "url": "https://www.lasillavacia.com/en-vivo/abuso-acoso-y-turnos-excesivos-el-panorama-de-las-modelos-webcam/",
+              "note": "Contexto sobre la industria webcam en Colombia, informe de HRW sobre abusos laborales y explotación. Aporta magnitud del sector.",
+              "host": "lasillavacia.com",
+              "title": "Abuso, acoso y turnos excesivos: el panorama de las modelos webcam",
+              "image": "https://i0.wp.com/www.lasillavacia.com/wp-content/uploads/2024/12/random-2024-12-09T124826.636-1.png?fit=1200%2C900&quality=80&strip=all&ssl=1"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.semana.com/nacion/articulo/detras-de-camaras-los-abusos-contra-las-modelos-webcam-en-colombia-lea-el-estremecedor-reportaje-de-la-afp-sobre-este-negocio/202536/",
+              "note": "Reportaje de AFP sobre abusos contra modelos webcam en Colombia, basado en informe de HRW. Contexto sobre condiciones laborales del sector.",
+              "host": "semana.com",
+              "title": "Detrás de cámaras: los abusos contra las modelos 'webcam' en Colombia. Lea el estremecedor reportaje de la AFP sobre este negocio",
+              "image": "https://www.semana.com/resizer/v2/JZ7ZZTZRYBDIHMT4TPI7BIYWVA.jpg?auth=c94b528697e6ea838afdad77f71b82171fa0b78a35198462554f372e78558728&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.elespectador.com/mundo/america/informe-expone-la-explotacion-en-la-industria-de-modelos-webcam-en-colombia/",
+              "note": "Cobertura del informe de HRW sobre explotación sexual y laboral en la industria webcam colombiana.",
+              "host": "elespectador.com",
+              "title": "Informe expone la explotación en la industria de modelos webcam en Colombia",
+              "image": "https://www.elespectador.com/wp-content/uploads/elespectador/OFX547BQTVSGUIIEZDOSZM7SHA.jpg?quality=60&w=1024&resize=1200,630"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.tiktok.com/@cristina_gav",
+              "note": "Perfil del creador del video; la fuente no cargó contenido verificable.",
+              "host": "tiktok.com",
+              "title": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "topic": "politica",
+          "claim": "Se intentó involucrar al presidente Abelardo mediante la infiltración de una persona en la casa de Nariño, quien afirmaría que la habían retenido e interrogado.",
+          "quote": "quisieron ensuciar al presidente Abelardo infiltrando a una de las mariposas amarillas en la casa de Nariño, para que saliera a decir que le habían retenido para interrogarla",
+          "figures": [],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Ninguna de las cinco fuentes disponibles confirma ni desmiente la afirmación específica sobre una infiltración en la Casa de Nariño destinada a involucrar al presidente Abelardo mediante una persona que diría haber sido retenida e interrogada. Las fuentes aportan contexto circunstancial (amenazas a un funcionario tras destapar las 'mariposas amarillas', denuncias de espionaje en la Casa de Nariño), pero no documentan este intento puntual de infiltración descrito en el video [F3][F5].",
+          "context": "El contexto general sí está documentado: el caso de las 'mariposas amarillas' (mujeres vinculadas al Dapre con órdenes de prestación de servicios presuntamente instrumentalizadas durante el gobierno Petro) fue destapado por el director del Dapre, Carlos Ríos, quien después recibió amenazas, seguimientos y encontró tres personas con antecedentes graves dentro de su residencia el 28 de octubre [F3]. Además, existen denuncias sobre operaciones de inteligencia, espionaje y vigilancia en la Casa de Nariño durante el empalme de gobiernos, incluyendo planes de micrófonos y GPS en vehículos de expresidentes y una casa clandestina de la DNI [F5]. Sin embargo, ninguno de estos hechos coincide con la infiltración específica que se alega en el video contra Abelardo [F3][F5].",
+          "progressivePerspective": "En el marco de los principios de verdad, justicia, reparación y no repetición, esta afirmación merece un escrutinio riguroso porque involucra alegaciones graves de manipulación y espionaje político. Si existiera evidencia de una operación de infiltración destinada a fabricar una narrativa contra un presidente electo, constituiría un hecho grave que demandaría investigación y esclarecimiento público, alineándose con el deber de verdad [F5]. Por otro lado, el contexto de espionaje documentado en la Casa de Nariño durante el gobierno anterior —operaciones de la DNI sin controles claros, una casa clandestina, y un hacker vinculado a sistemas estatales— muestra que ambas facciones han sido señaladas por prácticas de inteligencia cuestionables, lo que refuerza la necesidad de una investigación imparcial que evite la impunidad selectiva y garantice que todas las responsabilidades sean esclarecidas sin revictimización ni instrumentalización política [F5].",
+          "whatTheyOmit": "El video no presenta documentación, testimonios, investigaciones oficiales ni evidencia verificable que sustente la existencia de una infiltración específica en la Casa de Nariño para involucrar al presidente Abelardo. Las fuentes disponibles documentan hechos distintos: amenazas contra Carlos Ríos tras destapar las 'mariposas amarillas' [F3], denuncias de espionaje de la DNI durante el gobierno Petro [F5], y la controversia por el retrato de Petro [F4], pero ninguna confirma el plan de infiltración descrito. Tampoco se menciona quién ordenó la supuesta infiltración ni qué evidencia la respalda [F3][F5].",
+          "keyFacts": [
+            "El director del Dapre, Carlos Ríos, destapó el caso de las 'mariposas amarillas' y posteriormente recibió amenazas, seguimientos y se encontraron tres personas con antecedentes graves dentro de su residencia el 28 de octubre [F3]",
+            "El vocero del Gobierno, Miller Soto, confirmó que las tres personas encontradas en la casa de Ríos tenían antecedentes por homicidios y hurtos agravados [F3]",
+            "Existen denuncias documentadas sobre operaciones de inteligencia, espionaje y vigilancia en la Casa de Nariño durante el empalme de gobiernos, incluyendo un plan de micrófonos y GPS en vehículos de expresidentes [F5]",
+            "La afirmación específica sobre una infiltración en la Casa de Nariño para involucrar al presidente Abelardo no está respaldada por ninguna de las fuentes disponibles [F3][F5]",
+            "El caso de las 'mariposas amarillas' involucra a 48 mujeres vinculadas al Dapre con órdenes de prestación de servicios durante el gobierno Petro, según el vocero del Gobierno [F3]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/la-posesion-de-abelardo/",
+              "note": "Contexto sobre la disputa por el lugar de posesión presidencial de Abelardo; no aborda la infiltración alegada",
+              "host": "razonpublica.com",
+              "title": "La posesión de Abelardo - Razón Pública",
+              "image": "https://razonpublica.com/wp-content/uploads/2024/12/Hernando-Gomez-Buendia.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.lasillavacia.com/en-vivo/abelardo-senala-de-corrupto-a-yahir-acuna-el-alcalde-lo-acusa-de-intimidarlo/",
+              "note": "Contexto sobre acciones de Abelardo como presidente; no aborda la infiltración alegada",
+              "host": "lasillavacia.com",
+              "title": "Abelardo señala de corrupto a Yahir Acuña; el alcalde lo acusa de intimidarlo",
+              "image": "https://www.lasillavacia.com/wp-content/uploads/2026/10/Abelardo_Yahir_Acuna.jpg"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.semana.com/politica/articulo/amenazas-contra-alto-funcionario-que-destapo-las-mariposas-amarillas-de-petro-encendieron-las-alarmas-en-la-casa-de-narino/202626/",
+              "note": "Documenta amenazas contra Carlos Ríos tras destapar las 'mariposas amarillas' y la intrusión en su residencia; contexto circunstancial pero no confirma la infiltración alegada",
+              "host": "semana.com",
+              "title": "Amenazas contra alto funcionario que destapó las “mariposas amarillas” de Petro encendieron las alarmas en la Casa de Nariño",
+              "image": "https://www.semana.com/resizer/v2/2YH5INGPTVFI5ICUZDLGL5PP64.jpg?auth=fa0baffe08a28785c862bb9a9743a13eba79a0ba9f1312b94d43ae49bf4d2392&smart=true&quality=75&width=1280&height=720"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.eluniversal.com.co/colombia/2026/11/28/petro-denuncio-que-quitaron-su-retrato-de-la-casa-de-narino-desaparecieron-el-cuadro/",
+              "note": "Contexto sobre la controversia del retrato de Petro en Casa de Nariño; no aborda la infiltración alegada",
+              "host": "eluniversal.com.co",
+              "title": "Petro denunció que quitaron su retrato de la Casa de Nariño: “Desaparecieron el cuadro”",
+              "image": "https://www.eluniversal.com.co/resizer/v2/CSNGXNCYYBBT3N6FRHJ7MP5YQ4.jpg?auth=1a9ddd6925839556dac04661f5f57b22416ea9e8214e4893b84ca6942a99036d&smart=true&width=1200&height=630&quality=70"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.las2orillas.co/triangulo-de-espionaje-en-casa-de-narino-petro-la-dni-y-la-unp/",
+              "note": "Documenta denuncias de espionaje y operaciones de inteligencia en Casa de Nariño durante el empalme; contexto sobre prácticas de espionaje pero no confirma la infiltración específica alegada",
+              "host": "las2orillas.co",
+              "title": "Triángulo de espionaje en Casa de Nariño: Petro, la DNI y la UNP",
+              "image": "https://www.las2orillas.co/wp-content/uploads/2026/11/JOSE-GUILLRO-MEJIA-II-311111-112111111111111111111.jpg"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "topic": "seguridad",
+          "claim": "Los vídeos de cámaras de seguridad evidencian que nadie retuvo, interrogó ni agredió a la persona que ingresó a la casa de Nariño.",
+          "quote": "ahí salieron los vídeos de las cámaras de seguridad, donde se evidencia perfectamente que nadie la retuvo, que nadie la interrogó",
+          "figures": [],
+          "verdict": "engañoso",
+          "headline": "",
+          "color": "orange",
+          "confidence": "media",
+          "summary": "Existen vídeos de cámaras de seguridad de la Casa de Nariño mostrados por el director del Dapre en un debate del Congreso, y la narración oficial afirma que no hubo retención de cuatro horas ni impedimento para salir [F2][F3][F4]. Sin embargo, presentar ese material como evidencia 'perfecta' de que nadie retuvo, interrogó ni agredió a la persona excede lo que las cámaras pueden mostrar: el episodio del baño (donde ella denunció la requisa desnuda) no está cubierto por cámaras de seguridad sino por una grabación de teléfono de otra funcionaria, la composición de la bolsita con polvo blanco no fue establecida, existe un acta que registra un 'registro' a las 4:45 p.m. y no hay pronunciamiento de autoridades judiciales sobre el material [F2][F3][F4].",
+          "context": "El 2 de diciembre, en la Comisión Primera del Senado, el director del Dapre, Carlos Ríos, presentó una reconstrucción con imágenes de cámaras de seguridad del 29 de octubre, con narración en voz en off, para controvertir la versión de la excontratista Jessica Tatiana González, quien el 20 de noviembre denunció un interrogatorio de unas cuatro horas sobre su vinculación laboral y posiciones políticas y una requisa sin ropa en un baño por parte de personal de la Policía [F2][F3][F4]. Según la narración del Dapre, González llegó sola a la 1:33 p.m., fue recibida por la secretaria privada del director del Dapre en una reunión de cerca de hora y media, salió varias veces al baño (una vez 14 minutos), se le ofreció un abrazo, se sentó desorientada en un pasillo a las 4:32 p.m. y cruzó el último filtro de seguridad a las 5:14 p.m., sin que nadie le impidiera salir; un acta de las 4:45 p.m. consigna que se realizó un registro por los ingresos reiterados al baño, que ella dijo sentirse mal y rechazó atención médica [F3][F4]. La senadora Esmeralda Hernández anunció que denunciará penalmente al funcionario por considerar que divulgó imágenes de un baño que vulneran la intimidad [F4]. No se conoce pronunciamiento de autoridades judiciales sobre el vídeo [F2].",
+          "progressivePerspective": "La afirmación se apoya en un material presentado por una de las partes en controversia —el funcionario a quien se señala en la denuncia— mediante una narración en voz en off en un debate de control político, no en una pericia judicial independiente [F2][F3][F4]. En términos de estándares de verificación, la carga de la prueba de que la versión oficial es la correcta sigue pendiente: la propia fuente que resume el caso subraya que no hay pronunciamiento judicial y que la versión de González sigue siendo la que dio en su denuncia [F2]. El punto crítico es de método: una cámara de seguridad registra desplazamientos en pasillos y horarios de entrada y salida a un baño, pero no puede acreditar el contenido de una conversación en una oficina (la supuesta pregunta por su relación con el expresidente) ni lo ocurrido dentro de un cubículo (la supuesta requisa desnuda), y por eso el episodio central del baño solo es conocido por una grabación de teléfono de otra funcionaria [F3][F4]. Eso convierte 'nadie la retuvo, nadie la interrogó' en una conclusión que el material no alcanza a sustentar por sí solo, aunque el registro horario sí muestre que la persona salió del Palacio sin impedimento físico [F3]. Desde la óptica de la no revictimización, cabe señalar que el propio funcionario invocó en el debate no instrumentalizar ni revictimizar a las mujeres, mientras la senadora denunció que la divulgación de imágenes de baño puede constituir una violación a la intimidad [F3][F4]: ambos extremos ilustran que el uso político del material —en cualquier dirección— puede afectar a la persona denunciante. Ninguna de las fuentes permite determinar aquí quién tiene razón sobre los hechos del 29 de octubre [F2][F3][F4].",
+          "whatTheyOmit": "Se omite (1) que el material fue presentado por el director del Dapre, funcionario directamente involucrado en la controversia, con narración en voz en off, y no por una autoridad judicial o perito independiente [F2][F3][F4]; (2) que no hay pronunciamiento de autoridades judiciales sobre el vídeo [F2]; (3) que el acta de las 4:45 p.m. registra que se realizó un 'registro' a la persona por los ingresos reiterados al baño, es decir, que sí hubo un procedimiento de esa naturaleza, aunque el funcionario lo atribuya a circunstancias de salud y no a un interrogatorio [F3]; (4) que las cámaras de seguridad no cubren el interior de los cubículos, donde ocurrió según la denuncia la requisa, y que la única grabación de ese espacio es un teléfono de otra funcionaria [F3][F4]; (5) que la composición de la bolsita con polvo blanco no fue establecida públicamente mediante análisis técnico, por lo que no acredita por sí sola consumo ni sustancia alguna [F2][F4]; y (6) que una senadora anunció una denuncia penal por presunta publicación ilegal de imágenes que vulneran la intimidad [F4].",
+          "keyFacts": [
+            "El 2 de diciembre, en la Comisión Primera del Senado, el director del Dapre, Carlos Ríos, presentó un vídeo con cámaras de seguridad de la Casa de Nariño del 29 de octubre para controvertir la versión de la excontratista Jessica Tatiana González [F3][F4]",
+            "Según la narración del Dapre, González llegó sola a la 1:33 p.m., mantuvo una reunión de cerca de hora y media con la secretaria privada del director del Dapre y salió del Palacio cruzando el último filtro a las 5:14 p.m., sin que nadie le impidiera salir [F3]",
+            "La narración oficial sostuvo que no permaneció retenida cuatro horas, como había declarado González [F3]",
+            "González denunció el 20 de noviembre un interrogatorio de unas cuatro horas sobre su vinculación laboral y posiciones políticas, y que personal de la Policía la obligó a quitarse toda la ropa en un baño [F2][F3][F4]",
+            "El episodio del baño se conoce por una grabación de teléfono de otra funcionaria que escuchó sollozos e inhalaciones, no por las cámaras de seguridad; cayó una bolsita con polvo blanco cuya composición no fue establecida públicamente [F2][F4]",
+            "Un acta de las 4:45 p.m. consigna que se realizó un registro por los ingresos reiterados al baño, que González manifestó sentirse mal, rechazó atención médica y firmó el documento [F3]",
+            "No se conoce pronunciamiento de autoridades judiciales sobre el vídeo presentado [F2]",
+            "La senadora Esmeralda Hernández anunció que denunciará penalmente al director del Dapre por considerar que divulgó imágenes obtenidas en un baño que vulneran la intimidad [F4]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://www.youtube.com/watch?v=V4ezBEc3GY0",
+              "note": "Compilación de resultados (títulos de prensa) sobre el caso; aporta el listado de coberturas pero sin texto verificable en la fuente entregada.",
+              "host": "youtube.com",
+              "title": "GIRO INESPERADO EN CASA DE NARIÑO REVELAN CÁMARAS DE SEGURIDAD QUE CAMBIAN LA VERSIÓN DE JESSICA",
+              "image": "https://i.ytimg.com/vi/V4ezBEc3GY0/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGBMgMih_MA8=&rs=AOn4CLATazNuGRn57-KLirLg1DtXMV0gGg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.minuto30.com/jessica-tatiana-gonzalez-video-dapre/1737080/",
+              "note": "Resume la presentación del vídeo por el Dapre, la denuncia de González y aclara que no hay pronunciamiento judicial sobre el material; contraste clave entre versión oficial y denuncia.",
+              "host": "minuto30.com",
+              "title": "Jessica Tatiana González, ¿retenida en Casa de Nariño? Un video del Senado cuenta otra versión - Minuto30",
+              "image": "https://staticprd.minuto30.com/wp-content/uploads/2026/12/1-jessica-gonzalez-video-dapre.webp"
+            },
+            {
+              "ref": "F3",
+              "url": "https://www.infobae.com/colombia/2026/12/02/director-del-dapre-mostro-grabaciones-de-la-casa-de-narino-para-desmentir-la-version-de-exfuncionaria-del-gobierno-petro-sobre-presuntas-presiones/",
+              "note": "Reconstrucción detallada de la cronología del vídeo del Dapre y de la versión de González; permite precisar qué muestran y qué no muestran las cámaras.",
+              "host": "infobae.com",
+              "title": "Director del Dapre mostró grabaciones de la Casa de Nariño para desmentir la versión de exfuncionaria del Gobierno Petro sobre presuntas presiones",
+              "image": "https://www.infobae.com/resizer/v2/NUVG62EU7FAL5H6VDF423TAGJI.jpg?auth=902259c91061a3d5220de420050ce89a53534ca1008a3550f3071db9ab5f0234&smart=true&width=1200&height=630&quality=85"
+            },
+            {
+              "ref": "F4",
+              "url": "https://www.agenciapi.co/noticia/politica/video-de-jessica-gonzalez-en-la-casa-de-narino-controvierte-su-denuncia-de-presuntas-presiones",
+              "note": "Aporta el acta de las 4:45 p.m., el dato de que la composición del polvo no fue establecida técnicamente y la anunciada denuncia penal por presunta violación de la intimidad.",
+              "host": "agenciapi.co",
+              "title": "Video de Jessica González en la Casa de Nariño controvierte su denuncia de presuntas presiones",
+              "image": "https://www.agenciapi.co/sites/default/files/2026-12/Collage%20API%20%281000%20x%20600%20px%29%20%2812%29.jpg"
+            },
+            {
+              "ref": "F5",
+              "url": "https://www.tiktok.com/@cristina_gav",
+              "note": "Perfil del creador del contenido; sin contenido verificable sobre el hecho (página no cargó).",
+              "host": "tiktok.com",
+              "title": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "topic": "seguridad",
+          "claim": "Las pistolas que aparecen en las publicaciones son de las que la ley colombiana reserva a la fuerza pública.",
+          "quote": "pistolas como las que la ley colombiana reserva a la fuerza pública",
+          "figures": [],
+          "verdict": "sin_evidencia",
+          "headline": "",
+          "color": "orange",
+          "confidence": "baja",
+          "summary": "Ninguna de las fuentes entregadas permite verificar que las pistolas visibles en las publicaciones sean de las armas que la ley colombiana reserva a la Fuerza Pública: F1 trata los 'planes pistola' (asesinatos de uniformados) y F2 el mercado de pistolas traumáticas y réplicas, sin abordar la clasificación legal de armas privativas de la fuerza pública ni el contenido específico de las publicaciones [F1][F2].",
+          "context": "Según F2, en Colombia circulan legalmente alrededor de 1,5 millones de armas 'no letales' o traumáticas, muchas de ellas réplicas idénticas a pistolas Glock, Beretta, CZ y Heckler & Koch, vendidas con solo presentar cédula, mientras el Ministerio de Defensa reporta más de 19.000 incautadas desde 2018 por uso inadecuado y se estiman al menos 4,2 millones de armas de fuego en circulation ilegal [F2]. F1 documenta, por su parte, los 'planes pistola' de los grupos armados ilegales contra la Fuerza Pública, con al menos 26 uniformados muertos en 2022 y 15 en 2017 [F1]. Estos datos describen el contexto de armamento, pero no aportan información sobre la clasificación normativa de las armas reservadas a la fuerza pública ni sobre las pistolas concretas de las publicaciones [F1][F2].",
+          "progressivePerspective": "La afirmación funciona como un juicio pericial sobre apariencia de arma: para que abone a la verdad y a la no repetición debería sustentarse en verificación técnica (peritaje balístico o registro de serial) y en la norma que clasifica las armas como privativas de la Fuerza Pública, dato que las fuentes no contienen [F1][F2]. F2 muestra justamente el riesgo opuesto: la existencia de réplicas legales visualmente idénticas a armas reales significa que la sola imagen no basta para identificar el tipo de arma, y que el comercio legal de estas réplicas es un problema documentado de seguridad [F2]. Sostener la afirmación sin ese respaldo técnico puede exponer a quienes aparecen en las publicaciones a consecuencias indebidas, mientras que dejar constancia verificable de la procedencia de las armas sí aportaría al esclarecimiento de hechos y a la garantía de no repetición [F1][F2].",
+          "whatTheyOmit": "Omite que existen réplicas legales con apariencia idéntica a armas reales, de modo que la apariencia por sí sola no permite determinar la clasificación del arma [F2]. Omite también presentar el peritaje, el número de serie o la fuente normativa que sustente que las pistolas en cuestión son de las reservadas a la Fuerza Pública, y omite el dato de que la mayoría de las armas no letales en Colombia se comercializan legalmente [F2].",
+          "keyFacts": [
+            "En Colombia se han comercializado legalmente alrededor de 1,5 millones de armas 'no letales' o traumáticas, según cálculo de Ideas para la Paz [F2]",
+            "Se venden réplicas idénticas de pistolas Glock, Storm Beretta, CZ y Heckler & Koch, cuya adquisición requiere solo presentar documento de identidad [F2]",
+            "El Ministerio de Defensa reporta más de 19.000 pistolas traumáticas incautadas desde 2018 por uso inadecuado [F2]",
+            "En Colombia circulan ilegalmente al menos 4,2 millones de armas de fuego, según Small Arms Survey citado por la FIP [F2]",
+            "Las AGC han ejecutado aproximadamente seis 'planes pistola' desde 2017, con 15 policías asesinados en 2017 y 26 uniformados muertos en 2022 [F1]",
+            "Las fuentes disponibles no contienen información sobre qué armas reserva la ley colombiana a la Fuerza Pública ni sobre las pistolas específicas de las publicaciones [F1][F2]"
+          ],
+          "sources": [
+            {
+              "ref": "F1",
+              "url": "https://razonpublica.com/los-planes-pistola-algunas-dudas/",
+              "note": "Define los 'planes pistola' y su historia reciente; aporta contexto de violencia contra la Fuerza Pública, pero no aborda la clasificación legal de armas ni las publicaciones mencionadas.",
+              "host": "razonpublica.com",
+              "title": "Los planes pistola: qué son y algunas dudas | Armando José Mercado",
+              "image": "https://razonpublica.com/wp-content/uploads/2025/03/Armando-Jose-Mercado.jpg"
+            },
+            {
+              "ref": "F2",
+              "url": "https://www.eluniverso.com/noticias/internacional/las-pistolas-traumaticas-el-peligroso-juguete-que-se-comercializa-en-colombia-y-atemoriza-a-la-ciudadania-debido-a-su-parecido-a-un-arma-tradicional-nota/",
+              "note": "Documenta el mercado legal de pistolas traumáticas y réplicas idénticas a armas reales en Colombia; es la fuente que más se acerca al tema del armamento, pero no clasifica armas reservadas a la fuerza pública ni identifica las pistolas de las publicaciones.",
+              "host": "eluniverso.com",
+              "title": "Las pistolas traumáticas: el peligroso “juguete” que se comercializa en Colombia y que provoca temor debido a su parecido a un arma tradicional",
+              "image": "https://www.eluniverso.com/resizer/v2/ZSA62RUYBVFUPOEGUIGKNN6G4Q.jpg?auth=a2c2ef4fd9b806a144d2c3cef8cc14a19f7f5153dfb5b951641ab315c71279cb&width=1017&height=670&quality=75&smart=true"
             }
           ]
         }
